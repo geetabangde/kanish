@@ -1,0 +1,297 @@
+import React, { useState } from "react";
+import "bootstrap/dist/css/bootstrap.min.css";
+import logo from "../assets/brand/kanishkhlogofinal.webp";
+import { sygnet } from "../assets/brand/sygnet";
+import { HeaderTreatmentDropdown } from "./HeaderTreatmentDropdown";
+import {
+  CCloseButton,
+  CSidebar,
+  CSidebarBrand,
+  CSidebarFooter,
+  CSidebarHeader,
+  CSidebarToggler,
+} from "@coreui/react";
+import CIcon from "@coreui/icons-react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
+import { FaBars, FaTimes } from "react-icons/fa";
+import {
+  FaFacebook,
+  FaTwitter,
+  FaInstagram,
+  FaDribbble,
+  FaWhatsapp,
+  FaYoutube,
+} from "react-icons/fa";
+import { FiPhone, FiClock, FiMapPin } from "react-icons/fi";
+
+const Header = () => {
+  const location = useLocation();
+  const { pathname } = location;
+  const navigate = useNavigate();
+
+  const isActive = (path) => pathname === path;
+
+  const scrollToForm = () => {
+    const formSection = document.getElementById("appointment-form");
+    if (formSection) {
+      formSection.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
+  const handleClick = () => {
+    navigate("/", { state: { scrollTo: "appointment-form" } });
+  };
+  const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const toggleMobileMenu = () => {
+    setMobileMenuOpen(!isMobileMenuOpen);
+  };
+  const handleLinkClick = () => {
+    setMobileMenuOpen(false); // Close menu on link click
+  };
+
+  return (
+    <div className="container-fluid p-0 sticky-header">
+      <div className="header__top">
+        <div className="container">
+          <div className="row">
+            <div className="col-lg-8">
+              <ul className="header__top__left">
+                {/* <li> <FiPhone /> 1-677-124-44227</li> */}
+
+                <li>
+                  {" "}
+                  <FiMapPin /> Shop no. FF-20, Galleria Market, Gaur City 2,
+                  Greater Noida, Ghaziabad, Uttar Pradesh 201009
+                </li>
+
+                {/* <li><FiClock/>   Mon to Sat 9:00am to 18:00pm</li> */}
+              </ul>
+            </div>
+            <div className="col-lg-4">
+              <div className="header__top__right">
+                <Link
+                  to="https://www.facebook.com/share/1KJyVYm5iv/"
+                  target="blank"
+                >
+                  <FaFacebook />
+                </Link>
+                {/* <Link to="/">
+            <FaTwitter />
+          </Link> */}
+                <Link
+                  to="https://www.instagram.com/kanishk_homeopathy/"
+                  target="blank"
+                >
+                  <FaInstagram />
+                </Link>
+                <Link
+                  to="https://wa.me/9548489614?text=Hello,%20I%20would%20like%20to%20request%20a%20consultation%20at%20Kanishk%20Homeopathy.%20Could%20you%20please%20share%20the%20available%20slots?"
+                  target="_blank"
+                >
+                  <FaWhatsapp />
+                </Link>
+                <Link
+                  to="https://www.youtube.com/@KanishkHomeopathy"
+                  target="_blank"
+                >
+                  <FaYoutube />
+                </Link>
+
+                {/* <Link to="/">
+            <FaDribbble />
+          </Link> */}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container ">
+        <div
+          className="d-flex justify-content-between align-items-center px-3 py-2"
+          style={{ position: "relative", height: "13vh" }}
+        >
+          {/* Logo (Left) */}
+          <div className="header__logo">
+            <Link to="/">
+              <img src={logo} alt="logo" className="heder_logo1" />
+            </Link>
+          </div>
+
+          <div className="col-6 col-lg-10 d-flex justify-content-end align-items-center">
+            <div className={`header__menu__option d-none d-lg-block`}>
+              <nav className="header__menu">
+                <ul>
+                  <li className={isActive("/") ? "active" : ""}>
+                    <Link to="/">Home</Link>
+                  </li>
+                  <li className={isActive("/about") ? "active" : ""}>
+                    <Link to="/about">About</Link>
+                  </li>
+                  <li className={isActive("/contact") ? "active" : ""}>
+                    <Link to="/contact">Get in touch</Link>
+                  </li>
+                  <li className={isActive("/news") ? "active" : ""}>
+                    <Link to="/news">News</Link>
+                  </li>
+                  <HeaderTreatmentDropdown />
+                  {/* <li className={isActive('/kanishqterms-codition') ? 'active' : ''}><Link to="/kanishqterms-codition">T&C</Link></li>
+      <li className={isActive('/privacy-policy') ? 'active' : ''}><Link to="/privacy-policy">Privacy Policy</Link></li> */}
+
+                  {/* <li className={isActive('/services') ? 'active' : ''}><Link to="/services">Services</Link></li> */}
+                  {/* <li className={pathname.includes('/pricing') || pathname.includes('/doctor') || pathname.includes('/blog-details') ? 'active' : ''}>
+        <Link to="#">Pages</Link>
+        <ul className="dropdown">
+          <li className={isActive('/pricing') ? 'active' : ''}><Link to="/pricing">Pricing</Link></li>
+          <li className={isActive('/doctor') ? 'active' : ''}><Link to="/doctor">Doctor</Link></li>
+          <li className={isActive('/blog-details') ? 'active' : ''}><Link to="/blog-details">Blog Details</Link></li>
+        </ul>
+      </li> */}
+                  {/* <li className={isActive('/blog') ? 'active' : ''}><Link to="/blog">News</Link></li> */}
+                </ul>
+              </nav>
+              <Link
+                to="/"
+                state={{ scrollTo: "appointment-form" }}
+                className="primary-btn"
+              >
+                Appointment
+              </Link>
+            </div>
+
+            {/* Mobile menu toggle button */}
+            {/* <div className="canvas__open d-lg-none" onClick={toggleMobileMenu}>
+      <FaBars/>
+      </div> */}
+          </div>
+
+          {/* Mobile Menu Icon (Right) */}
+          <div className="canvas__open" onClick={toggleMobileMenu}>
+            {isMobileMenuOpen ? (
+              <div className="close-icon-center">
+                <FaTimes
+                  size={24}
+                  className="close-btn"
+                  onClick={toggleMobileMenu}
+                />
+              </div>
+            ) : (
+              <FaBars />
+            )}
+          </div>
+        </div>
+      </div>
+      {/* Mobile side panel */}
+      {/* Show mobile menu when open */}
+
+      {isMobileMenuOpen && (
+        <div className="mobile__menu">
+          <div
+            className="close-icon-center"
+            style={{ display: "flex", float: "right" }}
+          >
+            <FaTimes
+              size={24}
+              className="close-btn"
+              onClick={toggleMobileMenu}
+            />
+          </div>
+          <div className="header__logo">
+            <Link to="/">
+              <img
+                src={logo}
+                alt="logo"
+                style={{ height: "7vh", marginTop: "-50%" }}
+              />
+            </Link>
+          </div>
+
+          <ul style={{ marginTop: "-15%" }}>
+            <li>
+              <Link to="/" onClick={handleLinkClick}>
+                Home
+              </Link>
+            </li>
+            <li>
+              <Link to="/about" onClick={handleLinkClick}>
+                About
+              </Link>
+            </li>
+            {/* <li><Link to="/services" onClick={handleLinkClick}>Services</Link></li>
+            <li><Link to="/pricing" onClick={handleLinkClick}>Pricing</Link></li>
+            <li><Link to="/doctor" onClick={handleLinkClick}>Doctor</Link></li>
+            <li><Link to="/blog-details" onClick={handleLinkClick}>Blog Details</Link></li>
+            <li><Link to="/blog" onClick={handleLinkClick}>News</Link></li> */}
+            <li>
+              <Link to="/contact" onClick={handleLinkClick}>
+                Get in touch
+              </Link>
+            </li>
+            <li>
+              <Link to="/news" onClick={handleLinkClick}>
+                News
+              </Link>
+            </li>
+          </ul>
+          <Link
+            to="/"
+            state={{ scrollTo: "appointment-form" }}
+            className="primary-btn button-appointment"
+            onClick={handleLinkClick}
+          >
+            Appointment
+          </Link>
+
+          <div className="mobile__info">
+            {/* <p><FiPhone /> 1-677-124-44227</p> */}
+            <p>
+              {" "}
+              <FiMapPin /> Shop no. FF-20, Galleria Market, Gaur City 2, Greater
+              Noida, Ghaziabad, Uttar Pradesh 201009
+            </p>
+            <p>
+              <FiMapPin /> Shop 37, 1st Floor, Palm Street Shopping Complex,
+              Greater Noida West, U.P - 201009
+            </p>
+          </div>
+
+          <div className="mobile__socials">
+            <Link
+              to="https://www.facebook.com/share/1KJyVYm5iv/"
+              target="blank"
+            >
+              <FaFacebook />
+            </Link>
+
+            {/* <Link to="/"><FaTwitter /></Link> */}
+
+            <Link
+              to="https://www.instagram.com/kanishk_homeopathy/"
+              target="_blank"
+            >
+              <FaInstagram />
+            </Link>
+
+            <Link
+              to="https://wa.me/9548489614?text=Hello,%20I%20would%20like%20to%20request%20a%20consultation%20at%20Kanishk%20Homeopathy.%20Could%20you%20please%20share%20the%20available%20slots?"
+              target="_blank"
+            >
+              <FaWhatsapp />
+            </Link>
+            <Link
+              to="https://www.youtube.com/@KanishkHomeopathy"
+              target="_blank"
+            >
+              <FaYoutube />
+            </Link>
+
+            {/* <Link to="/"><FaDribbble /></Link> */}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};
+
+export default Header;

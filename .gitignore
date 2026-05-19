@@ -1,0 +1,10 @@
+# Node modules
+admin-frontend/node_modules/
+website-frontend/node_modules/
+
+# Frontend build output
+website-frontend/dist/
+website-frontend/dist.zip
+
+# Zip files (extra safety)
+*.zip

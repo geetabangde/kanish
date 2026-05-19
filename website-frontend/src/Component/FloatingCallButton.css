@@ -1,0 +1,65 @@
+.floating-call-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  text-decoration: none;
+  display: block;
+}
+
+/* Hide on desktop using Bootstrap class 'd-lg-none' on the element, 
+   but adding fallback here just in case */
+@media (min-width: 992px) {
+  .floating-call-btn {
+    display: none !important;
+  }
+}
+
+.pulse-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-content {
+  background-color: #258D78; /* Brand Green */
+  color: white;
+  padding: 12px 20px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  font-weight: 600;
+  font-size: 16px;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.3s ease;
+}
+
+.btn-content:active {
+  transform: scale(0.95);
+}
+
+.pulse {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #258D78;
+  border-radius: 50px;
+  z-index: 1;
+  animation: pulse-animation 2s infinite;
+  opacity: 0.6;
+}
+
+@keyframes pulse-animation {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}

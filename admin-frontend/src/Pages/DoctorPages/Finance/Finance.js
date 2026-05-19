@@ -1,0 +1,357 @@
+
+
+
+import React, { useEffect, useState } from 'react'
+import {
+  CAvatar,
+  CButton,
+  CCard,
+  CCardBody,
+  CCardHeader,
+  CCol,
+  CRow,
+  CTable,
+  CTableBody,
+  CTableDataCell,
+  CTableHead,
+  CTableHeaderCell,
+  CTableRow,
+  CModal,
+  CModalBody,
+  CPagination,
+  CPaginationItem,
+  CModalHeader,
+  CFormInput,
+  CModalTitle,
+} from '@coreui/react'
+import CIcon from '@coreui/icons-react'
+import { cilPen, cilTrash, cilZoom } from '@coreui/icons'
+// import AddOperator from './AddOperator'
+import { ToastContainer, toast } from 'react-toastify'
+import 'react-toastify/dist/ReactToastify.css'
+import axios from 'axios'
+import { color } from 'chart.js/helpers'
+import Loader from '../../../components/Loader/Loader'
+const Finance = () => {
+  const [tableData, setTableData] = useState([])
+  const token = localStorage.getItem('token')
+  const [modalVisible, setModalVisible] = useState(false)
+  const [docVisible, setDocVisible] = useState(false)
+  const [searchTerm, setSearchTerm] = useState('')
+
+  const [addOperatorVisible, setAddOperatorVisible] = useState(false)
+  const [selectedItem, setSelectedItem] = useState(null)
+  const [selectedUser, setSelectedUser] = useState(null)
+  const [doctorData, setDoctorData] = useState([])
+  const [currentPage, setCurrentPage] = useState(1)
+  const [loading, setLoading] = useState(true)
+  const [hasMore, setHasMore] = useState(true)
+
+  const [skip, setSkip] = useState(0)
+  const limit = 10
+  const handleDelete = (id) => {
+    // setTableData(tableData.filter((item) => item.user.Id !== id))
+    try {
+      axios
+        .post(
+          `${import.meta.env.REACT_APP_API_URL}/users/delete`,
+          { user_id: id },
+          {
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
+          },
+        )
+        .then(() => {
+          toast.success('User Deleted Successfully')
+
+          fetchData()
+        })
+    } catch {
+      toast.error('Something Went Wrong, try Again')
+    }
+  }
+  const DoctorView = (value) => {
+    axios
+      .post(
+        `${import.meta.env.REACT_APP_API_URL}/users/list`,
+        { role: 'doctor' },
+        {
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
+        },
+      )
+      .then((res) => {
+        const responseData = res.data
+        const userDataFromApi = responseData.data
+        const DoctorData = userDataFromApi.find((e) => e.user_id == value)
+        setDoctorData(DoctorData)
+        setDocVisible(true)
+      })
+  }
+  const handleEdit = (user) => {
+    setSelectedUser(user)
+    setAddOperatorVisible(true)
+  }
+
+  const handleZoom = (item) => {
+    setSelectedItem(item)
+    setModalVisible(true)
+  }
+
+  const handleAddOperator = (newOperator) => {
+    setTableData([...tableData, newOperator])
+    setAddOperatorVisible(false)
+    setSelectedUser(null)
+    fetchData()
+  }
+  useEffect(() => {
+    fetchData()
+  }, [skip])
+  const handleNext = () => {
+    setSkip((prevSkip) => prevSkip + 1)
+  }
+
+  const handlePrevious = () => {
+    setSkip((prevSkip) => Math.max(prevSkip - 1, 0))
+  }
+
+  const fetchData = (search = '') => {
+    axios
+      .post(
+        `${import.meta.env.REACT_APP_API_URL}/transaction/list`,
+        { search_string: search, limit: limit, skip: skip },
+        {
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
+        },
+      )
+      .then((res) => {
+        const responseData = res.data
+        const userDataFromApi = responseData.data
+        // const Data = userDataFromApi.filter((e) => e.role === 'operator')
+        setTableData(userDataFromApi)
+        setLoading(false)
+        if (userDataFromApi.length < limit) {
+          setHasMore(false)
+        } else {
+          setHasMore(true)
+        }
+      })
+  }
+  return (
+    <>
+      <ToastContainer />
+
+      <CRow>
+        <CCol xs>
+          <CCard className="mb-4">
+            <CCardHeader>
+              Transaction List
+              {/* <div style={{ textAlign: 'right' }}>
+                <CButton color="primary" onClick={() => setAddOperatorVisible(true)}>
+                  Add Operator
+                </CButton>
+              </div> */}
+              {/* <CFormInput
+                className="w-25 float-end ms-3"
+                placeholder="Search by Phrama name, email, PhoneNo"
+                value={searchTerm}
+                onChange={(e) => setSearchTerm(e.target.value)}
+              /> */}
+            </CCardHeader>
+            <CCardBody>
+              {loading ? (
+                <Loader />
+              ) : (
+                <CTable align="middle" className="mb-0 border" hover responsive>
+                  <CTableHead className="text-nowrap">
+                    <CTableRow>
+                      <CTableHeaderCell className="bg-body-tertiary">SI.No</CTableHeaderCell>
+                      <CTableHeaderCell className="bg-body-tertiary text-center">
+                        Bill Id
+                      </CTableHeaderCell>
+                      <CTableHeaderCell className="bg-body-tertiary text-center">
+                        Enquiry Id
+                      </CTableHeaderCell>
+                      <CTableHeaderCell className="bg-body-tertiary text-center">
+                        Doctor Name
+                      </CTableHeaderCell>
+                      <CTableHeaderCell className="bg-body-tertiary text-center">
+                        Operator Name
+                      </CTableHeaderCell>
+                      <CTableHeaderCell className="bg-body-tertiary text-center">
+                        Patient Name
+                      </CTableHeaderCell>
+                      <CTableHeaderCell className="bg-body-tertiary text-center">
+                        Payment Type
+                      </CTableHeaderCell>
+                      {/* <CTableHeaderCell className="bg-body-tertiary text-center">
+                        Total
+                      </CTableHeaderCell> */}
+                      <CTableHeaderCell className="bg-body-tertiary text-center">
+                        Status
+                      </CTableHeaderCell>
+                      <CTableHeaderCell className="bg-body-tertiary text-center">
+                        Created At
+                      </CTableHeaderCell>
+                      <CTableHeaderCell className="bg-body-tertiary text-center">
+                        Actions
+                      </CTableHeaderCell>
+                    </CTableRow>
+                  </CTableHead>
+                  <CTableBody>
+                    {tableData.map((item, index) => (
+                      <CTableRow key={item.user_id}>
+                        <CTableDataCell className="text-center">{index + 1}</CTableDataCell>
+                        <CTableDataCell className="text-center">{item?.billing_id}</CTableDataCell>
+                        <CTableDataCell className="text-center">
+                          {' '}
+                          {item?.case_id || item?.enquiry_id || '-'}
+                        </CTableDataCell>
+                        <CTableDataCell className="text-center">{item?.doctor_name}</CTableDataCell>
+                        <CTableDataCell className="text-center">
+                          {item?.operator_name}
+                        </CTableDataCell>
+                        <CTableDataCell className="text-center">
+                          {item?.patient_name}
+                        </CTableDataCell>
+                        <CTableDataCell className="text-center">
+                          {item?.payment_type}
+                        </CTableDataCell>
+                        {/* <CTableDataCell className="text-center">
+                          <div>{item?.grand_total}</div>
+                        </CTableDataCell> */}
+                        <CTableDataCell className="text-center">
+                          <div
+                            style={{ color: item.payment_status === 'success' ? 'green' : 'red' }}
+                          >
+                            {item?.payment_status}
+                          </div>
+                        </CTableDataCell>
+                        <CTableDataCell className="text-center">
+                          {new Date(item?.createdAt).toLocaleDateString()}
+                        </CTableDataCell>
+                        {/* <CTableDataCell className="text-center">
+                        <a
+                          style={{ cursor: 'pointer' }}
+                          onClick={() => DoctorView(item?.billing_id)}
+                        >
+                          {item?.doctor_name}
+                        </a>
+                      </CTableDataCell> */}
+                        <CTableDataCell className="text-center">
+                          {/* <CIcon
+                          icon={cilPen}
+                          className="me-2"
+                          style={{ cursor: 'pointer' }}
+                          onClick={() => handleEdit(item)}
+                        />
+                        <CIcon
+                          icon={cilTrash}
+                          className="me-2"
+                          style={{ cursor: 'pointer' }}
+                          onClick={() => handleDelete(item.user_id)}
+                        /> */}
+                          <CIcon
+                            icon={cilZoom}
+                            style={{ cursor: 'pointer' }}
+                            onClick={() => handleZoom(item)}
+                          />
+                        </CTableDataCell>
+                      </CTableRow>
+                    ))}
+                  </CTableBody>
+                </CTable>
+              )}
+            </CCardBody>
+          </CCard>
+          <div style={{ display: 'flex', justifyContent: 'space-between' }}>
+            <CButton color="primary" onClick={handlePrevious} disabled={skip === 0}>
+              Previous
+            </CButton>
+            <CButton color="primary" onClick={handleNext} disabled={!hasMore}>
+              Next
+            </CButton>
+          </div>
+        </CCol>
+      </CRow>
+
+      {/* <AddOperator
+        visible={addOperatorVisible}
+        onClose={() => {
+          setAddOperatorVisible(false)
+          fetchData()
+          setSelectedUser(null)
+          fetchData()
+        }}
+        onAdd={handleAddOperator}
+        data={selectedUser}
+      /> */}
+
+      {selectedItem && (
+        <CModal visible={modalVisible} onClose={() => setModalVisible(false)}>
+          <CModalHeader onClose={() => setModalVisible(false)}>
+            <CModalTitle>Transaction Details</CModalTitle>
+          </CModalHeader>
+          <CModalBody>
+            <p>
+              <strong>Bill ID:</strong> {selectedItem?.billing_id}
+            </p>
+            <p>
+              <strong>Enquiry Id:</strong>{' '}
+              {selectedItem?.case_id || selectedItem?.enquiry_id || '-'}
+            </p>
+            <p>
+              <strong>Doctor Name(ID):</strong> {selectedItem?.doctor_name}(
+              {selectedItem?.doctor_show_id || selectedItem?.doctor_id || '-'})
+            </p>
+            <p>
+              <strong>Operator Name(ID):</strong> {selectedItem.operator_name}(
+              {selectedItem?.operator_show_id || selectedItem?.operator_id || '-'})
+            </p>
+            <p>
+              <strong>Patient Name(ID):</strong> {selectedItem.patient_name}(
+              {selectedItem?.patient_show_id || selectedItem?.patient_id || '-'})
+            </p>
+            <p>
+              <strong>Payment Method:</strong> {selectedItem?.payment_type}
+            </p>
+            <p>
+              <strong>Total:</strong> {selectedItem?.grand_total}
+            </p>
+            <p>
+              <strong>Status:</strong> {selectedItem?.payment_status}
+            </p>
+            {/* <p>
+              <strong>Discount:</strong> {selectedItem?.discount}
+            </p> */}
+          </CModalBody>
+        </CModal>
+      )}
+
+      <CModal visible={docVisible} onClose={() => setDocVisible(false)}>
+        <CModalHeader onClose={() => setDocVisible(false)}>
+          <CModalTitle>Doctor Details</CModalTitle>
+        </CModalHeader>
+        <CModalBody>
+          <p>
+            <strong>Name:</strong> {doctorData?.name}
+          </p>
+          <p>
+            <strong>Email:</strong> {doctorData?.email}
+          </p>
+          <p>
+            <strong>PH.No:</strong>
+            {doctorData?.phone}
+          </p>
+        </CModalBody>
+      </CModal>
+    </>
+  )
+}
+
+export default Finance
+

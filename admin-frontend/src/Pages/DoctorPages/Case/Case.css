@@ -1,0 +1,21 @@
+.Cform_Title {
+  background-color: #edad21;
+  color: white;
+  padding: 5px;
+  border-radius: 9px;
+}
+.form-check-inline {
+  display: inline-block;
+  margin-right: 1rem;
+  /* display: flex; */
+}
+
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 3 columns of equal width */
+  gap: 1rem; /* Space between grid items */
+}
+
+.checkbox-grid .form-check {
+  margin-bottom: 0; /* Remove bottom margin if needed */
+}

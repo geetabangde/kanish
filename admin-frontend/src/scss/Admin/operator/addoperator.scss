@@ -1,0 +1,39 @@
+.step-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  justify-content: space-evenly;
+
+  .step {
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: lightgray;
+    color: white;
+    position: relative;
+    transition: background-color 0.3s;
+
+    &.active {
+      background-color: blue;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      right: -25px; // Adjust for spacing
+      width: 50px;
+      height: 4px;
+      background-color: lightgray;
+      z-index: -1;
+      transition: background-color 0.3s;
+    }
+
+    &:last-child::after {
+      display: none; // Hide line for the last step
+    }
+  }
+}

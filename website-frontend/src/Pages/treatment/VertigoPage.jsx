@@ -1,0 +1,165 @@
+import React from "react";
+import "bootstrap/dist/css/bootstrap.min.css";
+import { Link } from 'react-router-dom';
+import SEO from '../../Component/SEO.jsx'
+
+export function VertigoPage() {
+  return (
+
+    <>
+        <SEO
+          title="Vertigo Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
+          description="Learn about Vertigo, its causes, symptoms, diagnosis, and safe natural homeopathic treatment options. Expert balance care at Kanishk Homeopathy."
+          keywords="Vertigo Treatment, Dizziness Symptoms, Inner Ear Treatment, BPPV Homeopathy, Balance Disorder Treatment"
+          canonical="https://www.kanishkhomeopathy.com/treatment/vertigo"
+        />
+    
+
+    <div className="bg-light text-dark">
+
+      {/* HERO SECTION */}
+      <section className="py-5 bg-white border-bottom">
+        <div className="container text-center">
+          <h1 className="display-5 fw-bold mb-3">Vertigo</h1>
+          <p className="fs-5 text-muted">
+            Learn about the symptoms, causes, diagnosis, and treatment options for vertigo to reduce dizziness and improve balance.
+          </p>
+        </div>
+      </section>
+
+      {/* WHAT IS SECTION */}
+      <section className="py-5">
+        <div className="container">
+          <h2 className="fw-bold mb-3">What is Vertigo?</h2>
+          <p className="fs-5 text-muted">
+            Vertigo is a sensation that you or your surroundings are spinning or moving, even when you are still. 
+            It is usually caused by inner ear or balance system disorders. Vertigo can lead to nausea, imbalance, 
+            and difficulty standing or walking.
+          </p>
+        </div>
+      </section>
+
+      {/* SYMPTOMS */}
+      <section className="py-5 bg-white border-top border-bottom">
+        <div className="container">
+          <h2 className="fw-bold text-center mb-4">Common Symptoms</h2>
+
+          <div className="row g-4">
+            {[
+              "Spinning Sensation",
+              "Loss of Balance",
+              "Nausea or Vomiting",
+              "Head Heaviness",
+              "Ringing in the Ears",
+              "Blurred Vision",
+              "Difficulty Standing or Walking",
+              "Sweating or Anxiety During Episodes"
+            ].map((symptom, index) => (
+              <div key={index} className="col-md-3 col-sm-6">
+                <div className="p-4 rounded shadow-sm bg-light text-center h-100 border">
+                  <h6 className="fw-bold mb-0">{symptom}</h6>
+                </div>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
+
+      {/* CAUSES */}
+      <section className="py-5">
+        <div className="container">
+          <h2 className="fw-bold mb-3">Causes of Vertigo</h2>
+          <p className="fs-5 text-muted">
+            Vertigo is commonly caused by issues in the inner ear or disturbances in body balance mechanisms. 
+            Major causes include:
+          </p>
+
+          <ul className="fs-5 text-muted">
+            <li>BPPV (Benign Paroxysmal Positional Vertigo)</li>
+            <li>Inner ear infection or inflammation</li>
+            <li>Meniere’s disease</li>
+            <li>Migraine-related vertigo</li>
+            <li>Head or neck injury</li>
+            <li>Low blood pressure</li>
+            <li>Anemia or dehydration</li>
+            <li>Stress and lack of sleep</li>
+          </ul>
+        </div>
+      </section>
+
+      {/* DIAGNOSIS SECTION */}
+      <section className="py-5 bg-white border-top border-bottom">
+        <div className="container">
+          <h2 className="fw-bold mb-4 text-center">How is it Diagnosed?</h2>
+
+          <div className="row g-4">
+            {[
+              {
+                title: "Physical & Balance Examination",
+                desc: "Checking balance, eye movements, and dizziness triggers."
+              },
+              {
+                title: "Dix-Hallpike Test",
+                desc: "A specific test used to diagnose BPPV."
+              },
+              {
+                title: "Hearing Tests",
+                desc: "To detect inner ear–related issues."
+              },
+              {
+                title: "MRI or CT Scan",
+                desc: "Recommended if symptoms are severe or persistent."
+              }
+            ].map((item, index) => (
+              <div key={index} className="col-md-3 col-sm-6">
+                <div className="p-4 rounded bg-light border h-100 shadow-sm">
+                  <h5 className="fw-bold">{item.title}</h5>
+                  <p className="mb-0 text-muted">{item.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
+
+      {/* MANAGEMENT */}
+      <section className="py-5">
+        <div className="container">
+          <h2 className="fw-bold mb-3">Management & Treatment</h2>
+
+          <ul className="fs-5 text-muted">
+            <li>Avoid sudden head movements.</li>
+            <li>Stay hydrated to prevent dizziness episodes.</li>
+            <li>Perform vestibular exercises (balance training).</li>
+            <li>Follow Epley Maneuver for BPPV cases.</li>
+            <li>Avoid excessive stress, screen time, and lack of sleep.</li>
+            <li>Homeopathic medicines can help reduce recurrence and symptoms.</li>
+            <li>Seek medical attention if vertigo is persistent or severe.</li>
+          </ul>
+        </div>
+      </section>
+
+      {/* CTA SECTION */}
+      <section className="py-5 bg-warning text-dark text-center">
+        <div className="container">
+          <h2 className="fw-bold mb-2">Experiencing Frequent Dizziness?</h2>
+          <p className="fs-5 mb-3">
+            Get expert guidance, personalised treatment, and long-term vertigo management.
+          </p>
+
+          <Link
+            className="btn btn-dark btn-lg px-4"
+            to="/"
+            state={{ scrollTo: 'appointment-form' }}
+          >
+            Book a Consultation
+          </Link>
+        </div>
+      </section>
+
+    </div>
+    </>
+  );
+}

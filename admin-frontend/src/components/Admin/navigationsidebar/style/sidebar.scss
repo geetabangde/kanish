@@ -1,0 +1,26 @@
+.sidebar-nav .nav-link {
+    color: #fff;
+    .nav-icon {
+        color: #fff;
+    }
+}
+.sidebar-nav .nav-icon-bullet {
+    background-color: #fff;
+}
+.sidebar-nav .nav-title {
+    color: #fff;
+}
+.sidebar-nav .nav-link:hover {
+    color: #ffffff;
+    text-decoration: none;
+    background: #FFC200;
+}
+.sidebar-nav .nav-group-toggle::after{
+        background-color: #fff;
+        color: #fff;
+
+}
+.sidebar-nav .nav-group.show .nav-group-toggle {
+    color: #fff !important;
+
+}

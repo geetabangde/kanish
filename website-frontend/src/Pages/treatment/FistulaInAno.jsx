@@ -1,0 +1,168 @@
+import React from "react";
+import "bootstrap/dist/css/bootstrap.min.css";
+import { Link } from 'react-router-dom';
+import SEO from '../../Component/SEO.jsx'
+import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
+
+export function FistulaInAno() {
+  return (
+
+    <>
+      <SEO
+        title="Fistula in Ano Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
+        description="Learn about Fistula in Ano, its causes, symptoms, diagnosis, and effective long-term natural homeopathic treatment. Expert guidance by Dr. Kapil Singh at Kanishk Homeopathy."
+        keywords="Fistula in Ano Treatment, Anal Fistula Homeopathy, Fistula Symptoms Causes, Chronic Anal Fistula Treatment, Natural Fistula Care, Non-Surgical Fistula Treatment"
+        canonical="https://www.kanishkhomeopathy.com/treatment/fistula-in-ano"
+      />
+
+
+
+      <div className="bg-light text-dark">
+
+        {/* HERO SECTION */}
+        <section className="py-5 bg-white border-bottom">
+          <div className="container text-center">
+            <h1 className="display-5 fw-bold mb-3">Fistula in Ano</h1>
+            <p className="fs-5 text-muted">
+              Understand symptoms, causes, diagnosis, and effective long-term treatment solutions for Fistula-in-Ano.
+            </p>
+          </div>
+        </section>
+
+        {/* WHAT IS SECTION */}
+        <section className="py-5">
+          <div className="container">
+            <h2 className="fw-bold mb-3">What is Fistula in Ano?</h2>
+            <p className="fs-5 text-muted">
+              Fistula in Ano is an abnormal tunnel between the anal canal and the outer skin near the anus.
+              It usually develops due to infection, abscess formation, or chronic inflammation in anal glands.
+              It often causes pain, discharge, discomfort, and repeated infections.
+            </p>
+          </div>
+        </section>
+
+        {/* SYMPTOMS */}
+        <section className="py-5 bg-white border-top border-bottom">
+          <div className="container">
+            <h2 className="fw-bold text-center mb-4">Common Symptoms</h2>
+
+            <div className="row g-4">
+              {[
+                "Pain around the anus",
+                "Pus or watery discharge",
+                "Blood discharge at times",
+                "Swelling near the anus",
+                "Redness or irritation",
+                "Recurring abscess or boils",
+                "Foul-smelling discharge",
+                "Pain while sitting or bowel movement"
+              ].map((symptom, index) => (
+                <div key={index} className="col-md-3 col-sm-6">
+                  <div className="p-4 rounded shadow-sm bg-light text-center h-100 border">
+                    <h6 className="fw-bold mb-0">{symptom}</h6>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+          </div>
+        </section>
+
+        {/* CAUSES */}
+        <section className="py-5">
+          <div className="container">
+            <h2 className="fw-bold mb-3">Causes of Fistula in Ano</h2>
+            <p className="fs-5 text-muted">
+              Fistula develops due to infection in anal glands leading to an abscess.
+              Major causes include:
+            </p>
+
+            <ul className="fs-5 text-muted">
+              <li>Anal abscess (most common cause)</li>
+              <li>Chronic infection in anal glands</li>
+              <li>Inflammatory bowel disease</li>
+              <li>Crohn’s disease</li>
+              <li>Anal injury or trauma</li>
+              <li>Tuberculosis (in rare cases)</li>
+              <li>Repeated anal infections</li>
+            </ul>
+          </div>
+        </section>
+
+        {/* DIAGNOSIS SECTION */}
+        <section className="py-5 bg-white border-top border-bottom">
+          <div className="container">
+            <h2 className="fw-bold mb-4 text-center">How is it Diagnosed?</h2>
+
+            <div className="row g-4">
+              {[
+                {
+                  title: "Physical Examination",
+                  desc: "Checking for external opening, discharge, and swelling."
+                },
+                {
+                  title: "Proctoscopy",
+                  desc: "Used to examine the anal canal for internal opening."
+                },
+                {
+                  title: "MRI Fistulogram",
+                  desc: "Helps identify fistula tract depth and branching."
+                },
+                {
+                  title: "Ultrasound or CT Scan",
+                  desc: "Used for complex or deep fistula cases."
+                }
+              ].map((item, index) => (
+                <div key={index} className="col-md-3 col-sm-6">
+                  <div className="p-4 rounded bg-light border h-100 shadow-sm">
+                    <h5 className="fw-bold">{item.title}</h5>
+                    <p className="mb-0 text-muted">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+          </div>
+        </section>
+
+        {/* MANAGEMENT */}
+        <section className="py-5">
+          <div className="container">
+            <h2 className="fw-bold mb-3">Management & Treatment</h2>
+
+            <ul className="fs-5 text-muted">
+              <li>Keep anal area clean and dry.</li>
+              <li>Avoid constipation; eat fibre-rich food.</li>
+              <li>Sitz bath (warm water soaking) reduces pain and swelling.</li>
+              <li>Control infection with proper medication.</li>
+              <li>Homeopathic medicines help reduce pain, discharge and recurrence.</li>
+              <li>Seek medical advice for recurrent abscess or severe pain.</li>
+            </ul>
+          </div>
+        </section>
+
+            <Appoinmentform/>    
+
+
+        {/* CTA SECTION */}
+        <section className="py-5 bg-warning text-dark text-center">
+          <div className="container">
+            <h2 className="fw-bold mb-2">Suffering from Pain or Discharge?</h2>
+            <p className="fs-5 mb-3">
+              Get specialised treatment, long-term relief, and personalised care for Fistula in Ano.
+            </p>
+
+            <Link
+              className="btn btn-dark btn-lg px-4"
+              to="/"
+              state={{ scrollTo: 'appointment-form' }}
+            >
+              Book a Consultation
+            </Link>
+          </div>
+        </section>
+
+      </div>
+    </>
+  );
+}

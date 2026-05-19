@@ -1,0 +1,226 @@
+import React from "react";
+import "bootstrap/dist/css/bootstrap.min.css";
+import { Link } from 'react-router-dom';
+import SEO from '../../Component/SEO.jsx'
+import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
+import cervicalImg from "../../assets/img/cervical_spondylosis_relief.png";
+
+export function CervicalSpondylosisPage() {
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is Cervical Spondylosis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cervical Spondylosis is age-related wear and tear of the neck bones (vertebrae) and discs, often leading to chronic neck pain and stiffness."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the common symptoms of Cervical Spondylosis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Symptoms include neck pain, stiffness, headaches, pain radiating to shoulders/arms, numbness in hands, and dizziness."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What causes Cervical Spondylosis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is caused by aging, poor posture, previous neck injuries, repetitive strain, and dehydrated spinal discs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is homeopathy effective for neck pain relief?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, expert homeopathic care can help relieve neck pain and stiffness naturally and manage Cervical Spondylosis effectively."
+        }
+      }
+    ]
+  };
+
+  return (
+    <>
+      <SEO
+        title="Cervical Spondylosis Relief"
+        description="Relieve neck pain and stiffness naturally. Expert homeopathic care for Cervical Spondylosis."
+        keywords="Cervical Spondylosis Treatment, Neck Pain Homeopathy, Cervical Spine Degeneration, Cervical Spondylosis Symptoms, Natural Neck Pain Treatment, Spine Health Homeopathy"
+        canonical="https://www.kanishkhomeopathy.com/treatment/cervical-spondylosis-neck-pain/"
+        jsonLd={faqSchema}
+      />
+
+
+      <div className="bg-light text-dark">
+
+        {/* HERO SECTION */}
+        <section className="py-5 bg-white border-bottom">
+          <div className="container text-center">
+            <h1 className="display-5 fw-bold mb-3">Cervical Spondylosis & Neck Pain Treatment</h1>
+            <p className="fs-5 text-muted">
+              Learn about symptoms, causes, diagnosis, and treatment options for cervical spondylosis to reduce neck pain and improve spine health.
+            </p>
+          </div>
+        </section>
+
+        {/* WHAT IS SECTION */}
+        <section className="py-5">
+          <div className="container">
+            <div className="row align-items-center">
+              <div className="col-lg-6">
+                <h2 className="fw-bold mb-3">What is Cervical Spondylosis?</h2>
+                <p className="fs-5 text-muted">
+                  Cervical Spondylosis is age-related wear and tear of the neck bones (vertebrae) and discs.
+                  It can lead to chronic neck pain, stiffness, nerve compression, and reduced mobility.
+                  It is extremely common and often worsens due to posture issues, screen time, or repetitive strain.
+                </p>
+                <p className="fs-5 text-muted">
+                  Patients with cervical issues may also experience lower back problems. Learn more on our <Link to="/treatment/slip-disc-recovery-without-surgery/">Slip Disc</Link> treatment page.
+                </p>
+              </div>
+              <div className="col-lg-6 text-center">
+                <img 
+                  src={cervicalImg} 
+                  alt="Cervical Spondylosis neck pain relief homeopathy" 
+                  className="img-fluid rounded shadow"
+                  style={{ maxHeight: "400px" }}
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        {/* SYMPTOMS */}
+        <section className="py-5 bg-white border-top border-bottom">
+          <div className="container">
+            <h2 className="fw-bold text-center mb-4">Common Symptoms</h2>
+
+            <div className="row g-4">
+              {[
+                "Neck Pain and Stiffness",
+                "Headaches (often at the back of the head)",
+                "Pain Radiating to Shoulders and Arms",
+                "Numbness or Tingling in Hands",
+                "Muscle Weakness",
+                "Cracking or Grinding Sound in the Neck",
+                "Reduced Neck Flexibility",
+                "Dizziness or Vertigo"
+              ].map((symptom, index) => (
+                <div key={index} className="col-md-3 col-sm-6">
+                  <div className="p-4 rounded shadow-sm bg-light text-center h-100 border">
+                    <h6 className="fw-bold mb-0">{symptom}</h6>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+          </div>
+        </section>
+
+        {/* CAUSES */}
+        <section className="py-5">
+          <div className="container">
+            <h2 className="fw-bold mb-3">Causes of Cervical Spondylosis</h2>
+            <p className="fs-5 text-muted">
+              Cervical spondylosis develops due to gradual degeneration of neck structures.
+              Several factors can contribute:
+            </p>
+
+            <ul className="fs-5 text-muted">
+              <li>Aging and natural wear of cervical vertebrae</li>
+              <li>Poor posture (especially from prolonged mobile/computer use)</li>
+              <li>Previous neck injury</li>
+              <li>Repetitive strain due to work habits</li>
+              <li>Dehydrated or worn-out spinal discs</li>
+              <li>Bone spurs forming around joints</li>
+              <li>Genetic predisposition</li>
+            </ul>
+          </div>
+        </section>
+
+        {/* DIAGNOSIS SECTION */}
+        <section className="py-5 bg-white border-top border-bottom">
+          <div className="container">
+            <h2 className="fw-bold mb-4 text-center">How is it Diagnosed?</h2>
+
+            <div className="row g-4">
+              {[
+                {
+                  title: "Physical Examination",
+                  desc: "Checking neck flexibility, pain points, and muscle strength."
+                },
+                {
+                  title: "X-rays",
+                  desc: "Shows bone changes, disc issues, and degeneration."
+                },
+                {
+                  title: "MRI Scan",
+                  desc: "Detects nerve compression, disc herniation, and soft tissue problems."
+                },
+                {
+                  title: "Neurological Tests",
+                  desc: "Assesses sensation, reflexes, and nerve function."
+                }
+              ].map((item, index) => (
+                <div key={index} className="col-md-3 col-sm-6">
+                  <div className="p-4 rounded bg-light border h-100 shadow-sm">
+                    <h5 className="fw-bold">{item.title}</h5>
+                    <p className="mb-0 text-muted">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+          </div>
+        </section>
+
+        {/* MANAGEMENT */}
+        <section className="py-5">
+          <div className="container">
+            <h2 className="fw-bold mb-3">Management & Treatment</h2>
+
+            <ul className="fs-5 text-muted">
+              <li>Apply heat or cold packs to reduce stiffness and pain.</li>
+              <li>Follow physiotherapy exercises to strengthen neck muscles.</li>
+              <li>Maintain correct posture during work and screen usage.</li>
+              <li>Avoid sudden neck movements and heavy lifting.</li>
+              <li>Use supportive pillows and ergonomic chairs.</li>
+              <li>Homeopathic treatment can help reduce pain, vertigo, and recurrence.</li>
+              <li>In severe cases, medical intervention may be required.</li>
+            </ul>
+          </div>
+        </section>
+
+    <Appoinmentform/>    
+
+
+        {/* CTA SECTION */}
+        <section className="py-5 bg-warning text-dark text-center">
+          <div className="container">
+            <h2 className="fw-bold mb-2">Struggling with Neck Pain?</h2>
+            <p className="fs-5 mb-3">
+              Get expert guidance, customised homeopathic treatment, and long-term relief strategies.
+            </p>
+
+            <Link
+              className="btn btn-dark btn-lg px-4"
+              to="/"
+              state={{ scrollTo: 'appointment-form' }}
+            >
+              Book a Consultation
+            </Link>
+          </div>
+        </section>
+
+      </div>
+
+    </>
+
+  );
+}
