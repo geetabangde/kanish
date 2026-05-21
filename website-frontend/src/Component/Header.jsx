@@ -133,7 +133,7 @@ const Header = () => {
                     <Link to="/contact">Get in touch</Link>
                   </li>
                   <li className={isActive("/news") ? "active" : ""}>
-                    <Link to="/news">News</Link>
+                    <Link to="/news">Health Blog</Link>
                   </li>
                   <HeaderTreatmentDropdown />
                   {/* <li className={isActive('/kanishqterms-codition') ? 'active' : ''}><Link to="/kanishqterms-codition">T&C</Link></li>
@@ -230,7 +230,7 @@ const Header = () => {
             </li>
             <li>
               <Link to="/news" onClick={handleLinkClick}>
-                News
+                Health Blog
               </Link>
             </li>
           </ul>
