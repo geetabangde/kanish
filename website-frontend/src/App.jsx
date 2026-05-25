@@ -26,6 +26,8 @@ import { Vertigo_Homeopathy_Blog } from "./Pages/blog/Vertigo_Homeopathy_Blog.js
 import { Sciatica_Blog_One } from "./Pages/blog/Sciatica_tretment.jsx";
 import { KidneyStones_Blog } from "./Pages/blog/KidneyStones_Blog.jsx";
 import { Anxiety_Blog } from "./Pages/blog/Anxiety_Blog.jsx";
+import { Migraine_Blog } from "./Pages/blog/Migraine_Blog.jsx";
+import ThankYou from "./Pages/ThankYou.jsx";
 
 import { GlutenIntolerancePage } from "./Pages/treatment/GlutenIntolerancePage.jsx"
 import { AllergicRhinitisPage } from "./Pages/treatment/AllergicRhinitisPage.jsx"
@@ -124,9 +126,10 @@ function App() {
           <Route path="/news/sciatica-homeopathy-benefits" element={<SciaticaHomeopathyBenefits_Blog />} />
           <Route path="/news/natural-ways-to-dissolve-kidney-stones" element={<KidneyStones_Blog />} />
           <Route path="/news/homeopathy-for-anxiety-stress-relief" element={<Anxiety_Blog />} />
+          <Route path="/news/migraine-homeopathic-treatment" element={<Migraine_Blog />} />
 
 
-          
+
 
           <Route path="/treatment/gluten-intolerance" element={<GlutenIntolerancePage />} />
           <Route path="/treatment/allergic-rhinitis-dust-allergy/" element={<AllergicRhinitisPage />} />
@@ -153,7 +156,7 @@ function App() {
           <Route path="/treatment/skin-diseases-psoriasis-eczema/" element={<SkinComplaintsPage />} />
           <Route path="/treatment/sciatica-pain-relief-greater-noida" element={<SciaticaPage />} />
 
-          
+
 
 
 
@@ -163,6 +166,7 @@ function App() {
           />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/payment-success" element={<PaymentSuccess />} />
+          <Route path="/thank-you" element={<ThankYou />} />
           <Route path="news/natural-healing" element={<Blog2 />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

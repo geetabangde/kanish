@@ -4,6 +4,14 @@ import SEO from "../Component/SEO.jsx";
 
 const BLOGS = [
   {
+    id: 26,
+    title: "Migraine: Causes, Symptoms & Homeopathic Treatment",
+    image: "/src/assets/img/blog/details/migraine_blog.webp",
+    slug: "/news/migraine-homeopathic-treatment",
+    author: "Dr. Kapil Singh",
+    date: "May 28, 2026",
+  },
+  {
     id: 19,
     title: "Homeopathy for Anxiety: Managing Stress Naturally",
     image: "/src/assets/img/blog/Managing-Stress.webp",

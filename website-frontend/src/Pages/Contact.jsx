@@ -1,9 +1,16 @@
-import React from "react";
+import React, { useState } from "react";
 import { FaEnvelope, FaPhone, FaMapMarkerAlt } from "react-icons/fa";
+import { useNavigate } from "react-router-dom";
 import imgcontact from "../assets/img/contact-pic.webp";
 import SEO from "../Component/SEO.jsx";
 
 export const Contact = () => {
+  const navigate = useNavigate();
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    navigate("/thank-you");
+  };
   return (
     <>
       <SEO
@@ -26,7 +33,7 @@ export const Contact = () => {
                 <div class="contact__widget__text">
                   <h5>Address</h5>
                   <p>
-                   Shop no. FF-20, Galleria Market, Gaur City 2, Greater Noida, Ghaziabad, Uttar Pradesh 201009
+                    Shop no. FF-20, Galleria Market, Gaur City 2, Greater Noida, Ghaziabad, Uttar Pradesh 201009
                   </p>
                   <br />
                   <p>
@@ -78,7 +85,7 @@ export const Contact = () => {
               <div class="col-lg-6 col-md-6">
                 <div class="contact__form">
                   <h3>Get in touch</h3>
-                  <form action="#">
+                  <form onSubmit={handleSubmit}>
                     <input type="text" placeholder="Name" />
                     <input type="text" placeholder="Email" />
                     <input type="text" placeholder="Website" />
