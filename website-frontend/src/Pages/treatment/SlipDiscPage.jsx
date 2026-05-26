@@ -3,7 +3,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
-import slipDiscImg from "../../assets/img/slip_disc_recovery.png";
+import slipDiscImg from "../../assets/img/slip_disc_recovery.webp";
 
 export function SlipDiscPage() {
   const faqSchema = {
@@ -85,9 +85,9 @@ export function SlipDiscPage() {
                 </p>
               </div>
               <div className="col-lg-6 text-center">
-                <img 
-                  src={slipDiscImg} 
-                  alt="Slip disc recovery without surgery homeopathy" 
+                <img
+                  src={slipDiscImg}
+                  alt="Slip disc recovery without surgery homeopathy"
                   className="img-fluid rounded shadow"
                   style={{ maxHeight: "400px" }}
                 />
@@ -195,7 +195,7 @@ export function SlipDiscPage() {
             </ul>
           </div>
         </section>
-                 <Appoinmentform/>    
+        <Appoinmentform />
 
         {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">

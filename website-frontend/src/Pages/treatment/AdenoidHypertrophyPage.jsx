@@ -3,7 +3,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
-import adenoidImg from "../../assets/img/adenoid_treatment_kids.png";
+import adenoidImg from "../../assets/img/adenoid_treatment_kids.webp";
 
 export function AdenoidHypertrophyPage() {
   const faqSchema = {
@@ -86,9 +86,9 @@ export function AdenoidHypertrophyPage() {
                 </p>
               </div>
               <div className="col-lg-6 text-center">
-                <img 
-                  src={adenoidImg} 
-                  alt="Adenoid hypertrophy treatment for kids without surgery" 
+                <img
+                  src={adenoidImg}
+                  alt="Adenoid hypertrophy treatment for kids without surgery"
                   className="img-fluid rounded shadow"
                   style={{ maxHeight: "400px" }}
                 />
@@ -197,7 +197,7 @@ export function AdenoidHypertrophyPage() {
             </ul>
           </div>
         </section>
-    <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* CTA SECTION */}

@@ -619,7 +619,7 @@ const Home = () => {
         redirectTarget: "_modal",
       });
 
-      // ❗ At this point, you do NOT get status immediately.
+      // At this point, you do NOT get status immediately.
       // You'll have to either:
       // (1) Poll the status via order ID using your `/verifpayment` API after some delay
       // OR
@@ -639,7 +639,7 @@ const Home = () => {
             headers: { Authorization: `Bearer ${token}` },
           }
         );
-        console.log("✅ Verified payment:", res.data);
+        console.log(" Verified payment:", res.data);
         if (res.data.status === true) {
           toast.success("Payment successful");
           navigate("/payment-success");

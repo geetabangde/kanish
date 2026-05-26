@@ -31,8 +31,8 @@ export default function AboutSection() {
                 backgroundSize: "cover",
                 backgroundPosition: "center",
                 // height: "365px",
-                height:"auto",
-                width:"auto",
+                height: "auto",
+                width: "auto",
                 position: "relative",
                 borderRadius: "10px",
                 overflow: "hidden",
@@ -44,22 +44,22 @@ export default function AboutSection() {
                 ref={videoRef}
                 src={aboutVideo}
                 style={{
-                  width: "100%", 
+                  width: "100%",
                   height: "100%",
-                //   objectFit: "cover",
-                objectFit: "contain",
-               backgroundColor: "#000"
+                  //   objectFit: "cover",
+                  objectFit: "contain",
+                  backgroundColor: "#000"
                 }}
-//             style={{
-//     height: "100%",
-//     width: "auto",
-//     maxWidth: "none",
-//     position: "absolute",
-//     top: "50%",
-//     left: "50%",
-//     transform: "translate(-50%, -50%)",
-//     backgroundColor: "#000",
-//   }}
+              //             style={{
+              //     height: "100%",
+              //     width: "auto",
+              //     maxWidth: "none",
+              //     position: "absolute",
+              //     top: "50%",
+              //     left: "50%",
+              //     transform: "translate(-50%, -50%)",
+              //     backgroundColor: "#000",
+              //   }}
               ></video>
 
               {/* CENTER BUTTON */}

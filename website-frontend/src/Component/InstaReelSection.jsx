@@ -85,7 +85,7 @@ const VideoCarousel = () => {
 
   return (
     <div style={{ padding: "20px", position: "relative" }}>
-   
+
       {/* <div className="section-title text-center mb-5">
         <span
           className="text-uppercase text-muted"
@@ -108,66 +108,66 @@ const VideoCarousel = () => {
         />
       </div> */}
 
-<div
-  className="video-section-header"
-  style={{
-    position: "relative",
-    marginBottom: "30px",
-  }}
->
-  {/* CENTER TITLE */}
-  <div className="section-title text-center">
-    <span
-      className="text-uppercase text-muted"
-      style={{ letterSpacing: "2px", fontSize: "13px" }}
-    >
-      Watch & Feel
-    </span>
+      <div
+        className="video-section-header"
+        style={{
+          position: "relative",
+          marginBottom: "30px",
+        }}
+      >
+        {/* CENTER TITLE */}
+        <div className="section-title text-center">
+          <span
+            className="text-uppercase text-muted"
+            style={{ letterSpacing: "2px", fontSize: "13px" }}
+          >
+            Watch & Feel
+          </span>
 
-    <h2 className="fw-bold mt-2" style={{ fontSize: "32px" }}>
-      Our Videos
-    </h2>
+          <h2 className="fw-bold mt-2" style={{ fontSize: "32px" }}>
+            Our Videos
+          </h2>
 
-    <div
-      style={{
-        width: "60px",
-        height: "3px",
-        backgroundColor: "#000",
-        margin: "12px auto 0",
-      }}
-    />
-  </div>
+          <div
+            style={{
+              width: "60px",
+              height: "3px",
+              backgroundColor: "#000",
+              margin: "12px auto 0",
+            }}
+          />
+        </div>
 
-  {/* RIGHT SIDE VIEW MORE */}
-  <Link
-    to="/youtube"
-    className="video-view-more-btn"
-    style={{
-      position: "absolute",
-      right: "0",
-      top: "60%",
-      transform: "translateY(-50%)",
-      textDecoration: "none",
-      padding: "10px 18px",
-      borderRadius: "30px",
-      border: "1.5px solid #000",
-      fontWeight: "600",
-      color: "rgb(37, 141, 120)",
-      transition: "all 0.3s ease",
-      background: "#fff",
-    }}
-    onMouseEnter={(e) => {
-      e.currentTarget.style.background = "rgb(37, 141, 120)";
-      e.currentTarget.style.color = "#fff";
-    }}
-    onMouseLeave={(e) => {
-      e.currentTarget.style.background = "#fff";
-      e.currentTarget.style.color = "rgb(37, 141, 120)";
-    }}
-  >
-    View More →
-  </Link>
-</div>
+        {/* RIGHT SIDE VIEW MORE */}
+        <Link
+          to="/youtube"
+          className="video-view-more-btn"
+          style={{
+            position: "absolute",
+            right: "0",
+            top: "60%",
+            transform: "translateY(-50%)",
+            textDecoration: "none",
+            padding: "10px 18px",
+            borderRadius: "30px",
+            border: "1.5px solid #000",
+            fontWeight: "600",
+            color: "rgb(37, 141, 120)",
+            transition: "all 0.3s ease",
+            background: "#fff",
+          }}
+          onMouseEnter={(e) => {
+            e.currentTarget.style.background = "rgb(37, 141, 120)";
+            e.currentTarget.style.color = "#fff";
+          }}
+          onMouseLeave={(e) => {
+            e.currentTarget.style.background = "#fff";
+            e.currentTarget.style.color = "rgb(37, 141, 120)";
+          }}
+        >
+          View More →
+        </Link>
+      </div>
       <Swiper
         spaceBetween={15}
         slidesPerView={1}
@@ -309,23 +309,3 @@ const VideoCarousel = () => {
 };
 
 export default VideoCarousel;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

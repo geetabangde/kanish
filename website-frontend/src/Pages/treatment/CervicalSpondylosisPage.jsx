@@ -3,7 +3,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from 'react-router-dom';
 import SEO from '../../Component/SEO.jsx'
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
-import cervicalImg from "../../assets/img/cervical_spondylosis_relief.png";
+import cervicalImg from "../../assets/img/cervical_spondylosis_relief.webp";
 
 export function CervicalSpondylosisPage() {
   const faqSchema = {
@@ -84,9 +84,9 @@ export function CervicalSpondylosisPage() {
                 </p>
               </div>
               <div className="col-lg-6 text-center">
-                <img 
-                  src={cervicalImg} 
-                  alt="Cervical Spondylosis neck pain relief homeopathy" 
+                <img
+                  src={cervicalImg}
+                  alt="Cervical Spondylosis neck pain relief homeopathy"
                   className="img-fluid rounded shadow"
                   style={{ maxHeight: "400px" }}
                 />
@@ -197,7 +197,7 @@ export function CervicalSpondylosisPage() {
           </div>
         </section>
 
-    <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* CTA SECTION */}

@@ -157,28 +157,7 @@ export function SinusitisPage() {
           </div>
         </section>
 
-        {/* FAQ SECTION */}
-        <section className="py-5">
-          <div className="container">
-            <h2 className="fw-bold mb-4 text-center">Frequently Asked Questions</h2>
-            <div className="accordion" id="sinusitisFaq">
-              {faqJsonLd.mainEntity.map((faq, index) => (
-                <div className="accordion-item mb-3 border rounded shadow-sm" key={index}>
-                  <h3 className="accordion-header" id={`heading${index}`}>
-                    <button className="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target={`#collapse${index}`} aria-expanded="false" aria-controls={`collapse${index}`}>
-                      {faq.name}
-                    </button>
-                  </h3>
-                  <div id={`collapse${index}`} className="accordion-collapse collapse" aria-labelledby={`heading${index}`} data-bs-parent="#sinusitisFaq">
-                    <div className="accordion-body text-muted">
-                      {faq.acceptedAnswer.text}
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+       
 
         {/* MANAGEMENT */}
         <section className="py-5">

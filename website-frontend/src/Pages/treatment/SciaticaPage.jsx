@@ -173,28 +173,6 @@ export function SciaticaPage() {
           </div>
         </section>
 
-        {/* FAQ SECTION */}
-        <section className="py-5 bg-white border-top border-bottom">
-          <div className="container">
-            <h2 className="fw-bold mb-4 text-center">Frequently Asked Questions</h2>
-            <div className="row justify-content-center">
-              <div className="col-md-8">
-                <div className="mb-4">
-                  <h5 className="fw-bold">What is Sciatica?</h5>
-                  <p className="text-muted">Sciatica is a condition characterized by pain that radiates along the path of the sciatic nerve, which runs from the lower back through the hips and buttocks and down each leg.</p>
-                </div>
-                <div className="mb-4">
-                  <h5 className="fw-bold">What are the common symptoms of Sciatica?</h5>
-                  <p className="text-muted">Common symptoms include lower back pain, pain radiating to one leg, burning or shooting pain, numbness, tingling, and weakness in the affected leg.</p>
-                </div>
-                <div className="mb-4">
-                  <h5 className="fw-bold">Can Sciatica be treated without surgery?</h5>
-                  <p className="text-muted">Yes, Sciatica can often be treated naturally without surgery through homeopathic treatments, lifestyle changes, and proper management which focus on long-term nerve healing.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
 
             <Appoinmentform/>    
 

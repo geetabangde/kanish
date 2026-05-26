@@ -972,7 +972,7 @@ const Home = () => {
 
 
 
-   
+
 
 
         {renderStepBar()}
