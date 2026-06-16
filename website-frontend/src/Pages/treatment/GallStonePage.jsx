@@ -6,6 +6,47 @@ import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import gallstoneImg from "../../assets/images/Gall_Stone.webp";
 
 export function GallStonePage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Gall Stone Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/gallbladder-stone-homeopathy/" }
+    ]
+  };
+
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can gallstones be treated without surgery?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, homeopathy offers effective non-surgical treatment to dissolve gallstones naturally and improve gallbladder function without the need for invasive procedures."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the common symptoms of gallbladder stones?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Common symptoms include intense pain in the upper right abdomen, nausea, vomiting, indigestion, and pain radiating to the back or right shoulder."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is homeopathy safe for gallstone relief?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, homeopathic medicines are natural, safe, and aim to treat the root cause of stone formation without any side effects."
+        }
+      }
+    ]
+  };
+
   return (
     <>
       <SEO
@@ -13,36 +54,7 @@ export function GallStonePage() {
         description="Treat gallbladder stones naturally. Avoid surgery with homeopathy."
         keywords="Gall Stone Treatment, Gall Bladder Stone, Cholelithiasis, Gall Stone Pain, Homeopathy for Gall Stones"
         canonical="https://www.kanishkhomeopathy.com/treatment/gallbladder-stone-homeopathy/"
-        jsonLd={{
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Can gallstones be treated without surgery?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, homeopathy offers effective non-surgical treatment to dissolve gallstones naturally and improve gallbladder function without the need for invasive procedures."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What are the common symptoms of gallbladder stones?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Common symptoms include intense pain in the upper right abdomen, nausea, vomiting, indigestion, and pain radiating to the back or right shoulder."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is homeopathy safe for gallstone relief?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, homeopathic medicines are natural, safe, and aim to treat the root cause of stone formation without any side effects."
-              }
-            }
-          ]
-        }}
+        jsonLd={[faqSchema, breadcrumb]}
       />
 
       <div className="bg-light text-dark">
@@ -72,9 +84,9 @@ export function GallStonePage() {
                 </p>
               </div>
               <div className="col-md-6 text-center">
-                <img 
-                  src={gallstoneImg} 
-                  alt="Gallstone relief without surgery" 
+                <img
+                  src={gallstoneImg}
+                  alt="Gallstone relief without surgery"
                   className="img-fluid rounded shadow-sm"
                   style={{ maxHeight: '300px' }}
                 />
@@ -183,7 +195,7 @@ export function GallStonePage() {
           </div>
         </section>
 
-            <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* CTA SECTION */}

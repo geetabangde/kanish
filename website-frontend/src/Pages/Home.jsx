@@ -1,5 +1,7 @@
-import React, { useState, useEffect } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import AppointmentHeader from '../Component/AppointmentHeader'
+import HomePage from '../Component/HomePage/HomePage'
+import InstaReelSection from '../Component/InstaReelSection'
 import {
   CModal,
   CModalBody,
@@ -25,11 +27,7 @@ import 'react-toastify/dist/ReactToastify.css'
 import { redirectDocument, useLocation, useNavigate } from 'react-router-dom'
 import axios from 'axios'
 import moment from 'moment'
-import { load } from '@cashfreepayments/cashfree-js';
 import '../scss/Admin/operator/addoperator.scss'
-import HomePage from "../Component/HomePage/HomePage"
-import InstaReelSection from "../Component/InstaReelSection"
-
 
 const steps = [
   { number: 1, label: 'Details' },
@@ -38,29 +36,32 @@ const steps = [
 ];
 
 
+const ensureCashfreeSdk = () =>
+  new Promise((resolve, reject) => {
+    if (typeof window.Cashfree === "function") {
+      resolve();
+      return;
+    }
+
+    const existingScript = document.querySelector("script[src='https://sdk.cashfree.com/js/v3/cashfree.js']");
+    if (existingScript) {
+      existingScript.addEventListener("load", resolve, { once: true });
+      existingScript.addEventListener("error", reject, { once: true });
+      return;
+    }
+
+    const script = document.createElement("script");
+    script.src = "https://sdk.cashfree.com/js/v3/cashfree.js";
+    script.async = true;
+    script.onload = resolve;
+    script.onerror = reject;
+    document.body.appendChild(script);
+  });
+
+
 
 const Home = () => {
   // return (
-
-
-
-  useEffect(() => {
-    const existingScript = document.querySelector("script[src='https://sdk.cashfree.com/js/v3/cashfree.js']");
-    if (existingScript) return;
-
-    const script = document.createElement("script");
-    script.src = "https://sdk.cashfree.com/js/v3/cashfree.js"; // v3 SDK
-    script.async = true;
-    script.onload = () => {
-      console.log("Cashfree SDK v3 Loaded");
-      toast.success("Cashfree SDK Loaded");
-    };
-    script.onerror = () => {
-      toast.error(" Failed to load Cashfree SDK");
-    };
-    document.body.appendChild(script);
-  }, []);
-
 
 
   const token = localStorage.getItem('token')
@@ -604,6 +605,8 @@ const Home = () => {
       if (!sessionId) return;
 
       console.log("Using Session ID:", sessionId);
+
+      await ensureCashfreeSdk();
 
       if (typeof window.Cashfree !== "function") {
         toast.error("Cashfree SDK not loaded");

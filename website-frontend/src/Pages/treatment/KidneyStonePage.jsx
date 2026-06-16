@@ -5,6 +5,16 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function KidneyStonePage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Kidney Stone Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/homeopathy-kidney-stone-removal/" }
+    ]
+  };
+
   return (
     <>
       <SEO
@@ -12,8 +22,18 @@ export function KidneyStonePage() {
         description="Clear kidney stones naturally without surgery. High success rate."
         keywords="Kidney Stone Treatment, Renal Calculi, Kidney Pain, Urinary Stones, Homeopathy for Kidney Stones"
         canonical="https://www.kanishkhomeopathy.com/treatment/homeopathy-kidney-stone-removal/"
+        jsonLd={[{
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can kidney stones be dissolved without surgery?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Yes, homeopathy offers effective non-surgical treatment to help dissolve and pass kidney stones naturally." }
+            }
+          ]
+        }, breadcrumb]}
       />
-
       <div className="bg-light text-dark">
 
         {/* HERO SECTION */}
@@ -143,7 +163,7 @@ export function KidneyStonePage() {
           </div>
         </section>
 
-                    <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* CTA SECTION */}

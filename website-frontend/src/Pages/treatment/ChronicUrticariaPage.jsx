@@ -5,14 +5,24 @@ import SEO from '../../Component/SEO.jsx'
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function ChronicUrticariaPage() {
-  return (
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Chronic Urticaria Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/chronic-urticaria" }
+    ]
+  };
 
+  return (
     <>
       <SEO
         title="Chronic Urticaria Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
         description="Understand chronic urticaria (chronic hives), its causes, symptoms, triggers, and natural homeopathic treatment for long-term relief. Expert care by Dr. Kapil Singh."
         keywords="Chronic Urticaria Treatment, Chronic Hives Homeopathy, Urticaria Symptoms, Skin Allergy Treatment, Itchy Hives Treatment, Natural Allergy Care"
         canonical="https://www.kanishkhomeopathy.com/treatment/chronic-urticaria"
+        jsonLd={breadcrumb}
       />
 
 
@@ -141,7 +151,7 @@ export function ChronicUrticariaPage() {
             </ul>
           </div>
         </section>
-                    <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* CTA SECTION */}

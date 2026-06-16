@@ -5,6 +5,16 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function SciaticaPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Sciatica Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/sciatica-pain-relief-greater-noida" }
+    ]
+  };
+
   const sciaticaFaqs = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -43,7 +53,7 @@ export function SciaticaPage() {
         description="Permanent relief from Sciatica pain without surgery. Consult Dr. Kapil."
         keywords="Sciatica Treatment, Sciatic Nerve Pain, Lower Back Pain, Leg Pain, Chronic Sciatica, Homeopathy for Sciatica"
         canonical="https://www.kanishkhomeopathy.com/treatment/sciatica-pain-relief-greater-noida"
-        jsonLd={sciaticaFaqs}
+        jsonLd={[sciaticaFaqs, breadcrumb]}
       />
 
       <div className="bg-light text-dark">
@@ -174,7 +184,7 @@ export function SciaticaPage() {
         </section>
 
 
-            <Appoinmentform/>    
+        <Appoinmentform />
 
         {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">

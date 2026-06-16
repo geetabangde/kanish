@@ -5,14 +5,24 @@ import SEO from '../../Component/SEO.jsx'
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function IBSPage() {
-  return (
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "IBS Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/ibs-irritable-bowel-syndrome-cure/" }
+    ]
+  };
 
+  return (
     <>
       <SEO
         title="Irritable Bowel Syndrome (IBS) Relief"
         description="Relieve IBS symptoms naturally. Root cause healing for digestion."
         keywords="IBS Treatment, Irritable Bowel Syndrome Homeopathy, Digestive Disorder Treatment, IBS Symptoms Causes, Natural IBS Care, Gut Health Homeopathy"
         canonical="https://www.kanishkhomeopathy.com/treatment/ibs-irritable-bowel-syndrome-cure/"
+        jsonLd={breadcrumb}
       />
 
 
@@ -141,7 +151,7 @@ export function IBSPage() {
             </ul>
           </div>
         </section>
-    <Appoinmentform/>    
+        <Appoinmentform />
 
         {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">

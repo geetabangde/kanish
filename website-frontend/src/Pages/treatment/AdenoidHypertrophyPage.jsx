@@ -6,6 +6,16 @@ import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import adenoidImg from "../../assets/img/adenoid_treatment_kids.webp";
 
 export function AdenoidHypertrophyPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Adenoid Hypertrophy Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/adenoid-hypertrophy-children-homeopathy/" }
+    ]
+  };
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -52,7 +62,7 @@ export function AdenoidHypertrophyPage() {
         description="Avoid surgery for childhood adenoids. Safe, sweet, and effective homeopathic medicines."
         keywords="Adenoid Hypertrophy Treatment, Enlarged Adenoids, Mouth Breathing in Children, Snoring Child, Homeopathy for Adenoids"
         canonical="https://www.kanishkhomeopathy.com/treatment/adenoid-hypertrophy-children-homeopathy/"
-        jsonLd={faqSchema}
+        jsonLd={[faqSchema, breadcrumb]}
       />
 
       <div className="bg-light text-dark">
@@ -191,7 +201,7 @@ export function AdenoidHypertrophyPage() {
               <li>Improving immunity through balanced nutrition.</li>
               <li>Avoiding exposure to smoke and pollution.</li>
               <li>Ensuring proper sleep and breathing hygiene.</li>
-              <li>Homeopathic treatment to reduce adenoid size naturally.</li>
+              <li>Homeopathic treatment to reduce adenoid size naturally. Read our <Link to="/blog/respiratory-diseases-homeopathy">Respiratory Diseases Blog</Link> for more details.</li>
               <li>Monitoring hearing and ear health.</li>
               <li>Regular follow-ups to track improvement.</li>
             </ul>

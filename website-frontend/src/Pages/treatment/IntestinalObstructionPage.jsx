@@ -5,6 +5,16 @@ import SEO from '../../Component/SEO.jsx'
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function IntestinalObstructionPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Intestinal Obstruction Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/intestinal-obstruction" }
+    ]
+  };
+
   return (
     <>
       <SEO
@@ -12,6 +22,7 @@ export function IntestinalObstructionPage() {
         description="Learn about intestinal obstruction, its causes, symptoms, diagnosis, and natural homeopathic treatment options. Expert digestive care by Dr. Kapil Singh at Kanishk Homeopathy."
         keywords="Intestinal Obstruction Treatment, Bowel Obstruction Homeopathy, Intestinal Blockage Symptoms, Digestive Obstruction Treatment, Natural Bowel Care, Gastrointestinal Disorders"
         canonical="https://www.kanishkhomeopathy.com/treatment/intestinal-obstruction"
+        jsonLd={breadcrumb}
       />
 
 
@@ -141,7 +152,7 @@ export function IntestinalObstructionPage() {
           </div>
         </section>
 
-            <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* CTA SECTION */}

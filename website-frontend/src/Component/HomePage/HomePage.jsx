@@ -1,5 +1,4 @@
 import React from "react";
-import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import { AiOutlineArrowRight } from "react-icons/ai";
 import { HomeopathyFAQ } from "../HomeopathyFAQ.jsx";
@@ -245,6 +244,8 @@ const Testimonials = () => {
                   src={services1}
                   alt="Allergic rhinitis and dust allergy relief homeopathy"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Allergic Rhinitis</h3>
 
@@ -260,6 +261,8 @@ const Testimonials = () => {
                   src={services2}
                   alt="Safe pediatric homeopathy for children's immunity"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Child Healthcare Problems</h3>
                 <div className="next-btn">
@@ -270,7 +273,7 @@ const Testimonials = () => {
             </Link>
             <Link to="/treatment/lumbar-spondylosis">
               <div className="services-card">
-                <img src={services3} alt="Lumber Spondylosis" loading="lazy" />
+                <img src={services3} alt="Lumber Spondylosis" loading="lazy" width="360" height="240" />
                 <h3 className="service-title">Lumber Spondylosis</h3>
                 <div className="next-btn">
                   {/* <span>Next</span> */}
@@ -284,6 +287,8 @@ const Testimonials = () => {
                   src={services4}
                   alt="Homeopathic management for diabetes and hypertension"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Life style Disorders</h3>
                 <div className="next-btn">
@@ -299,6 +304,8 @@ const Testimonials = () => {
                   src={services5}
                   alt="Trigeminal neuralgia nerve pain relief homeopathy"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Trigeminal Neuralgia</h3>
                 <div className="next-btn">
@@ -314,6 +321,8 @@ const Testimonials = () => {
                   src={services6}
                   alt="Homeopathic treatment for joint and knee pain"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Joint Pains</h3>
                 <div className="next-btn">
@@ -328,6 +337,8 @@ const Testimonials = () => {
                   src={services7}
                   alt="Sinusitis relief without surgery homeopathy"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Sinusitis</h3>
                 <div className="next-btn">
@@ -342,6 +353,8 @@ const Testimonials = () => {
                   src={services8}
                   alt="Adenoid hypertrophy treatment for kids without surgery"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Adenoid Hypertrophy</h3>
                 <div className="next-btn">
@@ -356,6 +369,8 @@ const Testimonials = () => {
                   src={services9}
                   alt="Cervical Spondylosis neck pain relief homeopathy"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Cervical Spondylosis</h3>
                 <div className="next-btn">
@@ -370,6 +385,8 @@ const Testimonials = () => {
                   src={services10}
                   alt="Slip disc recovery without surgery homeopathy"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Slip Disc</h3>
                 <div className="next-btn">
@@ -384,6 +401,8 @@ const Testimonials = () => {
                   src={services11}
                   alt="Kidney stone removal homeopathy"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Kidney Stone</h3>
                 <div className="next-btn">
@@ -399,6 +418,8 @@ const Testimonials = () => {
                   src={services12}
                   alt="Gallstone relief without surgery"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Gall Stone</h3>
                 <div className="next-btn">
@@ -409,7 +430,7 @@ const Testimonials = () => {
             </Link>
             <Link to="/treatment/ibs-irritable-bowel-syndrome-cure/">
               <div className="services-card">
-                <img src={services15} alt="IBS" loading="lazy" />
+                <img src={services15} alt="IBS" loading="lazy" width="360" height="240" />
                 <h3 className="service-title">
                   IBS (Irritable Bowel Syndrome)
                 </h3>
@@ -426,6 +447,8 @@ const Testimonials = () => {
                   src={services14}
                   alt="Homeopathic asthma management for children"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Asthama</h3>
                 <div className="next-btn">
@@ -440,6 +463,8 @@ const Testimonials = () => {
                   src={services13}
                   alt="Homeopathic treatment for Psoriasis and Acne"
                   loading="lazy"
+                  width="360"
+                  height="240"
                 />
                 <h3 className="service-title">Skin Complaints</h3>
                 <div className="next-btn">
@@ -478,6 +503,8 @@ const Testimonials = () => {
                 alt="About Kanishq Hospital"
                 className="img-fluid rounded-4  w-100 responsive-about-img"
                 loading="lazy"
+                width="720"
+                height="900"
               />
             </div>
 
@@ -521,6 +548,8 @@ const Testimonials = () => {
                   src={google}
                   alt="Google Reviews"
                   className="ms-3"
+                  width="180"
+                  height="72"
                   style={{
                     height: "10vh",
                     width: "auto",
@@ -810,6 +839,7 @@ const Testimonials = () => {
             <a
               href={gallery1}
               className="image-popup"
+              aria-label="Open gallery image 1"
               style={{
                 position: "absolute",
                 bottom: "10px",
@@ -836,6 +866,7 @@ const Testimonials = () => {
             <a
               href={gallery2}
               className="image-popup"
+              aria-label="Open gallery image 2"
               style={{
                 position: "absolute",
                 bottom: "10px",
@@ -862,6 +893,7 @@ const Testimonials = () => {
             <a
               href={gallery3}
               className="image-popup"
+              aria-label="Open gallery image 3"
               style={{
                 position: "absolute",
                 bottom: "10px",
@@ -888,6 +920,7 @@ const Testimonials = () => {
             <a
               href={gallery4}
               className="image-popup"
+              aria-label="Open gallery image 4"
               style={{
                 position: "absolute",
                 bottom: "10px",
@@ -914,6 +947,7 @@ const Testimonials = () => {
             <a
               href={gallery5}
               className="image-popup"
+              aria-label="Open gallery image 5"
               style={{
                 position: "absolute",
                 bottom: "10px",
@@ -940,6 +974,7 @@ const Testimonials = () => {
             <a
               href={gallery6}
               className="image-popup"
+              aria-label="Open gallery image 6"
               style={{
                 position: "absolute",
                 bottom: "10px",
@@ -966,6 +1001,7 @@ const Testimonials = () => {
             <a
               href={gallery7}
               className="image-popup"
+              aria-label="Open gallery image 7"
               style={{
                 position: "absolute",
                 bottom: "10px",
@@ -992,6 +1028,7 @@ const Testimonials = () => {
             <a
               href={gallery1}
               className="image-popup"
+              aria-label="Open gallery image 8"
               style={{
                 position: "absolute",
                 bottom: "10px",

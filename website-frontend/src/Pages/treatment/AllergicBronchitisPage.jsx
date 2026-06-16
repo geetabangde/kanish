@@ -5,14 +5,24 @@ import SEO from '../../Component/SEO.jsx'
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function AllergicBronchitisPage() {
-  return (
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Allergic Bronchitis Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/allergic-bronchitis" }
+    ]
+  };
 
+  return (
     <>
       <SEO
         title="Allergic Bronchitis Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
         description="Learn about allergic bronchitis, its causes, symptoms, diagnosis, and natural homeopathic treatment. Expert respiratory care by Dr. Kapil Singh at Kanishk Homeopathy."
         keywords="Allergic Bronchitis Treatment, Allergic Bronchitis Homeopathy, Chronic Cough Allergy, Bronchial Inflammation, Respiratory Allergy Treatment, Natural Bronchitis Care"
         canonical="https://www.kanishkhomeopathy.com/treatment/allergic-bronchitis"
+        jsonLd={breadcrumb}
       />
 
 
@@ -144,7 +154,7 @@ export function AllergicBronchitisPage() {
           </div>
         </section>
 
-    <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* CTA SECTION */}

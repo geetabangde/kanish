@@ -5,6 +5,16 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function ChildHealthcareProblemsPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Child Healthcare Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/pediatric-homeopathy-child-healthcare/" }
+    ]
+  };
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -51,7 +61,7 @@ export function ChildHealthcareProblemsPage() {
         description="Gentle, side-effect-free homeopathic medicines for child immunity and growth."
         keywords="Child Healthcare Problems, Pediatric Health Issues, Child Immunity Problems, Homeopathy for Children, Child Growth Issues, Natural Child Treatment"
         canonical="https://www.kanishkhomeopathy.com/treatment/pediatric-homeopathy-child-healthcare/"
-        jsonLd={faqSchema}
+        jsonLd={[faqSchema, breadcrumb]}
       />
 
       <div className="bg-light text-dark">
@@ -76,7 +86,7 @@ export function ChildHealthcareProblemsPage() {
               developmental conditions that affect infants and children during their growing years.
               These may involve immunity issues, frequent infections, digestive problems,
               nutritional deficiencies, behavioral concerns, or delayed growth and development.
-              Early identification and holistic care are essential for a child’s healthy future. 
+              Early identification and holistic care are essential for a child’s healthy future.
               Conditions like <Link to="/treatment/adenoid-hypertrophy-children-homeopathy/">Adenoid Hypertrophy</Link> are also common among children and can be effectively managed with homeopathy.
             </p>
           </div>
@@ -182,7 +192,7 @@ export function ChildHealthcareProblemsPage() {
           </div>
         </section>
 
-            <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* FAQ SECTION */}

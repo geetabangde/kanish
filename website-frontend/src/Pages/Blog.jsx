@@ -2,11 +2,58 @@ import React, { useState } from "react";
 import { BlogCard } from "../Component/blogCart.jsx";
 import SEO from "../Component/SEO.jsx";
 
+// Blog images - proper imports for production build
+import imgMigraine from "../assets/img/blog/details/migraine_blog.webp";
+import imgAnxiety from "../assets/img/blog/Managing-Stress.webp";
+import imgKidney from "../assets/img/blog/Kidney_Stones.webp";
+import imgSciatica3 from "../assets/img/blog/scitica3.webp";
+import imgCommonDiseases from "../assets/img/blog/understaing_common_diseases.webp";
+import imgSkinDiseases from "../assets/img/blog/Skin-diseases.webp";
+import imgFistula from "../assets/img/blog/Fistula-in-Ano.webp";
+import imgAsthma from "../assets/img/blog/astma.webp";
+import imgSinusitis2 from "../assets/img/blog/Sinusitis2.webp";
+import imgTrigeminal from "../assets/img/blog/Trigeminal-Neuralgia.webp";
+import imgLumbar from "../assets/img/blog/Lumbar-Spondylosis.webp";
+import imgSctica2 from "../assets/img/blog/sctica2.webp";
+import imgSciatica from "../assets/img/blog/Sciatica.webp";
+import imgVertigo2 from "../assets/img/blog/Vertigo2.webp";
+import imgTarsal from "../assets/img/blog/Tarsal_Tumour.webp";
+import imgPCOD from "../assets/img/blog/PCOD_Blog.webp";
+import imgVertigo from "../assets/img/blog/vertigo.webp";
+import imgAllergicBronchitis from "../assets/img/blog/Allergic_Bronchitis.webp";
+import imgAllergicRhinitis from "../assets/img/blog/Allergic_Rhinitis.webp";
+import imgGluten from "../assets/img/blog/Gluten_Intolerance2.webp";
+import imgIBS from "../assets/img/blog/IrritableBowelSyndrome.webp";
+
 const BLOGS = [
+  {
+    id: 28,
+    title: "Women's Health: PCOD, Leucorrhoea, Menstrual Disorders & Fibroids",
+    image: imgPCOD,
+    slug: "/blog/womens-health-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Jun 15, 2026",
+  },
+  {
+    id: 27,
+    title: "Homeopathy for Respiratory Diseases: Asthma, Sinusitis, Rhinitis & Adenoids",
+    image: imgAsthma,
+    slug: "/blog/respiratory-diseases-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Jun 09, 2026",
+  },
+    {
+    id: 23,
+    title: "Homeopathy for Digestive Health: IBS, Constipation, Acidity, Piles & Liver Care",
+    image: imgIBS,
+    slug: "/blog/homeopathy-for-digestive-health/",
+    author: "Dr. Kapil Singh",
+    date: "Jun 04, 2026",
+  },
   {
     id: 26,
     title: "Migraine: Causes, Symptoms & Homeopathic Treatment",
-    image: "/src/assets/img/blog/details/migraine_blog.webp",
+    image: imgMigraine,
     slug: "/news/migraine-homeopathic-treatment",
     author: "Dr. Kapil Singh",
     date: "May 28, 2026",
@@ -14,7 +61,7 @@ const BLOGS = [
   {
     id: 19,
     title: "Homeopathy for Anxiety: Managing Stress Naturally",
-    image: "/src/assets/img/blog/Managing-Stress.webp",
+    image: imgAnxiety,
     slug: "/news/homeopathy-for-anxiety-stress-relief",
     author: "Dr. Kapil Singh",
     date: "May 15, 2026",
@@ -22,7 +69,7 @@ const BLOGS = [
   {
     id: 18,
     title: "Natural Ways to Dissolve Kidney Stones without Surgery",
-    image: "/src/assets/img/blog/Kidney_Stones.webp",
+    image: imgKidney,
     slug: "/news/natural-ways-to-dissolve-kidney-stones",
     author: "Dr. Kapil Singh",
     date: "May 10, 2026",
@@ -30,7 +77,7 @@ const BLOGS = [
   {
     id: 17,
     title: "5 Benefits of Homeopathy for Sciatica Pain",
-    image: "/src/assets/img/blog/scitica3.webp",
+    image: imgSciatica3,
     slug: "/news/sciatica-homeopathy-benefits",
     author: "Dr. Kapil Singh",
     date: "May 05, 2026",
@@ -38,7 +85,7 @@ const BLOGS = [
   {
     id: 16,
     title: "Understanding Common Diseases in Homeopathy",
-    image: "/src/assets/img/blog/understaing_common_diseases.webp",
+    image: imgCommonDiseases,
     slug: "/news/common-diseases-homeopathy",
     author: "Dr. Kapil Singh",
     date: "Apr 15, 2026",
@@ -46,7 +93,7 @@ const BLOGS = [
   {
     id: 15,
     title: "Role of Homeopathy in Managing Skin Diseases",
-    image: "/src/assets/img/blog/Skin-diseases.webp",
+    image: imgSkinDiseases,
     slug: "/news/skin-diseases",
     author: "Dr. Kapil Singh",
     date: "Apr 10, 2026",
@@ -54,7 +101,7 @@ const BLOGS = [
   {
     id: 14,
     title: "Fistula-in-Ano: Natural & Non-Surgical Care",
-    image: "/src/assets/img/blog/Fistula-in-Ano.webp",
+    image: imgFistula,
     slug: "/news/fistula-in-ano",
     author: "Dr. Kapil Singh",
     date: "Apr 02, 2026",
@@ -62,7 +109,7 @@ const BLOGS = [
   {
     id: 13,
     title: "Asthma Symptoms Causes and Homeopathic Treatment",
-    image: "/src/assets/img/blog/astma.webp",
+    image: imgAsthma,
     slug: "/news/asthma",
     author: "Dr. Kapil Singh",
     date: "Mar 26, 2026",
@@ -70,7 +117,7 @@ const BLOGS = [
   {
     id: 11,
     title: "Sinusitis Symptoms Causes and Treatment",
-    image: "/src/assets/img/blog/Sinusitis2.webp",
+    image: imgSinusitis2,
     slug: "/news/sinu-sitis",
     author: "Dr. Kapil Singh",
     date: "Mar 15, 2026",
@@ -78,7 +125,7 @@ const BLOGS = [
   {
     id: 10,
     title: "Trigeminal Neuralgia Pain Explained",
-    image: "/src/assets/img/blog/Trigeminal-Neuralgia.webp",
+    image: imgTrigeminal,
     slug: "/news/trigeminalNeuralgia",
     author: "Dr. Kapil Singh",
     date: "Mar 8, 2026",
@@ -86,7 +133,7 @@ const BLOGS = [
   {
     id: 9,
     title: "Lumbar Spondylosis Causes and Relief",
-    image: "/src/assets/img/blog/Lumbar-Spondylosis.webp",
+    image: imgLumbar,
     slug: "/news/lumbarSpondylosis",
     author: "Dr. Kapil Singh",
     date: "Mar 03, 2026",
@@ -94,7 +141,7 @@ const BLOGS = [
   {
     id: 8,
     title: "Daily Habits That Worsen Sciatica Pain",
-    image: "/src/assets/img/blog/sctica2.webp",
+    image: imgSctica2,
     slug: "/news/sciatica-young-adults",
     author: "Dr. Kapil Singh",
     date: "Feb 15, 2026",
@@ -102,7 +149,7 @@ const BLOGS = [
   {
     id: 7,
     title: "Increasing Sciatica Problems in Young Adults",
-    image: "/src/assets/img/blog/scitica3.webp",
+    image: imgSciatica3,
     slug: "/news/sciatica-young-adults",
     author: "Dr. Kapil Singh",
     date: "Feb 10, 2026",
@@ -110,7 +157,7 @@ const BLOGS = [
   {
     id: 6,
     title: "Sciatica: Causes, Symptoms & Natural Relief",
-    image: "/src/assets/img/blog/Sciatica.webp",
+    image: imgSciatica,
     slug: "/news/sciatica-treatment",
     author: "Dr. Kapil Singh",
     date: "Feb 05, 2026",
@@ -118,7 +165,7 @@ const BLOGS = [
   {
     id: 5,
     title: "Vertigo: Causes & Natural Treatment",
-    image: "/src/assets/img/blog/Vertigo2.webp",
+    image: imgVertigo2,
     slug: "/news/Vertigo-treatment",
     author: "Dr. Kapil Singh",
     date: "Jan 26, 2026",
@@ -126,7 +173,7 @@ const BLOGS = [
   {
     id: 4,
     title: "Homeopathic Treatment for Tarsal Tumour",
-    image: "/src/assets/img/blog/Tarsal_Tumour.webp",
+    image: imgTarsal,
     slug: "/news/tarsal-tumour",
     author: "Dr. Kapil Singh",
     date: "Jan 15, 2026",
@@ -134,7 +181,7 @@ const BLOGS = [
   {
     id: 3,
     title: "Polycystic Ovarian Disease: Causes & Natural Treatment",
-    image: "/src/assets/img/blog/PCOD_Blog.webp",
+    image: imgPCOD,
     slug: "/news/pcod",
     author: "Dr. Kapil Singh",
     date: "Jan 05, 2025",
@@ -142,7 +189,7 @@ const BLOGS = [
   {
     id: 2,
     title: "Understanding and Managing Vertigo Naturally",
-    image: "/src/assets/img/blog/vertigo.webp",
+    image: imgVertigo,
     slug: "/news/vertigo",
     author: "Dr. Kapil Singh",
     date: "Dec 26, 2025",
@@ -150,7 +197,7 @@ const BLOGS = [
   {
     id: 1,
     title: "Allergic Bronchitis: Causes, Symptoms & Natural Care",
-    image: "/src/assets/img/blog/Allergic_Bronchitis.webp",
+    image: imgAllergicBronchitis,
     slug: "/news/allergic-bronchitis",
     author: "Dr. Kapil Singh",
     date: "Dec 12, 2025",
@@ -158,7 +205,7 @@ const BLOGS = [
   {
     id: 20,
     title: "Natural Relief Tips for Allergic Rhinitis",
-    image: "/src/assets/img/blog/Allergic_Rhinitis.webp",
+    image: imgAllergicRhinitis,
     slug: "/news/allergic-rhinitis",
     author: "Dr. Kapil Singh",
     date: "Nov 08, 2025",
@@ -166,11 +213,20 @@ const BLOGS = [
   {
     id: 21,
     title: "Healthy Ways to Manage Gluten Intolerance Naturally",
-    image: "/src/assets/img/blog/Gluten_Intolerance2.webp",
+    image: imgGluten,
     slug: "/news/gluten-intolerance",
     author: "Dr. Kapil Singh",
     date: "Oct 30, 2025",
   },
+  {
+    id: 22,
+    title: "Managing Irritable Bowel Syndrome Naturally with Homeopathy",
+    image: imgIBS,
+    slug: "/natural-ibs-treatment",
+    author: "Dr. Kapil Singh",
+    date: "Jul 29, 2025",
+  },
+
 ];
 
 export const Blog = () => {
@@ -212,7 +268,7 @@ export const Blog = () => {
       />
       <section className="blog mt-5">
         <div className="container">
-          <div className="row">
+          <div className="row mb-4">
             {BLOGS.slice(0, visibleCount).map((blog) => (
               <BlogCard key={blog.id} blog={blog} />
             ))}

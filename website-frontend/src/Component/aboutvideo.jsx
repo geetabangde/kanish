@@ -28,27 +28,25 @@ export default function AboutSection() {
             <div
               className="about__video set-bg"
               style={{
-                backgroundSize: "cover",
-                backgroundPosition: "center",
-                // height: "365px",
+                width: "100%",
                 height: "auto",
-                width: "auto",
                 position: "relative",
                 borderRadius: "10px",
                 overflow: "hidden",
-                padding: "0",
+                padding: 0,
               }}
             >
               {/* LOCAL VIDEO */}
               <video
                 ref={videoRef}
                 src={aboutVideo}
+                preload="auto"
+                playsInline
+                aria-label="About Kanishk Homeopathy clinic video"
                 style={{
                   width: "100%",
-                  height: "100%",
-                  //   objectFit: "cover",
+                  height: "auto",
                   objectFit: "contain",
-                  backgroundColor: "#000"
                 }}
               //             style={{
               //     height: "100%",
@@ -60,11 +58,14 @@ export default function AboutSection() {
               //     transform: "translate(-50%, -50%)",
               //     backgroundColor: "#000",
               //   }}
-              ></video>
+              >
+                <track kind="captions" src="/captions-empty.vtt" srcLang="en" label="English captions" />
+              </video>
 
               {/* CENTER BUTTON */}
               <button
                 onClick={togglePlay}
+                aria-label={isPlaying ? "Pause clinic video" : "Play clinic video"}
                 style={{
                   position: "absolute",
                   top: "50%",

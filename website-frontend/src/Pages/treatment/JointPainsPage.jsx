@@ -5,6 +5,16 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function JointPainsPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Joint Pain & Arthritis Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/joint-pain-arthritis-homeopathy/" }
+    ]
+  };
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -43,7 +53,7 @@ export function JointPainsPage() {
         description="Relieve chronic joint and knee pain naturally. Holistic arthritis care without side effects."
         keywords="Joint Pain Treatment, Arthritis Joint Pain, Knee Pain, Shoulder Pain, Chronic Joint Pain, Homeopathy for Joint Pain, Arthritis Treatment Greater Noida West"
         canonical="https://www.kanishkhomeopathy.com/treatment/joint-pain-arthritis-homeopathy/"
-        jsonLd={faqJsonLd}
+        jsonLd={[faqJsonLd, breadcrumb]}
       />
 
       <div className="bg-light text-dark">
@@ -64,12 +74,12 @@ export function JointPainsPage() {
           <div className="container">
             <h2 className="fw-bold mb-3">Joint Pain & Arthritis Relief</h2>
             <p className="fs-5 text-muted">
-              Joint pain refers to discomfort, inflammation, or stiffness in one or more joints of the body. 
-              It can affect knees, shoulders, hips, elbows, wrists, or fingers. 
+              Joint pain refers to discomfort, inflammation, or stiffness in one or more joints of the body.
+              It can affect knees, shoulders, hips, elbows, wrists, or fingers.
               Relieve chronic joint and knee pain naturally with holistic arthritis care without side effects.
             </p>
             <p className="fs-5 text-muted">
-              Our homeopathic approach ensures long-term recovery and improved quality of life. 
+              Our homeopathic approach ensures long-term recovery and improved quality of life.
               If you are also suffering from related conditions like <Link to="/treatment/sciatica-pain-relief-greater-noida">Sciatica</Link>, our specialized treatments can provide comprehensive relief.
             </p>
           </div>
@@ -177,7 +187,7 @@ export function JointPainsPage() {
         </section>
 
 
-            <Appoinmentform/>    
+        <Appoinmentform />
 
         {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">

@@ -5,6 +5,16 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function AsthmaPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Asthma Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/asthma-management-homeopathy/" }
+    ]
+  };
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -43,7 +53,7 @@ export function AsthmaPage() {
         description="Manage asthma naturally and reduce inhaler dependency. Safe homeopathic care."
         keywords="Asthma Treatment, Bronchial Asthma, Breathing Problem, Wheezing, Homeopathy for Asthma"
         canonical="https://www.kanishkhomeopathy.com/treatment/asthma-management-homeopathy/"
-        jsonLd={faqSchema}
+        jsonLd={[faqSchema, breadcrumb]}
       />
 
       <div className="bg-light text-dark">
@@ -79,7 +89,6 @@ export function AsthmaPage() {
         <section className="py-5 bg-white border-top border-bottom">
           <div className="container">
             <h2 className="fw-bold text-center mb-4">Common Symptoms</h2>
-
             <div className="row g-4">
               {[
                 "Shortness of breath",
@@ -98,7 +107,6 @@ export function AsthmaPage() {
                 </div>
               ))}
             </div>
-
           </div>
         </section>
 
@@ -109,7 +117,6 @@ export function AsthmaPage() {
             <p className="fs-5 text-muted">
               Asthma may develop due to a combination of genetic and environmental factors, including:
             </p>
-
             <ul className="fs-5 text-muted">
               <li>Family history of asthma or allergies</li>
               <li>Exposure to dust, pollen, or pet dander</li>
@@ -126,25 +133,12 @@ export function AsthmaPage() {
         <section className="py-5 bg-white border-top border-bottom">
           <div className="container">
             <h2 className="fw-bold mb-4 text-center">How is it Diagnosed?</h2>
-
             <div className="row g-4">
               {[
-                {
-                  title: "Physical Examination",
-                  desc: "Doctor listens to breathing sounds and checks symptoms."
-                },
-                {
-                  title: "Spirometry Test",
-                  desc: "Measures lung function and airflow obstruction."
-                },
-                {
-                  title: "Peak Flow Test",
-                  desc: "Assesses how well air moves out of lungs."
-                },
-                {
-                  title: "Allergy Testing",
-                  desc: "Identifies allergic triggers causing asthma."
-                }
+                { title: "Physical Examination", desc: "Doctor listens to breathing sounds and checks symptoms." },
+                { title: "Spirometry Test", desc: "Measures lung function and airflow obstruction." },
+                { title: "Peak Flow Test", desc: "Assesses how well air moves out of lungs." },
+                { title: "Allergy Testing", desc: "Identifies allergic triggers causing asthma." }
               ].map((item, index) => (
                 <div key={index} className="col-md-3 col-sm-6">
                   <div className="p-4 rounded bg-light border h-100 shadow-sm">
@@ -154,7 +148,6 @@ export function AsthmaPage() {
                 </div>
               ))}
             </div>
-
           </div>
         </section>
 
@@ -162,21 +155,19 @@ export function AsthmaPage() {
         <section className="py-5">
           <div className="container">
             <h2 className="fw-bold mb-3">Management & Treatment</h2>
-
             <ul className="fs-5 text-muted">
               <li>Avoid known allergens and triggers.</li>
               <li>Maintain clean and dust-free surroundings.</li>
               <li>Practice breathing exercises and yoga.</li>
               <li>Follow a healthy, immunity-boosting diet.</li>
-              <li>Homeopathic treatment to reduce dependency on inhalers.</li>
+              <li>Homeopathic treatment to reduce dependency on inhalers. Learn more in our <Link to="/blog/respiratory-diseases-homeopathy">Respiratory Diseases Guide</Link>.</li>
               <li>Long-term management for fewer asthma attacks.</li>
               <li>Regular medical monitoring for lung health.</li>
             </ul>
           </div>
         </section>
 
-    <Appoinmentform/>    
-
+        <Appoinmentform />
 
         {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">
@@ -185,12 +176,7 @@ export function AsthmaPage() {
             <p className="fs-5 mb-3">
               Get safe, effective, and long-term Asthma management with personalized care.
             </p>
-
-            <Link
-              className="btn btn-dark btn-lg px-4"
-              to="/"
-              state={{ scrollTo: "appointment-form" }}
-            >
+            <Link className="btn btn-dark btn-lg px-4" to="/" state={{ scrollTo: "appointment-form" }}>
               Book a Consultation
             </Link>
           </div>

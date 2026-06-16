@@ -6,6 +6,16 @@ import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import slipDiscImg from "../../assets/img/slip_disc_recovery.webp";
 
 export function SlipDiscPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Slip Disc Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/slip-disc-recovery-without-surgery/" }
+    ]
+  };
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -52,7 +62,7 @@ export function SlipDiscPage() {
         description="Effective recovery for Slip Disc and sciatica pain. Avoid surgery with natural healing."
         keywords="Slip Disc Treatment, Herniated Disc, Disc Prolapse, Sciatica Pain, Back Pain Treatment, Homeopathy for Slip Disc"
         canonical="https://www.kanishkhomeopathy.com/treatment/slip-disc-recovery-without-surgery/"
-        jsonLd={faqSchema}
+        jsonLd={[faqSchema, breadcrumb]}
       />
 
       <div className="bg-light text-dark">

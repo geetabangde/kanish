@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from "react";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import logo from "../assets/brand/kanishkhlogofinal-removebg-preview.webp";
 import {
@@ -69,7 +68,9 @@ const Footer = () => {
                 <Link to="/">
                   <img
                     src={logo}
-                    alt=""
+                    alt="Kanishk Homeopathy logo"
+                    width="180"
+                    height="120"
                     style={{
                       height: "17vh",
                       filter: "brightness(1.5) contrast(0.85) saturate(1.5)",
@@ -85,7 +86,10 @@ const Footer = () => {
             >
               <div class="footer__newslatter mb-5">
                 <form action="#">
-                  <input type="text" placeholder="Email" />
+                  <label className="visually-hidden" htmlFor="footer-email">
+                    Email address
+                  </label>
+                  <input id="footer-email" type="email" placeholder="Email" />
                   <button type="submit" class="site-btn">
                     Subscribe
                   </button>
@@ -97,6 +101,7 @@ const Footer = () => {
                 <Link
                   to="https://www.facebook.com/share/1KJyVYm5iv/"
                   target="_blank"
+                  aria-label="Kanishk Homeopathy on Facebook"
                 >
                   <FaFacebook />
                 </Link>
@@ -106,18 +111,21 @@ const Footer = () => {
                 <Link
                   to="https://www.instagram.com/kanishk_homeopathy/"
                   target="_blank"
+                  aria-label="Kanishk Homeopathy on Instagram"
                 >
                   <FaInstagram />
                 </Link>
                 <Link
                   to="https://wa.me/9548489614?text=Hello,%20I%20would%20like%20to%20request%20a%20consultation%20at%20Kanishk%20Homeopathy.%20Could%20you%20please%20share%20the%20available%20slots?"
                   target="_blank"
+                  aria-label="Chat with Kanishk Homeopathy on WhatsApp"
                 >
                   <FaWhatsapp />
                 </Link>
                 <Link
                   to="https://www.youtube.com/@KanishkHomeopathy"
                   target="_blank"
+                  aria-label="Kanishk Homeopathy on YouTube"
                 >
                   <FaYoutube />
                 </Link>

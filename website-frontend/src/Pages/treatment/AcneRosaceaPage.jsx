@@ -5,16 +5,24 @@ import SEO from '../../Component/SEO.jsx'
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function AcneRosaceaPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Acne Rosacea Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/acne-rosacea" }
+    ]
+  };
+
   return (
-
     <>
-
-
       <SEO
         title="Acne Rosacea Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
         description="Understand Acne Rosacea, its causes, symptoms, and natural homeopathic treatment options. Expert skin care guidance by Dr. Kapil Singh at Kanishk Homeopathy."
         keywords="Acne Rosacea Treatment, Rosacea Homeopathy, Facial Redness Treatment, Acne Rosacea Symptoms, Chronic Skin Redness, Natural Skin Care, Holistic Skin Treatment"
         canonical="https://www.kanishkhomeopathy.com/treatment/acne-rosacea"
+        jsonLd={breadcrumb}
       />
 
       <div className="bg-light text-dark">
@@ -140,10 +148,10 @@ export function AcneRosaceaPage() {
           </div>
         </section>
 
-    <Appoinmentform/>    
+        <Appoinmentform />
 
 
-    {/* CTA SECTION */}
+        {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">
           <div className="container">
             <h2 className="fw-bold mb-2">Struggling with Redness & Flare-ups?</h2>

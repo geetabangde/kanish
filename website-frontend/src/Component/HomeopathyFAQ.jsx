@@ -1,6 +1,5 @@
 import React, { useEffect } from "react";
 import Accordion from "react-bootstrap/Accordion";
-import "bootstrap/dist/css/bootstrap.min.css";
 
 const faqData = [
   {

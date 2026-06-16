@@ -4,14 +4,24 @@ import { Link } from 'react-router-dom';
 import SEO from '../../Component/SEO.jsx'
 
 export function VertigoPage() {
-  return (
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Vertigo Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/vertigo" }
+    ]
+  };
 
+  return (
     <>
         <SEO
           title="Vertigo Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
           description="Learn about Vertigo, its causes, symptoms, diagnosis, and safe natural homeopathic treatment options. Expert balance care at Kanishk Homeopathy."
           keywords="Vertigo Treatment, Dizziness Symptoms, Inner Ear Treatment, BPPV Homeopathy, Balance Disorder Treatment"
           canonical="https://www.kanishkhomeopathy.com/treatment/vertigo"
+          jsonLd={breadcrumb}
         />
     
 

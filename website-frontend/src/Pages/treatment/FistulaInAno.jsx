@@ -5,14 +5,24 @@ import SEO from '../../Component/SEO.jsx'
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function FistulaInAno() {
-  return (
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Fistula in Ano Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/fistula-in-ano" }
+    ]
+  };
 
+  return (
     <>
       <SEO
         title="Fistula in Ano Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
         description="Learn about Fistula in Ano, its causes, symptoms, diagnosis, and effective long-term natural homeopathic treatment. Expert guidance by Dr. Kapil Singh at Kanishk Homeopathy."
         keywords="Fistula in Ano Treatment, Anal Fistula Homeopathy, Fistula Symptoms Causes, Chronic Anal Fistula Treatment, Natural Fistula Care, Non-Surgical Fistula Treatment"
         canonical="https://www.kanishkhomeopathy.com/treatment/fistula-in-ano"
+        jsonLd={breadcrumb}
       />
 
 
@@ -141,7 +151,7 @@ export function FistulaInAno() {
           </div>
         </section>
 
-            <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* CTA SECTION */}

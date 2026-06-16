@@ -5,6 +5,47 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function SkinComplaintsPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Skin Diseases Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/skin-diseases-psoriasis-eczema/" }
+    ]
+  };
+
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can homeopathy treat chronic skin diseases like Psoriasis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, homeopathy provides a permanent and natural cure for chronic skin diseases like Psoriasis and Eczema by treating the root cause."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How safe is homeopathic treatment for skin allergies?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Homeopathic medicines are safe, gentle, and free from side effects, making them ideal for treating sensitive skin allergies and infections."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to stop allopathic creams while taking homeopathy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is generally advised to follow the doctor's guidance, but homeopathy aims to reduce dependency on suppressive creams over time."
+        }
+      }
+    ]
+  };
+
   return (
     <>
       <SEO
@@ -12,36 +53,7 @@ export function SkinComplaintsPage() {
         description="Permanent cure for chronic skin diseases. Safe & natural medicines."
         keywords="Skin Complaints Treatment, Skin Disorders, Skin Allergy, Eczema, Psoriasis, Acne Treatment, Homeopathy for Skin Problems"
         canonical="https://www.kanishkhomeopathy.com/treatment/skin-diseases-psoriasis-eczema/"
-        jsonLd={{
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Can homeopathy treat chronic skin diseases like Psoriasis?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, homeopathy provides a permanent and natural cure for chronic skin diseases like Psoriasis and Eczema by treating the root cause."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How safe is homeopathic treatment for skin allergies?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Homeopathic medicines are safe, gentle, and free from side effects, making them ideal for treating sensitive skin allergies and infections."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do I need to stop allopathic creams while taking homeopathy?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "It is generally advised to follow the doctor's guidance, but homeopathy aims to reduce dependency on suppressive creams over time."
-              }
-            }
-          ]
-        }}
+        jsonLd={[faqSchema, breadcrumb]}
       />
 
       <div className="bg-light text-dark">
@@ -169,7 +181,7 @@ export function SkinComplaintsPage() {
             </ul>
           </div>
         </section>
-                 <Appoinmentform/>    
+        <Appoinmentform />
 
         {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">

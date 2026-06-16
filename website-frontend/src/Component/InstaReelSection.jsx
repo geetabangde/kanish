@@ -58,15 +58,15 @@ const VideoCarousel = () => {
     videoRefs.current.forEach((video, i) => {
       if (!video) return;
       if (i === index) {
-        if (video.muted) {
+        if (video.paused || video.muted) {
           videoRefs.current.forEach((v, j) => {
             if (v && j !== index) {
               v.muted = true;
               v.pause();
             }
           });
-          video.muted = false;
           video.play().catch(() => { });
+          video.muted = false;
         } else {
           video.muted = true;
         }
@@ -207,19 +207,29 @@ const VideoCarousel = () => {
                   src={item.src}
                   muted
                   loop
-                  autoPlay
+                  autoPlay={index < 4}
                   playsInline
+                  preload={index < 4 ? "auto" : "metadata"}
+                  aria-label={item.title}
+                  onLoadedData={(event) => {
+                    if (index < 4) {
+                      event.currentTarget.play().catch(() => { });
+                    }
+                  }}
                   style={{
                     width: "100%",
                     height: "100%",
                     objectFit: "cover",
                     display: "block",
                   }}
-                />
+                >
+                  <track kind="captions" src="/captions-empty.vtt" srcLang="en" label="English captions" />
+                </video>
 
                 {/* Mute/Unmute Button */}
                 <button
                   onClick={() => handleMuteToggle(index)}
+                  aria-label={mutedStates[index] ? `Play ${item.title}` : `Mute ${item.title}`}
                   style={{
                     position: "absolute",
                     top: "50%",

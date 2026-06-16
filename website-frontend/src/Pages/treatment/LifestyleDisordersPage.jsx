@@ -6,6 +6,16 @@ import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 
 export function LifestyleDisordersPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Lifestyle Disorders Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/lifestyle-disorders-diabetes-hypertension/" }
+    ]
+  };
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -36,7 +46,7 @@ export function LifestyleDisordersPage() {
         description="Manage blood pressure and sugar levels naturally. Holistic lifestyle disorder care."
         keywords="Lifestyle Disorders Treatment, Chronic Lifestyle Diseases, Diabetes, Obesity, Hypertension, Stress Disorders, Homeopathy Treatment"
         canonical="https://www.kanishkhomeopathy.com/treatment/lifestyle-disorders-diabetes-hypertension/"
-        jsonLd={faqSchema}
+        jsonLd={[faqSchema, breadcrumb]}
       />
 
       <div className="bg-light text-dark">
@@ -65,7 +75,7 @@ export function LifestyleDisordersPage() {
             <p className="fs-5 text-muted">
               To learn more about our holistic healing philosophy, please visit our <Link to="/about">About Us</Link> page.
             </p>
-           
+
           </div>
         </section>
 
@@ -170,7 +180,7 @@ export function LifestyleDisordersPage() {
         </section>
 
 
-                    <Appoinmentform/>    
+        <Appoinmentform />
 
         {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">

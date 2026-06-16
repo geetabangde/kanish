@@ -6,6 +6,16 @@ import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import cervicalImg from "../../assets/img/cervical_spondylosis_relief.webp";
 
 export function CervicalSpondylosisPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Cervical Spondylosis Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/cervical-spondylosis-neck-pain/" }
+    ]
+  };
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -52,7 +62,7 @@ export function CervicalSpondylosisPage() {
         description="Relieve neck pain and stiffness naturally. Expert homeopathic care for Cervical Spondylosis."
         keywords="Cervical Spondylosis Treatment, Neck Pain Homeopathy, Cervical Spine Degeneration, Cervical Spondylosis Symptoms, Natural Neck Pain Treatment, Spine Health Homeopathy"
         canonical="https://www.kanishkhomeopathy.com/treatment/cervical-spondylosis-neck-pain/"
-        jsonLd={faqSchema}
+        jsonLd={[faqSchema, breadcrumb]}
       />
 
 

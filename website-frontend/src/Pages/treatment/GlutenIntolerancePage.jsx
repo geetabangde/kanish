@@ -5,6 +5,16 @@ import SEO from '../../Component/SEO.jsx'
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function GlutenIntolerancePage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Gluten Intolerance Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/gluten-intolerance" }
+    ]
+  };
+
   return (
     <>
       <SEO
@@ -12,6 +22,7 @@ export function GlutenIntolerancePage() {
         description="Learn about gluten intolerance including symptoms, causes, diagnosis, and management. Kanishk Homeopathy offers natural and personalised care for digestive health in Greater Noida West."
         keywords="Gluten Intolerance, Gluten Sensitivity Symptoms, Non Celiac Gluten Sensitivity, Digestive Problems Gluten, Gluten Intolerance Treatment, Natural Treatment for Gluten Intolerance, Homeopathy for Gluten Sensitivity, Kanishk Homeopathy"
         canonical="https://www.kanishkhomeopathy.com/treatment/gluten-intolerance"
+        jsonLd={breadcrumb}
       />
 
 
@@ -128,7 +139,7 @@ export function GlutenIntolerancePage() {
           </div>
         </section>
 
-                    <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* CTA SECTION */}

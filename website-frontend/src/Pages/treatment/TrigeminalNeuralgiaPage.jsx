@@ -6,6 +6,16 @@ import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import trigeminalNeuralgiaImg from "../../assets/images/TRIGEMINAL_NEURALGIA.webp";
 
 export function TrigeminalNeuralgiaPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Trigeminal Neuralgia Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/trigeminal-neuralgia-nerve-pain/" }
+    ]
+  };
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -44,7 +54,7 @@ export function TrigeminalNeuralgiaPage() {
         description="Relieve sharp facial and nerve pain naturally. Expert homeopathic neuralgia care."
         keywords="Trigeminal Neuralgia Treatment, Facial Nerve Pain, Trigeminal Nerve Disorder, Homeopathy for Neuralgia, Chronic Facial Pain"
         canonical="https://www.kanishkhomeopathy.com/treatment/trigeminal-neuralgia-nerve-pain/"
-        jsonLd={faqSchema}
+        jsonLd={[faqSchema, breadcrumb]}
       />
 
       <div className="bg-light text-dark">
@@ -75,9 +85,9 @@ export function TrigeminalNeuralgiaPage() {
                 </p>
               </div>
               <div className="col-md-6 text-center">
-                <img 
-                  src={trigeminalNeuralgiaImg} 
-                  alt="Trigeminal neuralgia nerve pain relief homeopathy" 
+                <img
+                  src={trigeminalNeuralgiaImg}
+                  alt="Trigeminal neuralgia nerve pain relief homeopathy"
                   className="img-fluid rounded shadow-sm"
                   style={{ maxHeight: '300px' }}
                 />
@@ -168,7 +178,7 @@ export function TrigeminalNeuralgiaPage() {
           </div>
         </section>
 
-       
+
 
         {/* MANAGEMENT */}
         <section className="py-5">

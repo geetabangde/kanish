@@ -1,28 +1,15 @@
 import React, { useState } from "react";
-import "bootstrap/dist/css/bootstrap.min.css";
 import logo from "../assets/brand/kanishkhlogofinal.webp";
-import { sygnet } from "../assets/brand/sygnet";
 import { HeaderTreatmentDropdown } from "./HeaderTreatmentDropdown";
-import {
-  CCloseButton,
-  CSidebar,
-  CSidebarBrand,
-  CSidebarFooter,
-  CSidebarHeader,
-  CSidebarToggler,
-} from "@coreui/react";
-import CIcon from "@coreui/icons-react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { FaBars, FaTimes } from "react-icons/fa";
 import {
   FaFacebook,
-  FaTwitter,
   FaInstagram,
-  FaDribbble,
   FaWhatsapp,
   FaYoutube,
 } from "react-icons/fa";
-import { FiPhone, FiClock, FiMapPin } from "react-icons/fi";
+import { FiMapPin } from "react-icons/fi";
 
 const Header = () => {
   const location = useLocation();
@@ -73,6 +60,7 @@ const Header = () => {
                 <Link
                   to="https://www.facebook.com/share/1KJyVYm5iv/"
                   target="blank"
+                  aria-label="Kanishk Homeopathy on Facebook"
                 >
                   <FaFacebook />
                 </Link>
@@ -82,18 +70,21 @@ const Header = () => {
                 <Link
                   to="https://www.instagram.com/kanishk_homeopathy/"
                   target="blank"
+                  aria-label="Kanishk Homeopathy on Instagram"
                 >
                   <FaInstagram />
                 </Link>
                 <Link
                   to="https://wa.me/9548489614?text=Hello,%20I%20would%20like%20to%20request%20a%20consultation%20at%20Kanishk%20Homeopathy.%20Could%20you%20please%20share%20the%20available%20slots?"
                   target="_blank"
+                  aria-label="Chat with Kanishk Homeopathy on WhatsApp"
                 >
                   <FaWhatsapp />
                 </Link>
                 <Link
                   to="https://www.youtube.com/@KanishkHomeopathy"
                   target="_blank"
+                  aria-label="Kanishk Homeopathy on YouTube"
                 >
                   <FaYoutube />
                 </Link>
@@ -107,15 +98,12 @@ const Header = () => {
         </div>
       </div>
 
-      <div class="container ">
-        <div
-          className="d-flex justify-content-between align-items-center px-3 py-2"
-          style={{ position: "relative", height: "13vh" }}
-        >
+      <div className="container">
+        <div className="header-main-row d-flex justify-content-between align-items-center px-3 py-2">
           {/* Logo (Left) */}
           <div className="header__logo">
             <Link to="/">
-              <img src={logo} alt="logo" className="heder_logo1" />
+              <img src={logo} alt="Kanishk Homeopathy logo" className="heder_logo1" width="180" height="72" />
             </Link>
           </div>
 
@@ -167,7 +155,13 @@ const Header = () => {
           </div>
 
           {/* Mobile Menu Icon (Right) */}
-          <div className="canvas__open" onClick={toggleMobileMenu}>
+          <button
+            type="button"
+            className="canvas__open"
+            onClick={toggleMobileMenu}
+            aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={isMobileMenuOpen}
+          >
             {isMobileMenuOpen ? (
               <div className="close-icon-center">
                 <FaTimes
@@ -179,7 +173,7 @@ const Header = () => {
             ) : (
               <FaBars />
             )}
-          </div>
+          </button>
         </div>
       </div>
       {/* Mobile side panel */}
@@ -195,6 +189,8 @@ const Header = () => {
               size={24}
               className="close-btn"
               onClick={toggleMobileMenu}
+              role="button"
+              aria-label="Close menu"
             />
           </div>
           <div className="header__logo">
@@ -202,6 +198,8 @@ const Header = () => {
               <img
                 src={logo}
                 alt="logo"
+                width="140"
+                height="56"
                 style={{ height: "7vh", marginTop: "-50%" }}
               />
             </Link>
@@ -260,6 +258,7 @@ const Header = () => {
             <Link
               to="https://www.facebook.com/share/1KJyVYm5iv/"
               target="blank"
+              aria-label="Kanishk Homeopathy on Facebook"
             >
               <FaFacebook />
             </Link>
@@ -269,6 +268,7 @@ const Header = () => {
             <Link
               to="https://www.instagram.com/kanishk_homeopathy/"
               target="_blank"
+              aria-label="Kanishk Homeopathy on Instagram"
             >
               <FaInstagram />
             </Link>
@@ -276,12 +276,14 @@ const Header = () => {
             <Link
               to="https://wa.me/9548489614?text=Hello,%20I%20would%20like%20to%20request%20a%20consultation%20at%20Kanishk%20Homeopathy.%20Could%20you%20please%20share%20the%20available%20slots?"
               target="_blank"
+              aria-label="Chat with Kanishk Homeopathy on WhatsApp"
             >
               <FaWhatsapp />
             </Link>
             <Link
               to="https://www.youtube.com/@KanishkHomeopathy"
               target="_blank"
+              aria-label="Kanishk Homeopathy on YouTube"
             >
               <FaYoutube />
             </Link>

@@ -5,6 +5,16 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 
 export function SinusitisPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Sinusitis Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/chronic-sinusitis-relief-homeopathy/" }
+    ]
+  };
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -43,7 +53,7 @@ export function SinusitisPage() {
         description="Stop recurring sinus infections naturally. Effective homeopathic relief for Sinusitis."
         keywords="Sinusitis Treatment, Sinus Infection, Chronic Sinusitis, Nasal Congestion, Sinus Headache, Homeopathy for Sinusitis"
         canonical="https://www.kanishkhomeopathy.com/treatment/chronic-sinusitis-relief-homeopathy/"
-        jsonLd={faqJsonLd}
+        jsonLd={[faqJsonLd, breadcrumb]}
       />
 
       <div className="bg-light text-dark">
@@ -157,7 +167,7 @@ export function SinusitisPage() {
           </div>
         </section>
 
-       
+
 
         {/* MANAGEMENT */}
         <section className="py-5">
@@ -169,14 +179,14 @@ export function SinusitisPage() {
               <li>Avoiding allergens and polluted environments.</li>
               <li>Staying well-hydrated.</li>
               <li>Using saline nasal sprays or rinses.</li>
-              <li>Homeopathic treatment for long-term sinus relief.</li>
+              <li>Homeopathic treatment for long-term sinus relief. Read our <Link to="/blog/respiratory-diseases-homeopathy">Respiratory Diseases Blog</Link> for more insights.</li>
               <li>Strengthening immunity through proper nutrition.</li>
               <li>Managing stress and ensuring adequate rest.</li>
             </ul>
           </div>
         </section>
 
-                 <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* CTA SECTION */}

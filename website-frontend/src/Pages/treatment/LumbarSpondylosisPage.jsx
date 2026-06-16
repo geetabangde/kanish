@@ -5,6 +5,16 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 
 export function LumbarSpondylosisPage() {
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Lumbar Spondylosis Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/lumbar-spondylosis" }
+    ]
+  };
+
   return (
     <>
       <SEO
@@ -12,6 +22,7 @@ export function LumbarSpondylosisPage() {
         description="Learn about Lumbar Spondylosis, its causes, symptoms, diagnosis, and natural homeopathic treatment options for long-term back pain relief."
         keywords="Lumbar Spondylosis Treatment, Lower Back Pain, Spine Degeneration, Spondylosis Homeopathy, Chronic Back Pain, Natural Spine Care"
         canonical="https://www.kanishkhomeopathy.com/treatment/lumbar-spondylosis"
+        jsonLd={breadcrumb}
       />
 
       <div className="bg-light text-dark">
@@ -140,7 +151,7 @@ export function LumbarSpondylosisPage() {
           </div>
         </section>
 
-           <Appoinmentform/>    
+        <Appoinmentform />
 
 
         {/* CTA SECTION */}
