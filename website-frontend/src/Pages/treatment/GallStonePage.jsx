@@ -25,7 +25,7 @@ export function GallStonePage() {
         "name": "Can gallstones be treated without surgery?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, homeopathy offers effective non-surgical treatment to dissolve gallstones naturally and improve gallbladder function without the need for invasive procedures."
+          "text": "Many people ask if gall stones can be managed without surgery, and the answer depends on the size, number, and symptoms of the stones. Mild cases may be supported with diet changes, medicines, and close medical supervision. Treatment aims to reduce pain, improve digestion, and lower the chance of future attacks."
         }
       },
       {
@@ -33,7 +33,15 @@ export function GallStonePage() {
         "name": "What are the common symptoms of gallbladder stones?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Common symptoms include intense pain in the upper right abdomen, nausea, vomiting, indigestion, and pain radiating to the back or right shoulder."
+          "text": "Gall bladder stones often cause pain in the upper right side of the abdomen, especially after fatty meals. Many people also feel nausea, bloating, vomiting, or discomfort that spreads to the back or shoulder. Some stones stay silent for years, which is why an ultrasound is often needed for a clear diagnosis."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What causes gallstones to form?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Gall stones usually form when bile contains too much cholesterol, too much pigment, or not enough substances that keep it balanced. Risk is higher with obesity, rapid weight loss, pregnancy, diabetes, a family history of stones, and a high-fat low-fiber diet. Understanding the cause helps guide prevention and treatment."
         }
       },
       {
@@ -41,7 +49,15 @@ export function GallStonePage() {
         "name": "Is homeopathy safe for gallstone relief?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, homeopathic medicines are natural, safe, and aim to treat the root cause of stone formation without any side effects."
+          "text": "Homeopathic care is often chosen by people looking for a gentle, individualized approach. It is important to remember that treatment should be matched to the person's symptoms and medical history. If pain is severe, fever appears, or vomiting continues, urgent medical evaluation is needed because complications can become serious quickly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When should I see a doctor for gallstone pain?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You should seek medical help if gallstone pain is strong, lasts for several hours, or returns often after meals. Fever, jaundice, vomiting, or pain with chills can suggest infection or blockage. A doctor can decide whether observation, medicines, or surgery is the safest option based on your test results and symptoms."
         }
       }
     ]
@@ -88,6 +104,8 @@ export function GallStonePage() {
                   src={gallstoneImg}
                   alt="Gallstone relief without surgery"
                   className="img-fluid rounded shadow-sm"
+                  width="720"
+                  height="540"
                   style={{ maxHeight: '300px' }}
                 />
               </div>

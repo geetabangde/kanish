@@ -1,10 +1,15 @@
 User-agent: *
 Allow: /
 Allow: /treatment/
-Allow: /treatment/*
 Allow: /news/
 Allow: /gallery/
 Disallow: /admin/
 Disallow: /auth/
+Disallow: /payment-success
+Disallow: /thank-you
+Disallow: /privacy-policy
+Disallow: /kanishqterms-codition
+Disallow: /*?*
+Disallow: /?*
 
 Sitemap: https://kanishkhomeopathy.com/sitemap.xml

@@ -1,11 +1,34 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import compression from 'vite-plugin-compression'
+import { minify } from 'html-minifier-terser'
+
+function htmlMinifyPlugin() {
+  return {
+    name: 'html-minify',
+    apply: 'build',
+    enforce: 'post',
+    async generateBundle(_, bundle) {
+      const htmlFile = Object.keys(bundle).find((file) => file.endsWith('.html'))
+      if (!htmlFile) return
+
+      bundle[htmlFile].source = await minify(bundle[htmlFile].source, {
+        collapseWhitespace: true,
+        removeComments: true,
+        removeRedundantAttributes: true,
+        useShortDoctype: true,
+        minifyCSS: true,
+        minifyJS: true,
+      })
+    },
+  }
+}
 
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [
     react(),
+    htmlMinifyPlugin(),
 
     // Gzip compression
     compression({

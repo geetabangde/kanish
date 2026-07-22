@@ -24,8 +24,43 @@ import imgAllergicBronchitis from "../assets/img/blog/Allergic_Bronchitis.webp";
 import imgAllergicRhinitis from "../assets/img/blog/Allergic_Rhinitis.webp";
 import imgGluten from "../assets/img/blog/Gluten_Intolerance2.webp";
 import imgIBS from "../assets/img/blog/IrritableBowelSyndrome.webp";
+import imgPsoriasis from "../assets/img/blog/psoriasis_remedies.webp";
+import imgDiabetes from "../assets/img/blog/diabetes_management.webp";
+import imgCervical from "../assets/img/blog/cervical_spondylosis_exercises.webp";
 
 const BLOGS = [
+  {
+    id: 32,
+    title: "Cervical Spondylosis: Combining Exercises and Homeopathy for Relief",
+    image: imgCervical,
+    slug: "/news/cervical-spondylosis-exercises-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Jul 17, 2026",
+  },
+  {
+    id: 31,
+    title: "Can Homeopathy Help Manage Diabetes Naturally?",
+    image: imgDiabetes,
+    slug: "/news/diabetes-management-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Jul 08, 2026",
+  },
+  {
+    id: 30,
+    title: "Homeopathic Remedies for Psoriasis Flares",
+    image: imgPsoriasis,
+    slug: "/news/homeopathic-remedies-for-psoriasis-flares",
+    author: "Dr. Kapil Singh",
+    date: "Jul 02, 2026",
+  },
+  {
+    id: 29,
+    title: "Homeopathy vs Allopathy for Kidney Stones",
+    image: imgKidney,
+    slug: "/news/homeopathy-vs-allopathy-kidneystone",
+    author: "Dr. Kapil Singh",
+    date: "Jun 25, 2026",
+  },
   {
     id: 28,
     title: "Women's Health: PCOD, Leucorrhoea, Menstrual Disorders & Fibroids",
@@ -42,7 +77,7 @@ const BLOGS = [
     author: "Dr. Kapil Singh",
     date: "Jun 09, 2026",
   },
-    {
+  {
     id: 23,
     title: "Homeopathy for Digestive Health: IBS, Constipation, Acidity, Piles & Liver Care",
     image: imgIBS,
@@ -254,6 +289,42 @@ export const Blog = () => {
         "position": index + 1,
         "url": `https://kanishkhomeopathy.com${blog.slug}`
       }))
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "Free Homeopathy Health Consultation Camp",
+      "description": "Kanishk Homeopathy organises free health consultation camps for patients suffering from chronic conditions like sciatica, sinusitis, allergic rhinitis, kidney stones, and digestive disorders. Get expert advice from Dr. Kapil Singh at no cost.",
+      "startDate": "2026-07-15T10:00:00+05:30",
+      "endDate": "2026-07-15T14:00:00+05:30",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "Kanishk Homeopathy Clinic",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "FF-20, Galleria Market, Gaur City 2",
+          "addressLocality": "Greater Noida West",
+          "addressRegion": "Uttar Pradesh",
+          "postalCode": "201009",
+          "addressCountry": "IN"
+        }
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Kanishk Homeopathy",
+        "url": "https://kanishkhomeopathy.com/"
+      },
+      "url": "https://kanishkhomeopathy.com/news",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://kanishkhomeopathy.com/news"
+      }
     }
   ];
 

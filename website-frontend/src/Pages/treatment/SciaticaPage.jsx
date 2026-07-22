@@ -24,7 +24,7 @@ export function SciaticaPage() {
         "name": "What is Sciatica?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sciatica is a condition characterized by pain that radiates along the path of the sciatic nerve, which runs from the lower back through the hips and buttocks and down each leg."
+          "text": "Sciatica is a condition characterized by pain that radiates along the path of the sciatic nerve, which runs from the lower back through the hips and buttocks and down each leg. It typically affects one side of the body and can range from a mild ache to sharp, burning pain that makes walking and sitting difficult."
         }
       },
       {
@@ -32,7 +32,7 @@ export function SciaticaPage() {
         "name": "What are the common symptoms of Sciatica?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Common symptoms include lower back pain, pain radiating to one leg, burning or shooting pain, numbness, tingling, and weakness in the affected leg."
+          "text": "Common symptoms of sciatica include lower back pain, pain radiating down one leg, burning or shooting sensations, numbness, tingling, and muscle weakness in the affected leg or foot. Pain typically worsens when sitting for long periods, sneezing, or coughing, and may make standing or walking uncomfortable for extended durations."
         }
       },
       {
@@ -40,7 +40,23 @@ export function SciaticaPage() {
         "name": "Can Sciatica be treated without surgery?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, Sciatica can often be treated naturally without surgery through homeopathic treatments, lifestyle changes, and proper management which focus on long-term nerve healing."
+          "text": "Yes, sciatica can often be treated effectively without surgery. Homeopathic treatment, physiotherapy, lifestyle modifications, postural correction, and targeted stretching exercises are widely used to relieve sciatic nerve compression. Homeopathy in particular focuses on long-term nerve healing and addressing the root cause rather than just suppressing pain temporarily."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What causes Sciatica pain to worsen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sciatica pain commonly worsens due to prolonged sitting, poor posture, sudden bending or twisting movements, obesity, sedentary lifestyle, and heavy lifting. Sleeping on a soft mattress, wearing high heels, and muscle tension in the piriformis area can also aggravate sciatic nerve pressure and intensify pain along the leg."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does Sciatica take to heal with homeopathic treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The healing time for sciatica with homeopathic treatment varies based on the severity and underlying cause. Mild cases may show improvement within 4 to 8 weeks, while chronic or severe sciatica may require 3 to 6 months of consistent treatment. Homeopathy works gradually by reducing nerve inflammation, strengthening the spine, and preventing recurrence for lasting relief."
         }
       }
     ]
@@ -50,7 +66,7 @@ export function SciaticaPage() {
     <>
       <SEO
         title="Sciatica Treatment in Greater Noida | Dr. Kapil Singh"
-        description="Permanent relief from Sciatica pain without surgery. Consult Dr. Kapil."
+        description="Get lasting sciatica pain relief in Greater Noida with personalized homeopathic care. Learn causes, symptoms, FAQs, and why homeopathy may help without surgery."
         keywords="Sciatica Treatment, Sciatic Nerve Pain, Lower Back Pain, Leg Pain, Chronic Sciatica, Homeopathy for Sciatica"
         canonical="https://www.kanishkhomeopathy.com/treatment/sciatica-pain-relief-greater-noida"
         jsonLd={[sciaticaFaqs, breadcrumb]}
@@ -78,6 +94,13 @@ export function SciaticaPage() {
               which runs from the lower back through the hips, buttocks, and down each leg. It usually occurs
               when the sciatic nerve is compressed due to a herniated disc, bone spur, or spinal narrowing.
               Sciatica can be acute or chronic and may significantly affect daily activities.
+            </p>
+            <p className="fs-5 text-muted">
+              Many people describe sciatica as a sharp, electric, burning, or pulling pain that moves from the
+              lower spine into the thigh or calf. It may come and go, or remain constant, and it often becomes
+              more noticeable after long sitting, lifting, bending, or sudden movement. In some patients, the
+              discomfort is not only pain but also numbness, weakness, or a feeling that the leg is not fully
+              supporting the body.
             </p>
           </div>
         </section>
@@ -126,6 +149,12 @@ export function SciaticaPage() {
               <li>Obesity or excess body weight</li>
               <li>Injury or trauma to the spine</li>
             </ul>
+            <p className="fs-5 text-muted">
+              Sciatica can also be triggered by muscle spasm in the lower back or piriformis region, repeated
+              strain from driving or desk work, and inactivity that weakens the core muscles supporting the spine.
+              When these problems continue for a long time, inflammation around the nerve can become chronic and
+              the pain may start to affect sleep, concentration, and mobility.
+            </p>
           </div>
         </section>
 
@@ -180,6 +209,21 @@ export function SciaticaPage() {
               <li>Stress management and adequate sleep.</li>
               <li>Consult for related issues like <Link to="/treatment/joint-pain-arthritis-homeopathy/">Joint Pains & Arthritis</Link>.</li>
             </ul>
+            <h3 className="fw-bold mt-4 mb-3">Why Homeopathy Works for Sciatica</h3>
+            <p className="fs-5 text-muted">
+              Homeopathy is often chosen because it does more than dull the pain. It aims to understand whether
+              the sciatica is driven by disc issues, inflammation, stiffness, muscle spasm, or nerve sensitivity,
+              then selects a remedy based on the full symptom picture. This individualized approach can support
+              better comfort, better mobility, and fewer repeat flare-ups over time. Many patients prefer it
+              because it is gentle, non-addictive, and suitable for long-term support alongside posture correction
+              and exercise.
+            </p>
+            <p className="fs-5 text-muted">
+              Patient FAQs commonly include questions like whether sciatica can improve without surgery, whether
+              sitting worsens the condition, and how to reduce recurrence. The practical answer is that early care
+              matters most. If you address posture, movement, and the underlying inflammation early, the chances of
+              chronic nerve irritation usually become much lower.
+            </p>
           </div>
         </section>
 

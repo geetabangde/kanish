@@ -25,7 +25,7 @@ export function SlipDiscPage() {
         "name": "What is Slip Disc?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Slip Disc, medically known as a herniated or prolapsed disc, occurs when the soft inner portion of an intervertebral disc bulges or slips out through its outer layer, potentially pressing on nearby nerves."
+          "text": "Slip Disc, medically known as a herniated or prolapsed disc, occurs when the soft inner portion of an intervertebral disc bulges or slips out through its outer layer, potentially pressing on nearby nerves. This causes pain, numbness, and weakness along the nerve path. It most commonly affects the lower back (lumbar) and neck (cervical) regions of the spine."
         }
       },
       {
@@ -33,7 +33,7 @@ export function SlipDiscPage() {
         "name": "What are the common symptoms of a Slip Disc?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Common symptoms include severe lower back or neck pain, pain radiating to arms or legs (sciatica), numbness, tingling, muscle weakness, and difficulty bending."
+          "text": "Common symptoms of Slip Disc include severe lower back or neck pain, pain radiating down the arms or legs (sciatica), numbness, tingling, muscle weakness, difficulty bending or standing, and pain that worsens with movement, coughing, or sneezing. Symptoms depend on which disc is affected and how much pressure is placed on surrounding nerves."
         }
       },
       {
@@ -41,7 +41,7 @@ export function SlipDiscPage() {
         "name": "Can Slip Disc be treated without surgery?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, many cases of Slip Disc can be effectively managed with natural homeopathic treatments, physiotherapy, and lifestyle adjustments, helping patients avoid surgery."
+          "text": "Yes, many cases of Slip Disc can be effectively managed without surgery using natural homeopathic treatments, physiotherapy, and lifestyle adjustments. Homeopathic remedies reduce nerve inflammation, relieve pain, and support disc healing. Most patients experience significant improvement with conservative treatment, avoiding the risks and recovery time associated with spinal surgery."
         }
       },
       {
@@ -49,7 +49,15 @@ export function SlipDiscPage() {
         "name": "How is Slip Disc diagnosed?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Diagnosis typically involves a physical examination, medical history review, and imaging tests like MRI or CT scans to confirm disc herniation."
+          "text": "Slip Disc diagnosis involves a thorough physical examination to assess pain, reflexes, muscle strength, and nerve function, along with a detailed medical history review. Imaging tests like MRI scan are the gold standard to confirm disc herniation and nerve compression. CT scans or X-rays may also be used to rule out other spinal conditions causing similar symptoms."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does Slip Disc take to heal with homeopathic treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Recovery time for Slip Disc with homeopathic treatment depends on the severity and duration of the condition. Mild to moderate cases typically show noticeable improvement within 6 to 12 weeks. Chronic or severe cases may require 3 to 6 months of consistent treatment. Homeopathy works by reducing nerve inflammation, relieving pain, and supporting the body's natural disc healing process."
         }
       }
     ]
@@ -59,7 +67,7 @@ export function SlipDiscPage() {
     <>
       <SEO
         title="Slip Disc Treatment Without Surgery"
-        description="Effective recovery for Slip Disc and sciatica pain. Avoid surgery with natural healing."
+        description="Get slip disc recovery without surgery in Greater Noida West. Learn causes, symptoms, FAQs, and why homeopathy may help with disc pain."
         keywords="Slip Disc Treatment, Herniated Disc, Disc Prolapse, Sciatica Pain, Back Pain Treatment, Homeopathy for Slip Disc"
         canonical="https://www.kanishkhomeopathy.com/treatment/slip-disc-recovery-without-surgery/"
         jsonLd={[faqSchema, breadcrumb]}
@@ -92,6 +100,12 @@ export function SlipDiscPage() {
                 </p>
                 <p className="fs-5 text-muted">
                   If you are experiencing neck pain associated with spinal issues, you may also want to read about <Link to="/treatment/cervical-spondylosis-neck-pain/">Cervical Spondylosis</Link>.
+                </p>
+                <p className="fs-5 text-muted">
+                  Symptoms can range from mild stiffness to severe radiating pain into the arm or leg. Some
+                  patients notice pain after lifting, sitting for long hours, or waking up from sleep, while others
+                  develop numbness or weakness that affects normal activities like walking, bending, or holding
+                  objects.
                 </p>
               </div>
               <div className="col-lg-6 text-center">
@@ -150,6 +164,11 @@ export function SlipDiscPage() {
               <li>Spinal injury or trauma</li>
               <li>Repetitive stress on the spine</li>
             </ul>
+            <p className="fs-5 text-muted">
+              Slip disc pain often becomes worse when the supporting muscles are weak and the spine is under
+              repeated pressure. Long driving hours, desk work, sudden twisting, and poor bending habits can all
+              contribute to disc bulging or make an existing problem flare up again.
+            </p>
           </div>
         </section>
 
@@ -203,6 +222,19 @@ export function SlipDiscPage() {
               <li>Homeopathic treatment for long-term recovery.</li>
               <li>Adequate rest and stress management.</li>
             </ul>
+            <h3 className="fw-bold mt-4 mb-3">Why Homeopathy Works for Slip Disc</h3>
+            <p className="fs-5 text-muted">
+              Homeopathy is used for slip disc because it focuses on reducing pain, inflammation, and nerve
+              irritation while also addressing the body's tendency to repeat the problem. The treatment is chosen
+              according to the exact type of pain, whether it is sharp, aching, burning, or shooting, and whether
+              it worsens from movement, sitting, or coughing. That makes care more individualized and often easier
+              to continue long term.
+            </p>
+            <p className="fs-5 text-muted">
+              Patient FAQs usually ask whether surgery is necessary, how long recovery takes, and whether the disc
+              can heal naturally. The answer depends on severity, but many people improve with a proper mix of
+              posture correction, strengthening, and supportive homeopathic care.
+            </p>
           </div>
         </section>
         <Appoinmentform />

@@ -3,6 +3,45 @@ import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from '../../Component/SEO';
 
+const kidneyHowTo = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Natural Ways to Dissolve Kidney Stones without Surgery",
+  "description": "A step-by-step guide to managing and dissolving kidney stones naturally using hydration, diet, and homeopathic care.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Increase Daily Water Intake",
+      "text": "Drink at least 8–10 glasses of water daily to dilute minerals in urine, prevent crystal formation, and flush out small stones naturally."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Adjust Your Diet",
+      "text": "Reduce sodium and animal protein intake. Eat more fruits and vegetables to maintain healthy urinary pH and reduce calcium oxalate buildup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Use Natural Fluids",
+      "text": "Drink lemon juice (rich in citrate) and barley water regularly to help break down small kidney stones and cleanse the urinary tract."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Avoid High-Oxalate Foods",
+      "text": "Limit spinach, beets, and nuts if you are prone to calcium oxalate stones. Consult a specialist to tailor restrictions to your stone type."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Start Homeopathic Treatment",
+      "text": "Consult a homeopathic doctor for individualized remedies like Berberis Vulgaris, Lycopodium, or Cantharis to dissolve stones and relieve pain without surgery."
+    }
+  ]
+};
+
 export const KidneyStones_Blog = () => {
   return (
     <>
@@ -11,6 +50,7 @@ export const KidneyStones_Blog = () => {
         description="Discover effective natural ways to dissolve kidney stones without surgery. Learn about hydration, diet, and homeopathic management for long-term relief."
         keywords="Kidney Stones Treatment, Dissolve Kidney Stones Naturally, Kidney Stone Symptoms, Homeopathy for Kidney Stones, Renal Calculi, Non-Surgical Kidney Stone Removal"
         canonical="https://www.kanishkhomeopathy.com/news/natural-ways-to-dissolve-kidney-stones"
+        jsonLd={kidneyHowTo}
       />
 
       <section className="blog-details spad">

@@ -19,7 +19,7 @@ export function KidneyStonePage() {
     <>
       <SEO
         title="Best Kidney Stone Homeopathic Doctor in Greater Noida West"
-        description="Clear kidney stones naturally without surgery. High success rate."
+        description="Get natural kidney stone care in Greater Noida West with homeopathy. Learn causes, symptoms, FAQs, and how homeopathic treatment may help without surgery."
         keywords="Kidney Stone Treatment, Renal Calculi, Kidney Pain, Urinary Stones, Homeopathy for Kidney Stones"
         canonical="https://www.kanishkhomeopathy.com/treatment/homeopathy-kidney-stone-removal/"
         jsonLd={[{
@@ -29,7 +29,42 @@ export function KidneyStonePage() {
             {
               "@type": "Question",
               "name": "Can kidney stones be dissolved without surgery?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Yes, homeopathy offers effective non-surgical treatment to help dissolve and pass kidney stones naturally." }
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, homeopathy offers effective non-surgical treatment to help dissolve and pass kidney stones naturally. Remedies like Berberis Vulgaris, Lycopodium, and Cantharis work by correcting metabolic imbalance, reducing stone formation, and relieving urinary pain without the need for invasive procedures or surgery."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are the early warning signs of kidney stones?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Early signs include severe pain in the back or side below the ribs, pain radiating to the lower abdomen and groin, burning sensation during urination, frequent urge to urinate, cloudy or foul-smelling urine, nausea, and blood in urine. Recognising these symptoms early helps in timely and effective treatment."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What foods should I avoid if I have kidney stones?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "If you have kidney stones, avoid high-oxalate foods like spinach, beets, and nuts. Reduce intake of table salt, animal proteins, and sugary drinks. Limit vitamin C supplements in excess. A diet rich in fruits, vegetables, and adequate water helps prevent stone formation and supports homeopathic treatment."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much water should I drink to prevent kidney stones?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You should drink at least 8 to 10 glasses of water daily to prevent kidney stones. Adequate hydration dilutes urine, reduces mineral concentration, and helps flush out small stones naturally. Lemon water and barley water are also beneficial as they contain natural compounds that inhibit stone formation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can kidney stones come back after treatment?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, kidney stones can recur if underlying causes like dehydration, poor diet, or metabolic disorders are not addressed. Homeopathic treatment helps reduce recurrence by correcting the root metabolic imbalance. Combined with dietary changes, adequate hydration, and regular follow-ups, the risk of kidney stone recurrence can be significantly reduced."
+              }
             }
           ]
         }, breadcrumb]}
@@ -56,6 +91,12 @@ export function KidneyStonePage() {
               salts that form inside the kidneys. They develop when urine becomes concentrated,
               allowing minerals to crystallize and stick together. Kidney stones can vary in size
               and may cause severe pain when passing through the urinary tract.
+            </p>
+            <p className="fs-5 text-muted">
+              Depending on their size and location, kidney stones may remain silent for a long time or cause
+              sudden pain that comes in waves. Some stones pass naturally, while others may block urine flow and
+              require medical attention. People often notice the problem only after severe flank pain, burning
+              urination, or blood in urine appears.
             </p>
           </div>
         </section>
@@ -104,6 +145,12 @@ export function KidneyStonePage() {
               <li>Urinary tract infections</li>
               <li>Certain medical conditions and medications</li>
             </ul>
+            <p className="fs-5 text-muted">
+              A low-fluid lifestyle, too much packaged food, sweating without proper hydration, and recurring
+              urinary infections can all make the urine more concentrated and increase stone formation. In some
+              cases, there may also be an inherited tendency to form stones more easily, which is why prevention
+              becomes just as important as treatment.
+            </p>
           </div>
         </section>
 
@@ -160,6 +207,18 @@ export function KidneyStonePage() {
                 Related Treatment: <Link to="/treatment/gallbladder-stone-homeopathy/">Gall Stone Homeopathic Treatment</Link>
               </li>
             </ul>
+            <h3 className="fw-bold mt-4 mb-3">Why Homeopathy Works for Kidney Stones</h3>
+            <p className="fs-5 text-muted">
+              Homeopathy is used for kidney stones because it is aimed at the person, not only the stone. The
+              treatment plan may help with pain, urinary burning, stone recurrence tendency, and the metabolic
+              imbalance that contributes to repeated stone formation. It is especially useful for patients who
+              want a non-surgical, gentle option for ongoing support, along with hydration and diet changes.
+            </p>
+            <p className="fs-5 text-muted">
+              Patient FAQs often focus on whether stones can come back, which foods should be avoided, and how much
+              water is enough. The key is consistent prevention: enough fluids, sensible diet, and treatment that
+              looks at the underlying tendency rather than only the immediate episode.
+            </p>
           </div>
         </section>
 

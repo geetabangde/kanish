@@ -4,6 +4,44 @@ import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import { Link } from 'react-router-dom'
 import SEO from '../../Component/SEO';
 
+const rhinitisHowTo = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Manage Allergic Rhinitis Naturally",
+  "description": "Step-by-step natural remedies and homeopathic tips to relieve allergic rhinitis symptoms including sneezing, runny nose, and nasal congestion.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Identify and Avoid Allergens",
+      "text": "Keep living spaces clean, wash bedding weekly, use air purifiers, and avoid exposure to dust, smoke, pollen, and pet dander to reduce allergic triggers."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Practice Steam Inhalation",
+      "text": "Inhale steam daily to open blocked nasal passages, soothe irritation, and relieve sinus pressure caused by allergic rhinitis."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Stay Well Hydrated",
+      "text": "Drink adequate water throughout the day to thin nasal secretions, keep passages moist, and reduce dryness caused by allergens."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Follow an Anti-Inflammatory Diet",
+      "text": "Eat fruits, vegetables, turmeric, ginger, and nuts regularly to reduce allergic inflammation and support respiratory health naturally."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Start Homeopathic Treatment",
+      "text": "Consult a homeopathic doctor for constitutional remedies like Allium Cepa, Arsenicum Album, or Sabadilla to regulate immune sensitivity and provide lasting relief."
+    }
+  ]
+};
 
 export const AllergicRhinitis_Blog = () => {
   return (
@@ -13,6 +51,7 @@ export const AllergicRhinitis_Blog = () => {
         description="Allergic Rhinitis explained in detail – causes, symptoms, triggers, and effective natural homeopathic relief. Expert insights by Dr. Kapil Singh."
         keywords="Allergic Rhinitis, Hay Fever, Nasal Allergy Symptoms, Allergic Rhinitis Causes, Homeopathic Treatment for Allergic Rhinitis, Natural Allergy Relief"
         canonical="https://www.kanishkhomeopathy.com/blog/allergic-rhinitis"
+        jsonLd={rhinitisHowTo}
       />
 
       <section class="blog-details spad">

@@ -23,7 +23,11 @@ const AppointmentHeader = () => {
   role="button"
   tabIndex={0}
   aria-label="Book an appointment"
-  style={{ backgroundImage: `url(${AppointmentHeaderimg})` }}
+  style={{
+    backgroundImage: `url(${AppointmentHeaderimg})`,
+    aspectRatio: "16 / 9",
+    minHeight: "280px",
+  }}
 >
 </section>
 

@@ -161,49 +161,180 @@ const Testimonials = () => {
         description="Kanishk Homeopathy is a trusted homeopathy clinic in Greater Noida West offering safe, natural, and personalized treatment for sinusitis, allergic rhinitis,sciatica pain,sciatica treatment, vertigo, and chronic conditions."
         keywords="Kanishk Homeopathy, government homeo hospital near me,homeopathic medicine near me,homeo doctor,allergic rhinitis and fever,sinus problems,allergic rhinitis,sinusitis treatment,Sciatica treatment,sinusitis,Sciatica pain,homeopathy,vertigo,Sciatica,homeopathic medicine,homeo medicine"
         canonical="https://kanishkhomeopathy.com/"
-        jsonLd={{
-          "@context": "https://schema.org",
-          "@type": "Physician",
-          name: "Dr. Kapil Singh",
-          jobTitle: "Homeopathic Doctor",
-          worksFor: {
-            "@type": "MedicalClinic",
-            name: "Kanishk Homeopathy",
-          },
-          medicalSpecialty: "Homeopathic",
-          url: "https://kanishkhomeopathy.com/",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "FF-20, City Galleria Market, Gaur City 2",
-            addressLocality: "Greater Noida West",
-            addressRegion: "Uttar Pradesh",
-            postalCode: "201009",
-            addressCountry: "IN",
-          },
-          availableService: [
-            { "@type": "MedicalTherapy", name: "Allergic Rhinitis Treatment" },
-            { "@type": "MedicalTherapy", name: "Sciatica Treatment" },
-            { "@type": "MedicalTherapy", name: "Sinusitis Treatment" },
-            { "@type": "MedicalTherapy", name: "Vertigo Treatment" },
-            { "@type": "MedicalTherapy", name: "IBS Treatment" },
-            { "@type": "MedicalTherapy", name: "Asthma Treatment" },
-            { "@type": "MedicalTherapy", name: "Kidney Stone Treatment" },
-            { "@type": "MedicalTherapy", name: "Skin Complaints Treatment" },
-            { "@type": "MedicalTherapy", name: "Joint Pains Treatment" },
-            {
-              "@type": "MedicalTherapy",
-              name: "Cervical Spondylosis Treatment",
+        jsonLd={[
+          {
+            "@context": "https://schema.org",
+            "@type": "LocalBusiness",
+            "name": "Kanishk Homeopathy",
+            "url": "https://kanishkhomeopathy.com/",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "FF-20, City Galleria Market, Gaur City 2",
+              "addressLocality": "Greater Noida West",
+              "addressRegion": "Uttar Pradesh",
+              "postalCode": "201009",
+              "addressCountry": "IN"
             },
-            { "@type": "MedicalTherapy", name: "Lumbar Spondylosis Treatment" },
-            {
-              "@type": "MedicalTherapy",
-              name: "Trigeminal Neuralgia Treatment",
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.8",
+              "reviewCount": "52"
             },
-            { "@type": "MedicalTherapy", name: "Slip Disc Treatment" },
-            { "@type": "MedicalTherapy", name: "Gall Stone Treatment" },
-            { "@type": "MedicalTherapy", name: "Fistula-in-Ano Treatment" },
-          ],
-        }}
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                "opens": "09:00",
+                "closes": "20:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Sunday",
+                "opens": "10:00",
+                "closes": "14:00"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": "Kanishk Homeopathy Introduction",
+            "description": "Welcome to Kanishk Homeopathy clinic.",
+            "thumbnailUrl": "https://kanishkhomeopathy.com/video-thumbnail.jpg",
+            "uploadDate": "2023-08-01T08:00:00+08:00",
+            "duration": "PT2M",
+            "contentUrl": "https://kanishkhomeopathy.com/intro-video.mp4"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Physician",
+            "name": "Dr. Kapil Singh",
+            "jobTitle": "Homeopathic Doctor",
+            "worksFor": {
+              "@type": "MedicalClinic",
+              "name": "Kanishk Homeopathy"
+            },
+            "medicalSpecialty": "Homeopathic",
+            "url": "https://kanishkhomeopathy.com/",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "FF-20, City Galleria Market, Gaur City 2",
+              "addressLocality": "Greater Noida West",
+              "addressRegion": "Uttar Pradesh",
+              "postalCode": "201009",
+              "addressCountry": "IN"
+            },
+            "availableService": [
+              { "@type": "MedicalTherapy", "name": "Allergic Rhinitis Treatment" },
+              { "@type": "MedicalTherapy", "name": "Sciatica Treatment" },
+              { "@type": "MedicalTherapy", "name": "Sinusitis Treatment" },
+              { "@type": "MedicalTherapy", "name": "Vertigo Treatment" },
+              { "@type": "MedicalTherapy", "name": "IBS Treatment" },
+              { "@type": "MedicalTherapy", "name": "Asthma Treatment" },
+              { "@type": "MedicalTherapy", "name": "Kidney Stone Treatment" },
+              { "@type": "MedicalTherapy", "name": "Skin Complaints Treatment" },
+              { "@type": "MedicalTherapy", "name": "Joint Pains Treatment" },
+              {
+                "@type": "MedicalTherapy",
+                "name": "Cervical Spondylosis Treatment"
+              },
+              { "@type": "MedicalTherapy", "name": "Lumbar Spondylosis Treatment" },
+              {
+                "@type": "MedicalTherapy",
+                "name": "Trigeminal Neuralgia Treatment"
+              },
+              { "@type": "MedicalTherapy", "name": "Slip Disc Treatment" },
+              { "@type": "MedicalTherapy", "name": "Gall Stone Treatment" },
+              { "@type": "MedicalTherapy", "name": "Fistula-in-Ano Treatment" }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "SiteLinksSearchBox",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://kanishkhomeopathy.com/?q={search_term_string}"
+            },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://kanishkhomeopathy.com/?q={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "name": "Site Navigation",
+            "itemListElement": [
+              {
+                "@type": "SiteNavigationElement",
+                "position": 1,
+                "name": "Home",
+                "url": "https://kanishkhomeopathy.com/"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 2,
+                "name": "About",
+                "url": "https://kanishkhomeopathy.com/about"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 3,
+                "name": "Get in Touch",
+                "url": "https://kanishkhomeopathy.com/contact"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 4,
+                "name": "Health Blog",
+                "url": "https://kanishkhomeopathy.com/news"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 5,
+                "name": "Sciatica Treatment",
+                "url": "https://kanishkhomeopathy.com/treatment/sciatica-pain-relief-greater-noida"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 6,
+                "name": "Kidney Stone Treatment",
+                "url": "https://kanishkhomeopathy.com/treatment/homeopathy-kidney-stone-removal/"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 7,
+                "name": "Sinusitis Treatment",
+                "url": "https://kanishkhomeopathy.com/treatment/chronic-sinusitis-relief-homeopathy/"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 8,
+                "name": "Allergic Rhinitis Treatment",
+                "url": "https://kanishkhomeopathy.com/treatment/allergic-rhinitis-dust-allergy/"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 9,
+                "name": "Vertigo Treatment",
+                "url": "https://kanishkhomeopathy.com/treatment/vertigo"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 10,
+                "name": "IBS Treatment",
+                "url": "https://kanishkhomeopathy.com/treatment/ibs-irritable-bowel-syndrome-cure/"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 11,
+                "name": "Book Appointment",
+                "url": "https://kanishkhomeopathy.com/"
+              }
+            ]
+          }
+        ]}
       />
 
       {/* Services Section Begin */}
@@ -672,7 +803,7 @@ const Testimonials = () => {
             <div class="row">
                 <div class="col-lg-4 col-md-6 col-sm-6">
                     <div class="team__item">
-                        <img src={team1} alt="" loading="lazy"/>
+                        <img src={team1} alt="" loading="lazy" width="360" height="420"/>
                         <h5>Caroline Grant</h5>
                         <span>Plastic surgeon</span>
                         <div class="team__item__social">
@@ -694,7 +825,7 @@ const Testimonials = () => {
                 </div>
                 <div class="col-lg-4 col-md-6 col-sm-6">
                     <div class="team__item">
-                        <img src={team2} alt="" loading="lazy"/>
+                        <img src={team2} alt="" loading="lazy" width="360" height="420"/>
                         <h5>Dr. Maria Angel</h5>
                         <span>Plastic surgeon</span>
                         <div class="team__item__social">
@@ -715,7 +846,7 @@ const Testimonials = () => {
                 </div>
                 <div class="col-lg-4 col-md-6 col-sm-6">
                     <div class="team__item">
-                        <img src={team3} alt="" loading="lazy"/>
+                        <img src={team3} alt="" loading="lazy" width="360" height="420"/>
                         <h5>Nathan Mullins</h5>
                         <span>Plastic surgeon</span>
                         <div class="team__item__social">

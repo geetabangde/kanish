@@ -107,6 +107,31 @@ export const About = () => {
         "url": "https://kanishkhomeopathy.com",
         "telephone": "+91-9548489614",
         "email": "Dr.kapilsingh@yahoo.in"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalOrganization",
+        "name": "Kanishk Homeopathy",
+        "medicalSpecialty": "Homeopathic Medicine",
+        "url": "https://kanishkhomeopathy.com",
+        "hasMap": "https://maps.google.com/?cid=1234567890",
+        "availableService": [
+          { "@type": "MedicalTherapy", "name": "Allergic Rhinitis Treatment" },
+          { "@type": "MedicalTherapy", "name": "Sciatica Treatment" },
+          { "@type": "MedicalTherapy", "name": "Sinusitis Treatment" },
+          { "@type": "MedicalTherapy", "name": "Vertigo Treatment" },
+          { "@type": "MedicalTherapy", "name": "IBS Treatment" },
+          { "@type": "MedicalTherapy", "name": "Asthma Treatment" },
+          { "@type": "MedicalTherapy", "name": "Kidney Stone Treatment" },
+          { "@type": "MedicalTherapy", "name": "Skin Complaints Treatment" },
+          { "@type": "MedicalTherapy", "name": "Joint Pains Treatment" },
+          { "@type": "MedicalTherapy", "name": "Cervical Spondylosis Treatment" },
+          { "@type": "MedicalTherapy", "name": "Lumbar Spondylosis Treatment" },
+          { "@type": "MedicalTherapy", "name": "Trigeminal Neuralgia Treatment" },
+          { "@type": "MedicalTherapy", "name": "Slip Disc Treatment" },
+          { "@type": "MedicalTherapy", "name": "Gall Stone Treatment" },
+          { "@type": "MedicalTherapy", "name": "Fistula-in-Ano Treatment" }
+        ]
       }
     ]}
   />

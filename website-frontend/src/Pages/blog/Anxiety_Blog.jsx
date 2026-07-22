@@ -3,6 +3,45 @@ import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from '../../Component/SEO';
 
+const anxietyHowTo = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Manage Anxiety and Stress Naturally with Homeopathy",
+  "description": "A practical step-by-step guide to reducing anxiety, stress, and mental fatigue using homeopathy, healthy habits, and lifestyle changes.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Recognize Your Symptoms",
+      "text": "Identify signs of anxiety such as constant worry, tension headaches, poor concentration, irritability, and disturbed sleep to seek timely care."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Consult for Constitutional Homeopathic Treatment",
+      "text": "Visit a homeopathic doctor who will assess your emotional and physical makeup holistically and prescribe a constitutional remedy for long-term anxiety relief."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Improve Sleep Hygiene",
+      "text": "Establish a calming bedtime routine, limit screen time before bed, and use homeopathic remedies to quiet a racing mind for deep, restorative sleep."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Practice Mindfulness and Relaxation",
+      "text": "Incorporate daily meditation, deep breathing, and grounding techniques to lower cortisol levels and reduce the frequency of anxious episodes."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Adopt a Healthy Lifestyle",
+      "text": "Exercise regularly, eat a balanced diet, spend time in nature, and engage in hobbies to support your homeopathic treatment and sustain long-term emotional wellness."
+    }
+  ]
+};
+
 export const Anxiety_Blog = () => {
   return (
     <>
@@ -11,6 +50,7 @@ export const Anxiety_Blog = () => {
         description="Learn how homeopathy can help manage anxiety, stress, and mental fatigue naturally. Discover gentle remedies for emotional well-being and mental clarity."
         keywords="Homeopathy for Anxiety, Natural Stress Relief, Mental Fatigue Treatment, Emotional Wellness, Panic Attack Relief, Holistic Mental Health"
         canonical="https://www.kanishkhomeopathy.com/news/homeopathy-for-anxiety-stress-relief"
+        jsonLd={anxietyHowTo}
       />
 
       <section className="blog-details spad">

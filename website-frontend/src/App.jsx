@@ -21,6 +21,7 @@ const TermsAndConditions = lazy(() => import("./Pages/TermsandCondition"));
 const PrivacyPolicy = lazy(() => import("./Pages/PrivactandPolicy"));
 const ThankYou = lazy(() => import("./Pages/ThankYou"));
 
+
 // ─── Blog Pages ───────────────────────────────────────────────────────────────
 const Natural_IBS_Treatment = lazy(() => import("./Pages/blog/Natural_IBS_Treatment").then(m => ({ default: m.Natural_IBS_Treatment })));
 const HomeopathyForDigestiveHealth_Blog = lazy(() => import("./Pages/blog/HomeopathyForDigestiveHealth_Blog.jsx").then(m => ({ default: m.HomeopathyForDigestiveHealth_Blog })));
@@ -52,6 +53,10 @@ const CommonDiseasesHomeopathy_Blog = lazy(() => import("./Pages/blog/CommonDise
 const SciaticaHomeopathyBenefits_Blog = lazy(() => import("./Pages/blog/SciaticaHomeopathyBenefits_Blog.jsx").then(m => ({ default: m.SciaticaHomeopathyBenefits_Blog })));
 const RespiratoryDiseases_Blog = lazy(() => import("./Pages/blog/RespiratoryDiseases_Blog.jsx").then(m => ({ default: m.RespiratoryDiseases_Blog })));
 const WomensHealth_Blog = lazy(() => import("./Pages/blog/WomensHealth_Blog.jsx").then(m => ({ default: m.WomensHealth_Blog })));
+const HomeopathyVsAllopathyKidneyStones_Blog = lazy(() => import("./Pages/blog/HomeopathyVsAllopathyKidneyStones_Blog.jsx").then(m => ({ default: m.HomeopathyVsAllopathyKidneyStones_Blog })));
+const PsoriasisHomeopathicRemedies_Blog = lazy(() => import("./Pages/blog/PsoriasisHomeopathicRemedies_Blog.jsx").then(m => ({ default: m.PsoriasisHomeopathicRemedies_Blog })));
+const DiabetesManagementHomeopathy_Blog = lazy(() => import("./Pages/blog/DiabetesManagementHomeopathy_Blog.jsx").then(m => ({ default: m.DiabetesManagementHomeopathy_Blog })));
+const CervicalSpondylosisExercisesHomeopathy_Blog = lazy(() => import("./Pages/blog/CervicalSpondylosisExercisesHomeopathy_Blog.jsx").then(m => ({ default: m.CervicalSpondylosisExercisesHomeopathy_Blog })));
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
 const GlutenIntolerancePage = lazy(() => import("./Pages/treatment/GlutenIntolerancePage.jsx").then(m => ({ default: m.GlutenIntolerancePage })));
@@ -111,6 +116,7 @@ function App() {
               <Route path="/youtube" element={<YoutubePage />} />
               <Route path="natural-ibs-treatment" element={<Natural_IBS_Treatment />} />
 
+ 
               {/* Blog */}
               <Route path="/news/glutenintolerance" element={<Gluten_Intolerance_Blog />} />
               <Route path="/news/sciatica" element={<Sciatica_Blog />} />
@@ -141,6 +147,10 @@ function App() {
               <Route path="news/natural-healing" element={<Blog2 />} />
               <Route path="/blog/respiratory-diseases-homeopathy" element={<RespiratoryDiseases_Blog />} />
               <Route path="/blog/womens-health-homeopathy" element={<WomensHealth_Blog />} />
+              <Route path="/news/homeopathy-vs-allopathy-kidneystone" element={<HomeopathyVsAllopathyKidneyStones_Blog />} />
+              <Route path="/news/homeopathic-remedies-for-psoriasis-flares" element={<PsoriasisHomeopathicRemedies_Blog />} />
+              <Route path="/news/diabetes-management-homeopathy" element={<DiabetesManagementHomeopathy_Blog />} />
+              <Route path="/news/cervical-spondylosis-exercises-homeopathy" element={<CervicalSpondylosisExercisesHomeopathy_Blog />} />
 
               {/* Treatment */}
               <Route path="/treatment/gluten-intolerance" element={<GlutenIntolerancePage />} />

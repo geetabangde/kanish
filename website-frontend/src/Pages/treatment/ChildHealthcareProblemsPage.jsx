@@ -21,10 +21,18 @@ export function ChildHealthcareProblemsPage() {
     "mainEntity": [
       {
         "@type": "Question",
+        "name": "What are the most common health problems in children?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Children commonly face problems such as frequent colds, coughs, digestive issues, low immunity, skin allergies, poor appetite, fatigue, and delayed growth. Some also struggle with behavioral or attention concerns. These issues may appear mild at first but can affect development if they continue. Early care, healthy habits, and regular monitoring can help children recover faster and stay stronger over time."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "Is homeopathy safe for newborns and infants?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, homeopathy is extremely safe for newborns and infants as the medicines are natural, gentle, and free from side effects."
+          "text": "Yes, homeopathy is extremely safe for newborns and infants as the medicines are natural, gentle, and free from side effects. It is often chosen by parents who want a careful, non-invasive approach for their child. The remedy is selected individually after understanding the baby's symptoms and history. Because infants are delicate, treatment should always be guided by a qualified practitioner."
         }
       },
       {
@@ -32,7 +40,7 @@ export function ChildHealthcareProblemsPage() {
         "name": "Can homeopathy help improve a child's immunity?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Absolutely. Homeopathic treatment focuses on strengthening the body's natural defense system, helping children fight off frequent infections like colds and coughs."
+          "text": "Absolutely. Homeopathic treatment focuses on strengthening the body's natural defense system, helping children fight off frequent infections like colds and coughs. It is often used along with good nutrition, sleep, and hygiene habits to support better overall resistance. Many parents look for this approach when a child falls sick often. The goal is to build long-term vitality, not just treat one episode."
         }
       },
       {
@@ -40,7 +48,15 @@ export function ChildHealthcareProblemsPage() {
         "name": "Does homeopathy treat behavioral issues in children?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, homeopathy can be very effective in managing behavioral and emotional concerns like hyperactivity, anxiety, and attention issues by treating the child holistically."
+          "text": "Yes, homeopathy can be very effective in managing behavioral and emotional concerns like hyperactivity, anxiety, and attention issues by treating the child holistically. It looks at the child's sleep, digestion, mood, and physical health along with behavior. This broader view helps create a more individualized plan. Support from parents, routine, and a calm environment also plays an important role in progress."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I improve my child's growth and development?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can improve your child's growth and development by giving balanced meals, ensuring enough sleep, encouraging physical activity, and reducing stress at home. Regular checkups help track height, weight, and milestones so concerns are noticed early. If the child is often unwell or has a poor appetite, personalized treatment may also help. Healthy routines and timely care work best together."
         }
       },
       {
@@ -48,7 +64,7 @@ export function ChildHealthcareProblemsPage() {
         "name": "Are homeopathic medicines easy for children to take?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, homeopathic medicines usually come in the form of sweet pills, which children find easy and pleasant to take."
+          "text": "Yes, homeopathic medicines usually come in the form of sweet pills, which children find easy and pleasant to take. For many children, this makes treatment less stressful than bitter liquids or large tablets. The dosing is generally simple and child-friendly. Parents should still follow the exact instructions given by the practitioner so the remedy is used safely and effectively for the child's age."
         }
       }
     ]

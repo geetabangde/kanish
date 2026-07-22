@@ -24,7 +24,7 @@ export function AllergicRhinitisPage() {
         "name": "What are the common triggers for allergic rhinitis?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Common triggers include pollen, dust mites, pet dander, and mold spores."
+          "text": "Common triggers for allergic rhinitis include pollen, dust mites, pet dander, mold spores, air pollution, smoke, and strong chemical odors. Seasonal changes and indoor allergens like bedding dust can also trigger nasal inflammation. Identifying and avoiding specific triggers is the first and most important step toward managing allergic rhinitis effectively."
         }
       },
       {
@@ -32,7 +32,7 @@ export function AllergicRhinitisPage() {
         "name": "How can I get relief from dust allergy naturally?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Homeopathy provides effective relief from dust allergy and sneezing by addressing the underlying immune sensitivity."
+          "text": "Natural relief from dust allergy includes keeping indoor spaces clean, using air purifiers, washing bedding frequently, and practicing steam inhalation. Homeopathy provides effective, long-term relief from dust allergy and sneezing by addressing the underlying immune sensitivity with individualized remedies like Allium Cepa, Arsenicum Album, and Sabadilla."
         }
       },
       {
@@ -40,7 +40,23 @@ export function AllergicRhinitisPage() {
         "name": "Can allergic rhinitis lead to other respiratory issues?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, untreated allergic rhinitis can sometimes worsen or lead to conditions like sinusitis or asthma."
+          "text": "Yes, untreated allergic rhinitis can worsen and lead to conditions like chronic sinusitis, nasal polyps, ear infections, and asthma. Persistent nasal inflammation weakens the respiratory tract's defenses, making it more vulnerable to infections. Early homeopathic treatment reduces the risk of such complications by correcting immune hypersensitivity at its root."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is allergic rhinitis a permanent condition?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Allergic rhinitis is a chronic condition that can be managed effectively but may not fully disappear without proper treatment. With consistent homeopathic care, allergen avoidance, immune strengthening, and dietary changes, the severity and frequency of allergic episodes can be significantly reduced, and many patients experience lasting relief with minimal recurrence."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between allergic rhinitis and sinusitis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Allergic rhinitis is an immune reaction to allergens causing sneezing, runny nose, and watery eyes, while sinusitis is an inflammation or infection of the sinus cavities causing facial pain, pressure, and thick discharge. Both conditions can co-exist, and untreated allergic rhinitis is a leading cause of chronic sinusitis. Homeopathy addresses both conditions holistically."
         }
       }
     ]
@@ -50,7 +66,7 @@ export function AllergicRhinitisPage() {
     <>
       <SEO
         title="Allergic Rhinitis Relief"
-        description="Stop sneezing and nasal congestion naturally. Effective dust allergy relief."
+        description="Find lasting allergic rhinitis and dust allergy relief with homeopathy. Learn causes, symptoms, FAQs, and why personalized treatment may help."
         keywords="Allergic Rhinitis Treatment, Hay Fever Homeopathy, Nasal Allergy Treatment, Sneezing Allergy, Allergic Rhinitis Symptoms, Natural Allergy Care"
         canonical="https://www.kanishkhomeopathy.com/treatment/allergic-rhinitis-dust-allergy/"
         jsonLd={[faqSchema, breadcrumb]}
@@ -80,6 +96,12 @@ export function AllergicRhinitisPage() {
             </p>
             <p className="fs-5 text-muted">
               Nasal allergies are often linked to other sinus issues. You can read more about <Link to="/treatment/chronic-sinusitis-relief-homeopathy/">Sinusitis Treatment</Link> for comprehensive relief.
+            </p>
+            <p className="fs-5 text-muted">
+              The condition may be seasonal, triggered by pollen and weather changes, or perennial, meaning it
+              happens throughout the year because of dust mites, mould, pets, or indoor allergens. Some people
+              also develop a strong morning sneezing pattern, while others notice worsening symptoms in air
+              conditioned rooms, while cleaning, or after exposure to smoke and pollution.
             </p>
           </div>
         </section>
@@ -119,6 +141,12 @@ export function AllergicRhinitisPage() {
               leading to inflammation and symptoms. Common triggers include pollen, dust mites,
               pet dander, mould spores, and environmental pollutants.
             </p>
+            <p className="fs-5 text-muted">
+              The real problem is not just the allergen itself but the immune system's overreaction. That is why
+              repeated exposure can keep causing sneezing, blockage, itching, and watery eyes even when the person
+              tries regular over-the-counter remedies. Identifying the trigger pattern is essential for lasting
+              control.
+            </p>
           </div>
         </section>
 
@@ -155,6 +183,19 @@ export function AllergicRhinitisPage() {
               <li>Rinse nasal passages with saline water for relief.</li>
               <li>Consider long-term immunotherapy for chronic cases. You can also explore our <Link to="/blog/respiratory-diseases-homeopathy">Respiratory Diseases Blog</Link> for homeopathic perspectives.</li>
             </ul>
+            <h3 className="fw-bold mt-4 mb-3">Why Homeopathy Works for Allergic Rhinitis</h3>
+            <p className="fs-5 text-muted">
+              Homeopathy may help by calming the body's oversensitive response to allergens rather than only
+              temporarily drying the nose or suppressing sneezing. Remedies are chosen according to how the
+              symptoms behave, whether there is watery discharge, blockage, itching, or repeated colds. This
+              individualized approach can be useful for patients who want long-term management instead of short
+              bursts of relief.
+            </p>
+            <p className="fs-5 text-muted">
+              Patient FAQs usually ask if allergic rhinitis can be cured permanently, whether it can lead to
+              asthma or sinusitis, and what makes dust allergy worse. The most practical answer is that control
+              improves when treatment is combined with trigger avoidance, home care, and consistent follow-up.
+            </p>
           </div>
         </section>
 
