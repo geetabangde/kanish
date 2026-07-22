@@ -27,8 +27,17 @@ import imgIBS from "../assets/img/blog/IrritableBowelSyndrome.webp";
 import imgPsoriasis from "../assets/img/blog/psoriasis_remedies.webp";
 import imgDiabetes from "../assets/img/blog/diabetes_management.webp";
 import imgCervical from "../assets/img/blog/cervical_spondylosis_exercises.webp";
+import imgSciaticaBlog from "../assets/img/blog/sciatica-homeopathic-treatment.webp";
 
 const BLOGS = [
+  {
+    id: 33,
+    title: "Sciatica: Causes, Symptoms & Homeopathic Treatment",
+    image: imgSciaticaBlog,
+    slug: "/news/sciatica-homeopathic-treatment",
+    author: "Dr. Kapil Singh",
+    date: "Jul 27, 2026",
+  },
   {
     id: 32,
     title: "Cervical Spondylosis: Combining Exercises and Homeopathy for Relief",

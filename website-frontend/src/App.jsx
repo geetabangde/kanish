@@ -57,6 +57,7 @@ const HomeopathyVsAllopathyKidneyStones_Blog = lazy(() => import("./Pages/blog/H
 const PsoriasisHomeopathicRemedies_Blog = lazy(() => import("./Pages/blog/PsoriasisHomeopathicRemedies_Blog.jsx").then(m => ({ default: m.PsoriasisHomeopathicRemedies_Blog })));
 const DiabetesManagementHomeopathy_Blog = lazy(() => import("./Pages/blog/DiabetesManagementHomeopathy_Blog.jsx").then(m => ({ default: m.DiabetesManagementHomeopathy_Blog })));
 const CervicalSpondylosisExercisesHomeopathy_Blog = lazy(() => import("./Pages/blog/CervicalSpondylosisExercisesHomeopathy_Blog.jsx").then(m => ({ default: m.CervicalSpondylosisExercisesHomeopathy_Blog })));
+const SciaticaHomeopathicTreatment_Blog = lazy(() => import("./Pages/blog/SciaticaHomeopathicTreatment_Blog.jsx").then(m => ({ default: m.SciaticaHomeopathicTreatment_Blog })));
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
 const GlutenIntolerancePage = lazy(() => import("./Pages/treatment/GlutenIntolerancePage.jsx").then(m => ({ default: m.GlutenIntolerancePage })));
@@ -151,6 +152,7 @@ function App() {
               <Route path="/news/homeopathic-remedies-for-psoriasis-flares" element={<PsoriasisHomeopathicRemedies_Blog />} />
               <Route path="/news/diabetes-management-homeopathy" element={<DiabetesManagementHomeopathy_Blog />} />
               <Route path="/news/cervical-spondylosis-exercises-homeopathy" element={<CervicalSpondylosisExercisesHomeopathy_Blog />} />
+              <Route path="/news/sciatica-homeopathic-treatment" element={<SciaticaHomeopathicTreatment_Blog />} />
 
               {/* Treatment */}
               <Route path="/treatment/gluten-intolerance" element={<GlutenIntolerancePage />} />
