@@ -3,6 +3,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
+import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 import adenoidImg from "../../assets/img/adenoid_treatment_kids.webp";
 
 export function AdenoidHypertrophyPage() {
@@ -240,8 +241,10 @@ export function AdenoidHypertrophyPage() {
             </p>
           </div>
         </section>
-        <Appoinmentform />
 
+        <RelatedTreatmentsWidget currentId="adenoid-hypertrophy" />
+
+        <Appoinmentform />
 
         {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">

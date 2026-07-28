@@ -3,6 +3,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
+import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 
 export function KidneyStonePage() {
   const breadcrumb = {
@@ -221,6 +222,8 @@ export function KidneyStonePage() {
             </p>
           </div>
         </section>
+
+        <RelatedTreatmentsWidget currentId="kidney-stone" />
 
         <Appoinmentform />
 

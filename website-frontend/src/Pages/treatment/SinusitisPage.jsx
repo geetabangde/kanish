@@ -3,6 +3,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
+import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 
 export function SinusitisPage() {
   const breadcrumb = {
@@ -228,8 +229,9 @@ export function SinusitisPage() {
           </div>
         </section>
 
-        <Appoinmentform />
+        <RelatedTreatmentsWidget currentId="sinusitis" />
 
+        <Appoinmentform />
 
         {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">

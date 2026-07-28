@@ -3,6 +3,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
+import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 
 export function AsthmaPage() {
   const breadcrumb = {
@@ -207,6 +208,8 @@ export function AsthmaPage() {
             </p>
           </div>
         </section>
+
+        <RelatedTreatmentsWidget currentId="asthma" />
 
         <Appoinmentform />
 

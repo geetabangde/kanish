@@ -3,6 +3,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
+import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 import trigeminalNeuralgiaImg from "../../assets/images/TRIGEMINAL_NEURALGIA.webp";
 
 export function TrigeminalNeuralgiaPage() {
@@ -243,6 +244,8 @@ export function TrigeminalNeuralgiaPage() {
             </p>
           </div>
         </section>
+
+        <RelatedTreatmentsWidget currentId="trigeminal-neuralgia" />
 
         <Appoinmentform />
 

@@ -2,7 +2,8 @@ import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
-import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
+import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
+import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 import slipDiscImg from "../../assets/img/slip_disc_recovery.webp";
 
 export function SlipDiscPage() {
@@ -237,6 +238,51 @@ export function SlipDiscPage() {
             </p>
           </div>
         </section>
+        {/* COMPARE TREATMENTS SECTION */}
+        <section className="py-5 bg-white border-top border-bottom">
+          <div className="container">
+            <h2 className="fw-bold text-center mb-4">Compare Treatments</h2>
+            <div className="table-responsive">
+              <table className="table table-bordered table-hover text-center align-middle">
+                <thead className="table-dark">
+                  <tr>
+                    <th>Treatment Method</th>
+                    <th>Side Effects</th>
+                    <th>Cost</th>
+                    <th>Recovery Time</th>
+                    <th>Long-term Relief</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="fw-bold">Homeopathy</td>
+                    <td>None (Natural & Safe)</td>
+                    <td>Low to Moderate</td>
+                    <td>Gradual but Steady</td>
+                    <td>High (Treats Root Cause)</td>
+                  </tr>
+                  <tr>
+                    <td className="fw-bold">Surgery</td>
+                    <td>High Risk (Infection, Nerve Damage)</td>
+                    <td>Very High</td>
+                    <td>Months (Prolonged Rest)</td>
+                    <td>Variable (Recurrence Possible)</td>
+                  </tr>
+                  <tr>
+                    <td className="fw-bold">Physiotherapy</td>
+                    <td>Mild Soreness</td>
+                    <td>Moderate</td>
+                    <td>Weeks to Months</td>
+                    <td>Moderate (Best as Supportive)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <RelatedTreatmentsWidget currentId="slip-disc" />
+
         <Appoinmentform />
 
         {/* CTA SECTION */}
