@@ -789,6 +789,67 @@ const Testimonials = () => {
         </div>
       </section>
 
+      <section className="how-it-works-section py-5">
+        <div className="container-fluid">
+          <div className="text-center mb-5">
+            <span className="how-it-works-tag">Simple Process</span>
+            <h2 className="how-it-works-title">How It Works</h2>
+            <p className="how-it-works-subtitle">
+              A clear 3-step journey from first visit to personalized care.
+            </p>
+          </div>
+
+          <div className="row g-4 justify-content-center">
+            <div className="col-md-4">
+              <div className="how-it-works-card h-100">
+                <div className="how-step-badge">01</div>
+                <div className="how-step-icon">
+                  <FaUserMd />
+                </div>
+                <h3>Consultation</h3>
+                <p>
+                  We understand your symptoms, history, lifestyle, and current
+                  concerns in detail.
+                </p>
+              </div>
+            </div>
+
+            <div className="col-md-4">
+              <div className="how-it-works-card h-100">
+                <div className="how-step-badge">02</div>
+                <div className="how-step-icon">
+                  <MdFaceRetouchingNatural />
+                </div>
+                <h3>Personalized Treatment</h3>
+                <p>
+                  The doctor suggests a treatment plan based on your condition
+                  and body response.
+                </p>
+              </div>
+            </div>
+
+            <div className="col-md-4">
+              <div className="how-it-works-card h-100">
+                <div className="how-step-badge">03</div>
+                <div className="how-step-icon">
+                  <GiHumanPyramid />
+                </div>
+                <h3>Follow-up & Recovery</h3>
+                <p>
+                  We track progress, adjust care when needed, and support you
+                  until recovery moves forward.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="how-it-works-footer mt-4">
+            <FaCheckCircle className="me-2" />
+            <span>Safe, structured, and focused on long-term healing.</span>
+          </div>
+        </div>
+      </section>
+
       {/* Team Section Begin  */}
       {/* <section class="team spad">
         <div class="container">
