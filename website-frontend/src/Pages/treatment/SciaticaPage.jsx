@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
+import TreatmentStickyBar from "../../Component/TreatmentStickyBar.jsx";
 
 export function SciaticaPage() {
   const breadcrumb = {
@@ -72,6 +73,7 @@ export function SciaticaPage() {
         canonical="https://www.kanishkhomeopathy.com/treatment/sciatica-pain-relief-greater-noida"
         jsonLd={[sciaticaFaqs, breadcrumb]}
       />
+      <TreatmentStickyBar treatmentName="Sciatica Treatment" />
 
       <div className="bg-light text-dark">
 
@@ -224,6 +226,9 @@ export function SciaticaPage() {
               sitting worsens the condition, and how to reduce recurrence. The practical answer is that early care
               matters most. If you address posture, movement, and the underlying inflammation early, the chances of
               chronic nerve irritation usually become much lower.
+            </p>
+            <p className="fs-5 text-muted">
+              You can also read our <Link to="/news/sciatica-homeopathic-treatment">Sciatica treatment blog</Link> for a more detailed guide on symptoms and recovery.
             </p>
           </div>
         </section>

@@ -7,10 +7,23 @@
   display: block;
 }
 
+.floating-consult-btn {
+  position: fixed;
+  bottom: 78px;
+  right: 20px;
+  z-index: 9999;
+  text-decoration: none;
+  display: block;
+}
+
 /* Hide on desktop using Bootstrap class 'd-lg-none' on the element, 
    but adding fallback here just in case */
 @media (min-width: 992px) {
   .floating-call-btn {
+    display: none !important;
+  }
+
+  .floating-consult-btn {
     display: none !important;
   }
 }
@@ -36,6 +49,10 @@
   position: relative;
   z-index: 2;
   transition: transform 0.3s ease;
+}
+
+.floating-consult-content {
+  padding: 12px 18px;
 }
 
 .btn-content:active {

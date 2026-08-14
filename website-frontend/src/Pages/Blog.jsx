@@ -28,8 +28,35 @@ import imgPsoriasis from "../assets/img/blog/psoriasis_remedies.webp";
 import imgDiabetes from "../assets/img/blog/diabetes_management.webp";
 import imgCervical from "../assets/img/blog/cervical_spondylosis_exercises.webp";
 import imgSciaticaBlog from "../assets/img/blog/sciatica-homeopathic-treatment.webp";
+import imgEczemaHero from "../assets/img/blog/eczema_hero.webp";
+import imgHairFallHero from "../assets/img/blog/hairfall_hero.webp";
+import imgGastritisHero from "../assets/img/blog/gastritis_hero.webp";
 
 const BLOGS = [
+  {
+    id: 36,
+    title: "Gastritis: Finding Natural Relief with Homeopathy",
+    image: imgGastritisHero,
+    slug: "/news/gastritis-treatment",
+    author: "Dr. Kapil Singh",
+    date: "Aug 15, 2026",
+  },
+  {
+    id: 35,
+    title: "Hair Fall: Causes & Natural Homeopathic Care",
+    image: imgHairFallHero,
+    slug: "/news/hair-fall-treatment",
+    author: "Dr. Kapil Singh",
+    date: "Aug 10, 2026",
+  },
+  {
+    id: 34,
+    title: "Eczema: Causes, Symptoms & Natural Management",
+    image: imgEczemaHero,
+    slug: "/news/eczema-treatment",
+    author: "Dr. Kapil Singh",
+    date: "Aug 03, 2026",
+  },
   {
     id: 33,
     title: "Sciatica: Causes, Symptoms & Homeopathic Treatment",
@@ -289,16 +316,17 @@ export const Blog = () => {
         { "@type": "ListItem", "position": 2, "name": "Health Blog", "item": "https://kanishkhomeopathy.com/news" }
       ]
     },
-    {
-      "@context": "https://schema.org",
-      "@type": "ItemList",
-      "name": "Kanishk Homeopathy Blog Posts",
-      "itemListElement": BLOGS.map((blog, index) => ({
-        "@type": "ListItem",
-        "position": index + 1,
-        "url": `https://kanishkhomeopathy.com${blog.slug}`
-      }))
-    },
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Kanishk Homeopathy Blog Posts",
+    "itemListElement": BLOGS.map((blog, index) => ({
+      "@type": "ListItem",
+      "position": index + 1,
+      "url": `https://kanishkhomeopathy.com${blog.slug}`,
+      "dateModified": blog.date
+    }))
+  },
     {
       "@context": "https://schema.org",
       "@type": "Event",

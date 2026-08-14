@@ -48,7 +48,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
                   <h2>Sciatica: Causes, Symptoms & Homeopathic Treatment</h2>
                   <ul>
                     <li>Dr. Kapil Singh</li>
-                    <li>Jul 27, 2026</li>
+                    <li>Last updated: Jul 27, 2026</li>
                   </ul>
                 </div>
               </div>

@@ -58,6 +58,9 @@ const PsoriasisHomeopathicRemedies_Blog = lazy(() => import("./Pages/blog/Psoria
 const DiabetesManagementHomeopathy_Blog = lazy(() => import("./Pages/blog/DiabetesManagementHomeopathy_Blog.jsx").then(m => ({ default: m.DiabetesManagementHomeopathy_Blog })));
 const CervicalSpondylosisExercisesHomeopathy_Blog = lazy(() => import("./Pages/blog/CervicalSpondylosisExercisesHomeopathy_Blog.jsx").then(m => ({ default: m.CervicalSpondylosisExercisesHomeopathy_Blog })));
 const SciaticaHomeopathicTreatment_Blog = lazy(() => import("./Pages/blog/SciaticaHomeopathicTreatment_Blog.jsx").then(m => ({ default: m.SciaticaHomeopathicTreatment_Blog })));
+const Eczema_Blog_New = lazy(() => import("./Pages/blog/Eczema_Blog_New.jsx").then(m => ({ default: m.Eczema_Blog_New })));
+const HairFall_Blog_New = lazy(() => import("./Pages/blog/HairFall_Blog_New.jsx").then(m => ({ default: m.HairFall_Blog_New })));
+const Gastritis_Blog_New = lazy(() => import("./Pages/blog/Gastritis_Blog_New.jsx").then(m => ({ default: m.Gastritis_Blog_New })));
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
 const GlutenIntolerancePage = lazy(() => import("./Pages/treatment/GlutenIntolerancePage.jsx").then(m => ({ default: m.GlutenIntolerancePage })));
@@ -153,6 +156,9 @@ function App() {
               <Route path="/news/diabetes-management-homeopathy" element={<DiabetesManagementHomeopathy_Blog />} />
               <Route path="/news/cervical-spondylosis-exercises-homeopathy" element={<CervicalSpondylosisExercisesHomeopathy_Blog />} />
               <Route path="/news/sciatica-homeopathic-treatment" element={<SciaticaHomeopathicTreatment_Blog />} />
+              <Route path="/news/eczema-treatment" element={<Eczema_Blog_New />} />
+              <Route path="/news/hair-fall-treatment" element={<HairFall_Blog_New />} />
+              <Route path="/news/gastritis-treatment" element={<Gastritis_Blog_New />} />
 
               {/* Treatment */}
               <Route path="/treatment/gluten-intolerance" element={<GlutenIntolerancePage />} />

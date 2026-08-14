@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import SEO from '../../Component/SEO.jsx'
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
+import TreatmentStickyBar from "../../Component/TreatmentStickyBar.jsx";
 
 export function AllergicRhinitisPage() {
   const breadcrumb = {
@@ -72,6 +73,7 @@ export function AllergicRhinitisPage() {
         canonical="https://www.kanishkhomeopathy.com/treatment/allergic-rhinitis-dust-allergy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
+      <TreatmentStickyBar treatmentName="Allergic Rhinitis Treatment" />
 
       <div className="bg-light text-dark">
 
@@ -147,6 +149,9 @@ export function AllergicRhinitisPage() {
               repeated exposure can keep causing sneezing, blockage, itching, and watery eyes even when the person
               tries regular over-the-counter remedies. Identifying the trigger pattern is essential for lasting
               control.
+            </p>
+            <p className="fs-5 text-muted">
+              If you want a broader overview, read our <Link to="/blog/respiratory-diseases-homeopathy">Respiratory Diseases Blog</Link> for related treatment ideas.
             </p>
           </div>
         </section>

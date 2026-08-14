@@ -627,3 +627,56 @@ button, .btn {
     }
 }
 
+.home-stats-section {
+    background: linear-gradient(180deg, #ffffff 0%, #f7fbfa 100%);
+    border-top: 1px solid rgba(37, 141, 120, 0.08);
+    border-bottom: 1px solid rgba(37, 141, 120, 0.08);
+}
+
+.home-stats-card {
+    background: #fff;
+    border: 1px solid rgba(37, 141, 120, 0.1);
+    border-radius: 18px;
+    padding: 32px 18px;
+    box-shadow: 0 10px 30px rgba(31, 42, 39, 0.06);
+}
+
+.home-stats-value {
+    font-size: clamp(2.4rem, 4vw, 4.5rem);
+    line-height: 1;
+    font-weight: 800;
+    color: #1f2a27;
+    letter-spacing: -0.03em;
+}
+
+.home-stats-label {
+    margin-top: 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #5f6f6a;
+}
+
+.treatment-sticky-bar {
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid rgba(37, 141, 120, 0.14);
+    box-shadow: 0 10px 30px rgba(31, 42, 39, 0.08);
+    backdrop-filter: blur(10px);
+}
+
+.treatment-sticky-title {
+    color: #1f2a27;
+    font-size: 1rem;
+}
+
+.treatment-sticky-btn {
+    background: #258d78 !important;
+    color: #fff !important;
+    border: 1px solid #258d78 !important;
+    border-radius: 999px;
+}
+
+.treatment-sticky-btn:hover {
+    background: #1f7967 !important;
+    border-color: #1f7967 !important;
+    color: #fff !important;
+}

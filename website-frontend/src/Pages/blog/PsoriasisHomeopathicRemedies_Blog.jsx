@@ -54,7 +54,7 @@ export const PsoriasisHomeopathicRemedies_Blog = () => {
                                     <h2>Homeopathic Remedies for Psoriasis Flares</h2>
                                     <ul>
                                         <li>Dr. Kapil Singh</li>
-                                        <li>Jul 02, 2026</li>
+                                        <li>Last updated: Jul 02, 2026</li>
                                     </ul>
                                 </div>
                             </div>

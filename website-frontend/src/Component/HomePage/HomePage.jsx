@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import { AiOutlineArrowRight } from "react-icons/ai";
 import { HomeopathyFAQ } from "../HomeopathyFAQ.jsx";
@@ -100,6 +100,23 @@ const testimonials = [
 ];
 const Testimonials = () => {
   const navigate = useNavigate();
+  const [stats, setStats] = useState({ patients: 0, years: 0, natural: 0 });
+  useEffect(() => {
+    const duration = 1200;
+    const start = performance.now();
+    let rafId;
+    const tick = (now) => {
+      const progress = Math.min((now - start) / duration, 1);
+      setStats({
+        patients: Math.floor(5000 * progress),
+        years: Math.floor(10 * progress),
+        natural: Math.floor(99 * progress),
+      });
+      if (progress < 1) rafId = requestAnimationFrame(tick);
+    };
+    rafId = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(rafId);
+  }, []);
   const scrollToForm = () => {
     const formSection = document.getElementById("appointment-form");
     if (formSection) {
@@ -337,10 +354,36 @@ const Testimonials = () => {
         ]}
       />
 
+      <section className="home-stats-section py-4">
+        <div className="container-fluid">
+          <div className="row g-3 text-center justify-content-center">
+            <div className="col-md-4">
+              <div className="home-stats-card h-100">
+                <div className="home-stats-value">{stats.patients}+</div>
+                <div className="home-stats-label">Patients Treated</div>
+              </div>
+            </div>
+            <div className="col-md-4">
+              <div className="home-stats-card h-100">
+                <div className="home-stats-value">{stats.years}+</div>
+                <div className="home-stats-label">Years Experience</div>
+              </div>
+            </div>
+            <div className="col-md-4">
+              <div className="home-stats-card h-100">
+                <div className="home-stats-value">{stats.natural}%</div>
+                <div className="home-stats-label">Natural Care Focus</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Services Section Begin */}
 
       <section
         class="services spad set-bg mt-5"
+        id="treatments"
         style={{
           backgroundImage: `url(${servicesbg})`,
         }}

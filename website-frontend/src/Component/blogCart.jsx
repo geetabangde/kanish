@@ -14,7 +14,7 @@ export const BlogCard = ({ blog }) => {
                     </h5>
                     <ul>
                         <li>{blog.author}</li>
-                        <li>{blog.date}</li>
+                        <li>Last updated: {blog.date}</li>
                     </ul>
                 </div>
             </div>
