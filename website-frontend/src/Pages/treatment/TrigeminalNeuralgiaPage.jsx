@@ -242,6 +242,9 @@ export function TrigeminalNeuralgiaPage() {
               most common, and how quickly relief may come. The key is to get the cause checked early, avoid known
               triggers, and use a treatment plan that addresses the nerve irritation properly.
             </p>
+            <p className="fs-5 text-muted mt-3">
+              If you suffer from chronic headaches or migraines rather than facial nerve pain, consider exploring our <Link to="/treatment/migraine-headache-homeopathy/">Migraine & Chronic Headache Treatment</Link>.
+            </p>
           </div>
         </section>
 

@@ -97,6 +97,42 @@ const allTreatments = [
     title: "Kidney Stone Treatment",
     image: "/images/ibs.webp",
     link: "/treatment/homeopathy-kidney-stone-removal/"
+  },
+  {
+    id: "pcos-treatment",
+    title: "PCOS/PCOD",
+    image: "/images/ibs.webp",
+    link: "/treatment/pcos-treatment-homeopathy/"
+  },
+  {
+    id: "hair-fall-treatment",
+    title: "Hair Fall & Alopecia",
+    image: "/images/skin_complaints.webp",
+    link: "/treatment/hair-fall-treatment-homeopathy/"
+  },
+  {
+    id: "thyroid-disorder",
+    title: "Thyroid Disorders",
+    image: "/images/lifestyle_disorders.webp",
+    link: "/treatment/thyroid-disorder-homeopathy/"
+  },
+  {
+    id: "migraine-headache",
+    title: "Migraine & Headache",
+    image: "/images/trigeminal_neuralgia.webp",
+    link: "/treatment/migraine-headache-homeopathy/"
+  },
+  {
+    id: "leucorrhoea-treatment",
+    title: "Leucorrhoea Treatment",
+    image: "/images/ibs.webp",
+    link: "/treatment/leucorrhoea-homeopathy/"
+  },
+  {
+    id: "eczema-treatment",
+    title: "Eczema & Atopic Dermatitis",
+    image: "/images/skin_complaints.webp",
+    link: "/treatment/eczema-atopic-dermatitis/"
   }
 ];
 

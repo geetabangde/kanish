@@ -31,8 +31,17 @@ import imgSciaticaBlog from "../assets/img/blog/sciatica-homeopathic-treatment.w
 import imgEczemaHero from "../assets/img/blog/eczema_hero.webp";
 import imgHairFallHero from "../assets/img/blog/hairfall_hero.webp";
 import imgGastritisHero from "../assets/img/blog/gastritis_hero.webp";
+import imgLeucorrhoeaHero from "../assets/img/blog/leucorrhoea_blog.jpg";
 
 const BLOGS = [
+  {
+    id: 37,
+    title: "Leucorrhoea: Causes, Symptoms & Natural Management",
+    image: imgLeucorrhoeaHero,
+    slug: "/news/leucorrhoea-treatment",
+    author: "Dr. Kapil Singh",
+    date: "Sep 04, 2026",
+  },
   {
     id: 36,
     title: "Gastritis: Finding Natural Relief with Homeopathy",

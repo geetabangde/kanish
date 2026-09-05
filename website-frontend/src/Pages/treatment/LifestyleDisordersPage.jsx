@@ -159,6 +159,9 @@ export function LifestyleDisordersPage() {
               body, especially when diet, sleep, movement, and stress are not balanced. That is why prevention and
               steady daily habits matter just as much as treatment.
             </p>
+            <p className="fs-5 text-muted mt-3">
+              We also offer specialized <Link to="/treatment/thyroid-disorder-homeopathy/">Thyroid Disorders Treatment</Link> for those struggling with metabolic and hormonal imbalances like Hypothyroidism and Hyperthyroidism.
+            </p>
           </div>
         </section>
 

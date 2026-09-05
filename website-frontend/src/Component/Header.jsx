@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import logo from "../assets/brand/kanishkhlogofinal.webp";
-import { HeaderTreatmentDropdown } from "./HeaderTreatmentDropdown";
+import { HeaderTreatmentDropdown, diseases } from "./HeaderTreatmentDropdown";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { FaBars, FaTimes } from "react-icons/fa";
 import {
@@ -29,6 +29,7 @@ const Header = () => {
     navigate("/", { state: { scrollTo: "appointment-form" } });
   };
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isMobileTreatmentsOpen, setMobileTreatmentsOpen] = useState(false);
 
   const toggleMobileMenu = () => {
     setMobileMenuOpen(!isMobileMenuOpen);
@@ -193,19 +194,19 @@ const Header = () => {
               aria-label="Close menu"
             />
           </div>
-          <div className="header__logo">
+          <div className="header__logo" style={{ marginBottom: "20px", marginTop: "10px" }}>
             <Link to="/">
               <img
                 src={logo}
                 alt="logo"
                 width="140"
                 height="56"
-                style={{ height: "7vh", marginTop: "-50%" }}
+                style={{ height: "auto", maxWidth: "140px" }}
               />
             </Link>
           </div>
 
-          <ul style={{ marginTop: "-15%" }}>
+          <ul style={{ margin: "0", padding: "0" }}>
             <li>
               <Link to="/" onClick={handleLinkClick}>
                 Home
@@ -230,6 +231,31 @@ const Header = () => {
               <Link to="/news" onClick={handleLinkClick}>
                 Health Blog
               </Link>
+            </li>
+            <li>
+              <div 
+                style={{ display: "flex", justifyContent: "space-between", alignItems: "center", cursor: "pointer", padding: "10px 20px 10px 0" }}
+                onClick={() => setMobileTreatmentsOpen(!isMobileTreatmentsOpen)}
+              >
+                <span>Treatments</span>
+                <span style={{ fontSize: "12px", color: "#00796b" }}>{isMobileTreatmentsOpen ? "▲" : "▼"}</span>
+              </div>
+              {isMobileTreatmentsOpen && (
+                <ul style={{ paddingLeft: "15px", marginTop: "5px", marginBottom: "15px" }}>
+                  {diseases.map((item, index) => (
+                    <li key={index} style={{ marginBottom: "10px", listStyle: "none" }}>
+                      <Link 
+                        to={item.path} 
+                        onClick={handleLinkClick} 
+                        style={{ color: "#444", fontSize: "14px", display: "flex", alignItems: "center", textDecoration: "none" }}
+                      >
+                        <span style={{ marginRight: "8px", color: "#00796b", fontSize: "12px" }}>➤</span>
+                        {item.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </li>
           </ul>
           <Link

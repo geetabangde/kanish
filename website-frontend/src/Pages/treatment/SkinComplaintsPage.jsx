@@ -73,7 +73,7 @@ export function SkinComplaintsPage() {
               Skin complaints refer to a wide range of conditions affecting the skin, hair, and nails. These may include infections, allergies, inflammatory conditions, and chronic disorders. Skin problems can impact physical comfort, appearance, and overall confidence, and may be influenced by internal health and lifestyle.
             </p>
             <p className="fs-5 text-muted">
-              Many people with eczema, psoriasis, hives, dry skin, or repeated itching notice that symptoms improve for a while and then return. This usually means the skin is reacting to an internal trigger, a habit, or an environmental factor. A good treatment plan needs both symptom relief and long-term trigger management.
+              Many people with eczema, psoriasis, hives, dry skin, or repeated itching notice that symptoms improve for a while and then return. This usually means the skin is reacting to an internal trigger, a habit, or an environmental factor. A good treatment plan needs both symptom relief and long-term trigger management. If you suffer specifically from Eczema, check out our dedicated <Link to="/treatment/eczema-atopic-dermatitis/">Eczema & Atopic Dermatitis Treatment</Link>.
             </p>
           </div>
         </section>
@@ -142,6 +142,9 @@ export function SkinComplaintsPage() {
             </ul>
             <p className="fs-5 text-muted">
               Why homeopathy works for skin complaints is that it does not focus only on surface relief. It is chosen to match the person's overall symptom pattern, which can help reduce flare-ups, ease itching, and support calmer skin over time.
+            </p>
+            <p className="fs-5 text-muted mt-3">
+              If you are also experiencing hair thinning or scalp issues, read about our <Link to="/treatment/hair-fall-treatment-homeopathy/">Hair Fall Homeopathic Treatment</Link>.
             </p>
           </div>
         </section>

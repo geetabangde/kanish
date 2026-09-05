@@ -61,6 +61,7 @@ const SciaticaHomeopathicTreatment_Blog = lazy(() => import("./Pages/blog/Sciati
 const Eczema_Blog_New = lazy(() => import("./Pages/blog/Eczema_Blog_New.jsx").then(m => ({ default: m.Eczema_Blog_New })));
 const HairFall_Blog_New = lazy(() => import("./Pages/blog/HairFall_Blog_New.jsx").then(m => ({ default: m.HairFall_Blog_New })));
 const Gastritis_Blog_New = lazy(() => import("./Pages/blog/Gastritis_Blog_New.jsx").then(m => ({ default: m.Gastritis_Blog_New })));
+const Leucorrhoea_Blog_New = lazy(() => import("./Pages/blog/Leucorrhoea_Blog_New.jsx").then(m => ({ default: m.Leucorrhoea_Blog_New })));
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
 const GlutenIntolerancePage = lazy(() => import("./Pages/treatment/GlutenIntolerancePage.jsx").then(m => ({ default: m.GlutenIntolerancePage })));
@@ -87,6 +88,12 @@ const GallStonePage = lazy(() => import("./Pages/treatment/GallStonePage.jsx").t
 const AsthmaPage = lazy(() => import("./Pages/treatment/AsthmaPage.jsx").then(m => ({ default: m.AsthmaPage })));
 const SkinComplaintsPage = lazy(() => import("./Pages/treatment/SkinComplaintsPage.jsx").then(m => ({ default: m.SkinComplaintsPage })));
 const SciaticaPage = lazy(() => import("./Pages/treatment/SciaticaPage.jsx").then(m => ({ default: m.SciaticaPage })));
+const PcosPcodTreatmentPage = lazy(() => import("./Pages/treatment/PcosPcodTreatmentPage.jsx").then(m => ({ default: m.PcosPcodTreatmentPage })));
+const HairFallTreatmentPage = lazy(() => import("./Pages/treatment/HairFallTreatmentPage.jsx").then(m => ({ default: m.HairFallTreatmentPage })));
+const ThyroidDisorderPage = lazy(() => import("./Pages/treatment/ThyroidDisorderPage.jsx").then(m => ({ default: m.ThyroidDisorderPage })));
+const MigraineHeadachePage = lazy(() => import("./Pages/treatment/MigraineHeadachePage.jsx").then(m => ({ default: m.MigraineHeadachePage })));
+const LeucorrhoeaTreatmentPage = lazy(() => import("./Pages/treatment/LeucorrhoeaTreatmentPage.jsx").then(m => ({ default: m.LeucorrhoeaTreatmentPage })));
+const EczemaTreatmentPage = lazy(() => import("./Pages/treatment/EczemaTreatmentPage.jsx").then(m => ({ default: m.EczemaTreatmentPage })));
 
 // ─── CSS ──────────────────────────────────────────────────────────────────────
 import "./assets/css/flaticon.css";
@@ -159,6 +166,7 @@ function App() {
               <Route path="/news/eczema-treatment" element={<Eczema_Blog_New />} />
               <Route path="/news/hair-fall-treatment" element={<HairFall_Blog_New />} />
               <Route path="/news/gastritis-treatment" element={<Gastritis_Blog_New />} />
+              <Route path="/news/leucorrhoea-treatment" element={<Leucorrhoea_Blog_New />} />
 
               {/* Treatment */}
               <Route path="/treatment/gluten-intolerance" element={<GlutenIntolerancePage />} />
@@ -185,6 +193,12 @@ function App() {
               <Route path="/treatment/asthma-management-homeopathy/" element={<AsthmaPage />} />
               <Route path="/treatment/skin-diseases-psoriasis-eczema/" element={<SkinComplaintsPage />} />
               <Route path="/treatment/sciatica-pain-relief-greater-noida" element={<SciaticaPage />} />
+              <Route path="/treatment/pcos-treatment-homeopathy/" element={<PcosPcodTreatmentPage />} />
+              <Route path="/treatment/hair-fall-treatment-homeopathy/" element={<HairFallTreatmentPage />} />
+              <Route path="/treatment/thyroid-disorder-homeopathy/" element={<ThyroidDisorderPage />} />
+              <Route path="/treatment/migraine-headache-homeopathy/" element={<MigraineHeadachePage />} />
+              <Route path="/treatment/leucorrhoea-homeopathy/" element={<LeucorrhoeaTreatmentPage />} />
+              <Route path="/treatment/eczema-atopic-dermatitis/" element={<EczemaTreatmentPage />} />
 
               {/* Misc */}
               <Route path="/kanishqterms-codition" element={<TermsAndConditions />} />
