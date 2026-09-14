@@ -62,6 +62,8 @@ const Eczema_Blog_New = lazy(() => import("./Pages/blog/Eczema_Blog_New.jsx").th
 const HairFall_Blog_New = lazy(() => import("./Pages/blog/HairFall_Blog_New.jsx").then(m => ({ default: m.HairFall_Blog_New })));
 const Gastritis_Blog_New = lazy(() => import("./Pages/blog/Gastritis_Blog_New.jsx").then(m => ({ default: m.Gastritis_Blog_New })));
 const Leucorrhoea_Blog_New = lazy(() => import("./Pages/blog/Leucorrhoea_Blog_New.jsx").then(m => ({ default: m.Leucorrhoea_Blog_New })));
+const SciaticaPiriformis_Blog = lazy(() => import("./Pages/blog/SciaticaPiriformis_Blog.jsx").then(m => ({ default: m.SciaticaPiriformis_Blog })));
+const SciaticaFlareUps_Blog = lazy(() => import("./Pages/blog/SciaticaFlareUps_Blog.jsx").then(m => ({ default: m.SciaticaFlareUps_Blog })));
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
 const GlutenIntolerancePage = lazy(() => import("./Pages/treatment/GlutenIntolerancePage.jsx").then(m => ({ default: m.GlutenIntolerancePage })));
@@ -94,6 +96,8 @@ const ThyroidDisorderPage = lazy(() => import("./Pages/treatment/ThyroidDisorder
 const MigraineHeadachePage = lazy(() => import("./Pages/treatment/MigraineHeadachePage.jsx").then(m => ({ default: m.MigraineHeadachePage })));
 const LeucorrhoeaTreatmentPage = lazy(() => import("./Pages/treatment/LeucorrhoeaTreatmentPage.jsx").then(m => ({ default: m.LeucorrhoeaTreatmentPage })));
 const EczemaTreatmentPage = lazy(() => import("./Pages/treatment/EczemaTreatmentPage.jsx").then(m => ({ default: m.EczemaTreatmentPage })));
+const AnxietyDepressionPage = lazy(() => import("./Pages/treatment/AnxietyDepressionPage.jsx").then(m => ({ default: m.AnxietyDepressionPage })));
+const PilesFistulaPage = lazy(() => import("./Pages/treatment/PilesFistulaPage.jsx").then(m => ({ default: m.PilesFistulaPage })));
 
 // ─── CSS ──────────────────────────────────────────────────────────────────────
 import "./assets/css/flaticon.css";
@@ -167,6 +171,8 @@ function App() {
               <Route path="/news/hair-fall-treatment" element={<HairFall_Blog_New />} />
               <Route path="/news/gastritis-treatment" element={<Gastritis_Blog_New />} />
               <Route path="/news/leucorrhoea-treatment" element={<Leucorrhoea_Blog_New />} />
+              <Route path="/news/sciatica-vs-piriformis-syndrome" element={<SciaticaPiriformis_Blog />} />
+              <Route path="/news/sciatica-flare-ups-prevention" element={<SciaticaFlareUps_Blog />} />
 
               {/* Treatment */}
               <Route path="/treatment/gluten-intolerance" element={<GlutenIntolerancePage />} />
@@ -175,7 +181,7 @@ function App() {
               <Route path="/treatment/chronic-urticaria" element={<ChronicUrticariaPage />} />
               <Route path="/treatment/cervical-spondylosis-neck-pain/" element={<CervicalSpondylosisPage />} />
               <Route path="/treatment/vertigo" element={<VertigoPage />} />
-              <Route path="/treatment/fistula-in-ano" element={<FistulaInAno />} />
+              <Route path="/treatment/fistula-in-ano" element={<PilesFistulaPage />} />
               <Route path="/treatment/acne-rosacea" element={<AcneRosaceaPage />} />
               <Route path="/treatment/tarsal-tumour" element={<TarsalTumourPage />} />
               <Route path="/treatment/ibs-irritable-bowel-syndrome-cure/" element={<IBSPage />} />
@@ -199,6 +205,8 @@ function App() {
               <Route path="/treatment/migraine-headache-homeopathy/" element={<MigraineHeadachePage />} />
               <Route path="/treatment/leucorrhoea-homeopathy/" element={<LeucorrhoeaTreatmentPage />} />
               <Route path="/treatment/eczema-atopic-dermatitis/" element={<EczemaTreatmentPage />} />
+              <Route path="/treatment/anxiety-depression-homeopathy/" element={<AnxietyDepressionPage />} />
+              <Route path="/treatment/piles-fistula-homeopathy/" element={<PilesFistulaPage />} />
 
               {/* Misc */}
               <Route path="/kanishqterms-codition" element={<TermsAndConditions />} />

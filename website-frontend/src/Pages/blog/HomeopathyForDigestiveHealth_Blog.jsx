@@ -98,8 +98,9 @@ export const HomeopathyForDigestiveHealth_Blog = () => {
                                 <div class="blog__details__text__item">
                                     <h5>Piles and anorectal health</h5>
                                     <p>
-                                        Piles are frequently linked with constipation, straining, and poor circulation in the lower gut. Homeopathic treatment focuses on easing swelling, reducing discomfort, and improving bowel comfort. Visit our
-                                        <Link to="/news/fistula-in-ano">piles and fistula</Link> blog for related care insights.
+                                        Piles and anal fistula are frequently linked with chronic constipation, straining, and pelvic vascular congestion. Homeopathic treatment eases venous swelling, halts bleeding, and heals fistulous tracts without surgery. Explore our comprehensive
+                                        <Link to="/treatment/piles-fistula-homeopathy/"> Piles & Fistula Treatment</Link> page, or read our
+                                        <Link to="/news/fistula-in-ano"> fistula blog</Link> for detailed insights.
                                     </p>
                                 </div>
 

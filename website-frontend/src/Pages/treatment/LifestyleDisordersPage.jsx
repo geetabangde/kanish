@@ -160,7 +160,7 @@ export function LifestyleDisordersPage() {
               steady daily habits matter just as much as treatment.
             </p>
             <p className="fs-5 text-muted mt-3">
-              We also offer specialized <Link to="/treatment/thyroid-disorder-homeopathy/">Thyroid Disorders Treatment</Link> for those struggling with metabolic and hormonal imbalances like Hypothyroidism and Hyperthyroidism.
+              We also offer specialized <Link to="/treatment/thyroid-disorder-homeopathy/">Thyroid Disorders Treatment</Link> for metabolic imbalances, as well as dedicated <Link to="/treatment/anxiety-depression-homeopathy/">Natural Anxiety & Depression Relief</Link> for chronic stress, emotional burnout, and panic disorders.
             </p>
           </div>
         </section>

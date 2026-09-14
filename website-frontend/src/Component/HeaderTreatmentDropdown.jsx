@@ -41,7 +41,9 @@ export const diseases = [
   { name: "Thyroid Disorders", path: "/treatment/thyroid-disorder-homeopathy/" },
   { name: "Migraine & Headache", path: "/treatment/migraine-headache-homeopathy/" },
   { name: "Leucorrhoea Treatment", path: "/treatment/leucorrhoea-homeopathy/" },
-  { name: "Eczema & Atopic Dermatitis", path: "/treatment/eczema-atopic-dermatitis/" }
+  { name: "Eczema & Atopic Dermatitis", path: "/treatment/eczema-atopic-dermatitis/" },
+  { name: "Anxiety & Depression", path: "/treatment/anxiety-depression-homeopathy/" },
+  { name: "Piles & Fistula", path: "/treatment/piles-fistula-homeopathy/" }
 ];
 
 export const HeaderTreatmentDropdown = () => {

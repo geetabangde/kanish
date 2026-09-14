@@ -133,6 +133,18 @@ const allTreatments = [
     title: "Eczema & Atopic Dermatitis",
     image: "/images/skin_complaints.webp",
     link: "/treatment/eczema-atopic-dermatitis/"
+  },
+  {
+    id: "anxiety-depression",
+    title: "Anxiety & Depression Relief",
+    image: "/images/lifestyle_disorders.webp",
+    link: "/treatment/anxiety-depression-homeopathy/"
+  },
+  {
+    id: "piles-fistula",
+    title: "Piles & Fistula Treatment",
+    image: "/images/ibs.webp",
+    link: "/treatment/piles-fistula-homeopathy/"
   }
 ];
 

@@ -143,6 +143,9 @@ export function IBSPage() {
             <p className="fs-5 text-muted">
               Why homeopathy works for IBS is that it does not only chase one symptom. It considers the person's bowel pattern, stress level, food reactions, and general constitution. That broader view can be useful when symptoms keep changing or return after short periods of relief.
             </p>
+            <p className="fs-5 text-muted">
+              Chronic bowel irregularity and straining often trigger secondary anorectal complications. If you experience bleeding, severe pain, or burning during defecation, explore our non-surgical <Link to="/treatment/piles-fistula-homeopathy/">Piles & Fistula Treatment</Link>. Furthermore, if your IBS is heavily driven by emotional stress, our <Link to="/treatment/anxiety-depression-homeopathy/">Natural Anxiety & Stress Relief</Link> provides holistic constitutional care.
+            </p>
           </div>
         </section>
 

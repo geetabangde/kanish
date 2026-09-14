@@ -51,8 +51,8 @@ export const FistulaInAno_Blog = () => {
                   </p>
                   <p>
                     For condition-specific care, you can visit our{" "}
-                    <Link to="/treatment/fistula-in-ano">
-                      Fistula-in-Ano Treatment
+                    <Link to="/treatment/piles-fistula-homeopathy/">
+                      Piles & Fistula Treatment
                     </Link>{" "}
                     page.
                   </p>
@@ -157,8 +157,8 @@ export const FistulaInAno_Blog = () => {
                     With individualized homeopathic treatment, proper hygiene,
                     and lifestyle correction, fistula-in-ano can be managed
                     safely without surgery. For personalized care, explore our{" "}
-                    <Link to="/treatment/fistula-in-ano">
-                      homeopathic fistula treatment
+                    <Link to="/treatment/piles-fistula-homeopathy/">
+                      homeopathic piles & fistula treatment
                     </Link>{" "}
                     program.
                   </p>

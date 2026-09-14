@@ -143,7 +143,7 @@ export const Anxiety_Blog = () => {
                 <div className="blog__details__text__item">
                   <h5>Long-term Emotional Wellness</h5>
                   <p>
-                    Achieving long-term emotional wellness is a journey that involves understanding yourself and giving your mind the care it deserves. With the support of homeopathic treatment and healthy lifestyle choices, it is possible to move beyond anxiety and live a life of greater peace and fulfillment. For more information on holistic health, visit our <Link to="/treatment/lifestyle-disorders-diabetes-hypertension/">Lifestyle Disorders</Link> section to learn about comprehensive care options.
+                    Achieving long-term emotional wellness is a journey that involves understanding yourself and giving your mind the care it deserves. With the support of homeopathic treatment and healthy lifestyle choices, it is possible to move beyond anxiety and live a life of greater peace and fulfillment. For dedicated clinical care, explore our <Link to="/treatment/anxiety-depression-homeopathy/" style={{ color: "#007bff", fontWeight: 600 }}>Anxiety & Depression Treatment</Link> page or visit our <Link to="/treatment/lifestyle-disorders-diabetes-hypertension/">Lifestyle Disorders</Link> section to learn about comprehensive care options.
                   </p>
                 </div>
 

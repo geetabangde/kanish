@@ -32,8 +32,26 @@ import imgEczemaHero from "../assets/img/blog/eczema_hero.webp";
 import imgHairFallHero from "../assets/img/blog/hairfall_hero.webp";
 import imgGastritisHero from "../assets/img/blog/gastritis_hero.webp";
 import imgLeucorrhoeaHero from "../assets/img/blog/leucorrhoea_blog.jpg";
+import imgSciaticaPiriformis from "../assets/img/blog/sciatica_piriformis_relief.jpg";
+import imgSciaticaFlareUps from "../assets/img/blog/sciatica_flareup_prevention.jpg";
 
 const BLOGS = [
+  {
+    id: 39,
+    title: "Sciatica Flare-Ups: Prevention, Sleeping Postures & Homeopathic Care",
+    image: imgSciaticaFlareUps,
+    slug: "/news/sciatica-flare-ups-prevention",
+    author: "Dr. Kapil Singh",
+    date: "Sep 15, 2026",
+  },
+  {
+    id: 38,
+    title: "Sciatica vs Piriformis Syndrome: Key Differences & Natural Relief",
+    image: imgSciaticaPiriformis,
+    slug: "/news/sciatica-vs-piriformis-syndrome",
+    author: "Dr. Kapil Singh",
+    date: "Sep 08, 2026",
+  },
   {
     id: 37,
     title: "Leucorrhoea: Causes, Symptoms & Natural Management",
