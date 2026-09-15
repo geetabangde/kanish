@@ -96,7 +96,7 @@ export function ChildHealthcareProblemsPage() {
           <div className="container">
             <h2 className="fw-bold mb-3">What are Child Healthcare Problems?</h2>
             <p className="fs-5 text-muted">
-              Child healthcare problems include a wide range of physical, emotional, and developmental conditions that affect infants and children during their growing years. These may involve immunity issues, frequent infections, digestive problems, nutritional deficiencies, behavioral concerns, or delayed growth and development. Early identification and holistic care are essential for a child's healthy future. Conditions like <Link to="/treatment/adenoid-hypertrophy-children-homeopathy/">Adenoid Hypertrophy</Link> are also common among children and can be effectively managed with homeopathy.
+              Child healthcare problems include a wide range of physical, emotional, and developmental conditions that affect infants and children during their growing years. These may involve immunity issues, frequent infections, digestive problems, nutritional deficiencies, behavioral concerns, or delayed growth and development. Early identification and holistic care are essential for a child's healthy future. Conditions like <Link to="/treatment/adenoid-hypertrophy-children-homeopathy/">Adenoid Hypertrophy</Link> as well as neurodevelopmental concerns like <Link to="/treatment/autism-adhd-children-homeopathy/">Autism & ADHD in Children</Link> can be gently and effectively supported with constitutional homeopathy.
             </p>
             <p className="fs-5 text-muted">
               Parents often notice repeated colds, fever, cough, stomach upset, skin rashes, or poor appetite. In many cases, the issue is not only the illness itself but also weak resistance, disturbed sleep, poor eating patterns, allergies, or environmental exposure. Homeopathy looks at the whole child, including appetite, mood, digestion, and growth pattern, so the treatment plan is more complete.
@@ -163,7 +163,7 @@ export function ChildHealthcareProblemsPage() {
               <li>Proper sleep and daily routine.</li>
               <li>Reducing dependency on frequent antibiotics.</li>
               <li>Homeopathic treatment for long-term health improvement.</li>
-              <li>Managing emotional and behavioral issues gently.</li>
+              <li>Managing emotional, sensory, and behavioral challenges gently through specialized <Link to="/treatment/autism-adhd-children-homeopathy/">Autism & ADHD Homeopathic Support</Link>.</li>
               <li>Regular health monitoring and follow-ups.</li>
             </ul>
             <p className="fs-5 text-muted">

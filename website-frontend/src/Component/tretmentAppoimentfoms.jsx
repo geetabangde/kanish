@@ -227,22 +227,22 @@ const Home = () => {
       .then((res) => {
         const responseData = res.data;
         const Data = responseData.data;
-        console.log("🎯 Data received:", Data);
+        console.log("Data received:", Data);
 
         setPerimumData((prev) => {
           // prevent infinite re-renders due to repeated state updates
           if (JSON.stringify(prev) !== JSON.stringify(Data)) {
-            console.log("✅ Setting new PerimumData");
+            console.log("Setting new PerimumData");
             return Data;
           }
-          console.log("⛔ Same data, skipping state update");
+          console.log("Same data, skipping state update");
           return prev;
         });
 
         return true;
       })
       .catch((err) => {
-        console.error("❌ Error fetching premium data:", err.message);
+        console.error("Error fetching premium data:", err.message);
       });
   };
 

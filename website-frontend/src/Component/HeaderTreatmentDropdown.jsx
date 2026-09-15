@@ -43,7 +43,9 @@ export const diseases = [
   { name: "Leucorrhoea Treatment", path: "/treatment/leucorrhoea-homeopathy/" },
   { name: "Eczema & Atopic Dermatitis", path: "/treatment/eczema-atopic-dermatitis/" },
   { name: "Anxiety & Depression", path: "/treatment/anxiety-depression-homeopathy/" },
-  { name: "Piles & Fistula", path: "/treatment/piles-fistula-homeopathy/" }
+  { name: "Piles & Fistula", path: "/treatment/piles-fistula-homeopathy/" },
+  { name: "Obesity & Weight Management", path: "/treatment/obesity-weight-management/" },
+  { name: "Autism & ADHD in Children", path: "/treatment/autism-adhd-children-homeopathy/" }
 ];
 
 export const HeaderTreatmentDropdown = () => {

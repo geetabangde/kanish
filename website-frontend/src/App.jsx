@@ -98,6 +98,8 @@ const LeucorrhoeaTreatmentPage = lazy(() => import("./Pages/treatment/Leucorrhoe
 const EczemaTreatmentPage = lazy(() => import("./Pages/treatment/EczemaTreatmentPage.jsx").then(m => ({ default: m.EczemaTreatmentPage })));
 const AnxietyDepressionPage = lazy(() => import("./Pages/treatment/AnxietyDepressionPage.jsx").then(m => ({ default: m.AnxietyDepressionPage })));
 const PilesFistulaPage = lazy(() => import("./Pages/treatment/PilesFistulaPage.jsx").then(m => ({ default: m.PilesFistulaPage })));
+const ObesityWeightManagementPage = lazy(() => import("./Pages/treatment/ObesityWeightManagementPage.jsx").then(m => ({ default: m.ObesityWeightManagementPage })));
+const AutismAdhdChildrenPage = lazy(() => import("./Pages/treatment/AutismAdhdChildrenPage.jsx").then(m => ({ default: m.AutismAdhdChildrenPage })));
 
 // ─── CSS ──────────────────────────────────────────────────────────────────────
 import "./assets/css/flaticon.css";
@@ -207,6 +209,10 @@ function App() {
               <Route path="/treatment/eczema-atopic-dermatitis/" element={<EczemaTreatmentPage />} />
               <Route path="/treatment/anxiety-depression-homeopathy/" element={<AnxietyDepressionPage />} />
               <Route path="/treatment/piles-fistula-homeopathy/" element={<PilesFistulaPage />} />
+              <Route path="/treatment/obesity-weight-management/" element={<ObesityWeightManagementPage />} />
+              <Route path="/treatment/obesity-weight-management" element={<ObesityWeightManagementPage />} />
+              <Route path="/treatment/autism-adhd-children-homeopathy/" element={<AutismAdhdChildrenPage />} />
+              <Route path="/treatment/autism-adhd-children-homeopathy" element={<AutismAdhdChildrenPage />} />
 
               {/* Misc */}
               <Route path="/kanishqterms-codition" element={<TermsAndConditions />} />

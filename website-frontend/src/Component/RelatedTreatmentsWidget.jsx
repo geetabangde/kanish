@@ -145,6 +145,18 @@ const allTreatments = [
     title: "Piles & Fistula Treatment",
     image: "/images/ibs.webp",
     link: "/treatment/piles-fistula-homeopathy/"
+  },
+  {
+    id: "obesity-weight-management",
+    title: "Obesity & Weight Management",
+    image: "/images/lifestyle_disorders.webp",
+    link: "/treatment/obesity-weight-management/"
+  },
+  {
+    id: "autism-adhd-children",
+    title: "Autism & ADHD in Children",
+    image: "/images/child_healthcare.webp",
+    link: "/treatment/autism-adhd-children-homeopathy/"
   }
 ];
 

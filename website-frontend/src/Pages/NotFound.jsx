@@ -27,6 +27,8 @@ const NotFound = () => {
         { name: "Adenoid Hypertrophy", path: "/treatment/adenoid-hypertrophy-children-homeopathy/" },
         { name: "Gall Stone", path: "/treatment/gallbladder-stone-homeopathy/" },
         { name: "Trigeminal Neuralgia", path: "/treatment/trigeminal-neuralgia-nerve-pain/" },
+        { name: "Obesity & Weight Management", path: "/treatment/obesity-weight-management/" },
+        { name: "Autism & ADHD in Children", path: "/treatment/autism-adhd-children-homeopathy/" },
         // Blogs / News
         { name: "Gluten Intolerance", path: "/news/gluten-intolerance" },
         { name: "Anxiety & Stress", path: "/news/homeopathy-for-anxiety-stress-relief" },

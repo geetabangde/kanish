@@ -160,7 +160,7 @@ export function LifestyleDisordersPage() {
               steady daily habits matter just as much as treatment.
             </p>
             <p className="fs-5 text-muted mt-3">
-              We also offer specialized <Link to="/treatment/thyroid-disorder-homeopathy/">Thyroid Disorders Treatment</Link> for metabolic imbalances, as well as dedicated <Link to="/treatment/anxiety-depression-homeopathy/">Natural Anxiety & Depression Relief</Link> for chronic stress, emotional burnout, and panic disorders.
+              We also offer specialized <Link to="/treatment/obesity-weight-management/">Obesity & Weight Management</Link> to treat sluggish metabolism and root-cause weight gain, alongside targeted care for <Link to="/treatment/thyroid-disorder-homeopathy/">Thyroid Disorders</Link> and <Link to="/treatment/anxiety-depression-homeopathy/">Natural Anxiety & Depression Relief</Link>.
             </p>
           </div>
         </section>
@@ -211,7 +211,7 @@ export function LifestyleDisordersPage() {
               <li>Regular physical activity and exercise.</li>
               <li>Stress management through relaxation techniques.</li>
               <li>Maintaining healthy sleep habits.</li>
-              <li>Weight management and lifestyle modification.</li>
+              <li><Link to="/treatment/obesity-weight-management/">Weight management and obesity care</Link> through constitutional homeopathy.</li>
               <li>Homeopathic treatment for holistic and long-term relief.</li>
               <li>Regular health monitoring and follow-ups.</li>
             </ul>
