@@ -100,6 +100,8 @@ const AnxietyDepressionPage = lazy(() => import("./Pages/treatment/AnxietyDepres
 const PilesFistulaPage = lazy(() => import("./Pages/treatment/PilesFistulaPage.jsx").then(m => ({ default: m.PilesFistulaPage })));
 const ObesityWeightManagementPage = lazy(() => import("./Pages/treatment/ObesityWeightManagementPage.jsx").then(m => ({ default: m.ObesityWeightManagementPage })));
 const AutismAdhdChildrenPage = lazy(() => import("./Pages/treatment/AutismAdhdChildrenPage.jsx").then(m => ({ default: m.AutismAdhdChildrenPage })));
+const ErectileDysfunctionPage = lazy(() => import("./Pages/treatment/ErectileDysfunctionPage.jsx").then(m => ({ default: m.ErectileDysfunctionPage })));
+const PrematureEjaculationPage = lazy(() => import("./Pages/treatment/PrematureEjaculationPage.jsx").then(m => ({ default: m.PrematureEjaculationPage })));
 
 // ─── CSS ──────────────────────────────────────────────────────────────────────
 import "./assets/css/flaticon.css";
@@ -213,6 +215,14 @@ function App() {
               <Route path="/treatment/obesity-weight-management" element={<ObesityWeightManagementPage />} />
               <Route path="/treatment/autism-adhd-children-homeopathy/" element={<AutismAdhdChildrenPage />} />
               <Route path="/treatment/autism-adhd-children-homeopathy" element={<AutismAdhdChildrenPage />} />
+              <Route path="/treatment/erectile-dysfunction-treatment-homeopathy/" element={<ErectileDysfunctionPage />} />
+              <Route path="/treatment/erectile-dysfunction-treatment-homeopathy" element={<ErectileDysfunctionPage />} />
+              <Route path="/treatment/erectile-dysfunction/" element={<ErectileDysfunctionPage />} />
+              <Route path="/treatment/erectile-dysfunction" element={<ErectileDysfunctionPage />} />
+              <Route path="/treatment/premature-ejaculation-treatment-homeopathy/" element={<PrematureEjaculationPage />} />
+              <Route path="/treatment/premature-ejaculation-treatment-homeopathy" element={<PrematureEjaculationPage />} />
+              <Route path="/treatment/premature-ejaculation/" element={<PrematureEjaculationPage />} />
+              <Route path="/treatment/premature-ejaculation" element={<PrematureEjaculationPage />} />
 
               {/* Misc */}
               <Route path="/kanishqterms-codition" element={<TermsAndConditions />} />

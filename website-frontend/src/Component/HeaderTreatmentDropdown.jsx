@@ -45,7 +45,9 @@ export const diseases = [
   { name: "Anxiety & Depression", path: "/treatment/anxiety-depression-homeopathy/" },
   { name: "Piles & Fistula", path: "/treatment/piles-fistula-homeopathy/" },
   { name: "Obesity & Weight Management", path: "/treatment/obesity-weight-management/" },
-  { name: "Autism & ADHD in Children", path: "/treatment/autism-adhd-children-homeopathy/" }
+  { name: "Autism & ADHD in Children", path: "/treatment/autism-adhd-children-homeopathy/" },
+  { name: "Erectile Dysfunction", path: "/treatment/erectile-dysfunction-treatment-homeopathy/" },
+  { name: "Premature Ejaculation", path: "/treatment/premature-ejaculation-treatment-homeopathy/" }
 ];
 
 export const HeaderTreatmentDropdown = () => {

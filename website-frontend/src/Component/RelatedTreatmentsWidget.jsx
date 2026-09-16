@@ -157,6 +157,18 @@ const allTreatments = [
     title: "Autism & ADHD in Children",
     image: "/images/child_healthcare.webp",
     link: "/treatment/autism-adhd-children-homeopathy/"
+  },
+  {
+    id: "erectile-dysfunction",
+    title: "Erectile Dysfunction",
+    image: "/images/lifestyle_disorders.webp",
+    link: "/treatment/erectile-dysfunction-treatment-homeopathy/"
+  },
+  {
+    id: "premature-ejaculation",
+    title: "Premature Ejaculation",
+    image: "/images/lifestyle_disorders.webp",
+    link: "/treatment/premature-ejaculation-treatment-homeopathy/"
   }
 ];
 

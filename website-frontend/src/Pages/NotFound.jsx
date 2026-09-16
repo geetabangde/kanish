@@ -29,6 +29,8 @@ const NotFound = () => {
         { name: "Trigeminal Neuralgia", path: "/treatment/trigeminal-neuralgia-nerve-pain/" },
         { name: "Obesity & Weight Management", path: "/treatment/obesity-weight-management/" },
         { name: "Autism & ADHD in Children", path: "/treatment/autism-adhd-children-homeopathy/" },
+        { name: "Erectile Dysfunction", path: "/treatment/erectile-dysfunction-treatment-homeopathy/" },
+        { name: "Premature Ejaculation", path: "/treatment/premature-ejaculation-treatment-homeopathy/" },
         // Blogs / News
         { name: "Gluten Intolerance", path: "/news/gluten-intolerance" },
         { name: "Anxiety & Stress", path: "/news/homeopathy-for-anxiety-stress-relief" },
