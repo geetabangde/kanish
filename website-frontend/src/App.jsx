@@ -102,6 +102,8 @@ const ObesityWeightManagementPage = lazy(() => import("./Pages/treatment/Obesity
 const AutismAdhdChildrenPage = lazy(() => import("./Pages/treatment/AutismAdhdChildrenPage.jsx").then(m => ({ default: m.AutismAdhdChildrenPage })));
 const ErectileDysfunctionPage = lazy(() => import("./Pages/treatment/ErectileDysfunctionPage.jsx").then(m => ({ default: m.ErectileDysfunctionPage })));
 const PrematureEjaculationPage = lazy(() => import("./Pages/treatment/PrematureEjaculationPage.jsx").then(m => ({ default: m.PrematureEjaculationPage })));
+const VitiligoTreatmentPage = lazy(() => import("./Pages/treatment/VitiligoTreatmentPage.jsx").then(m => ({ default: m.VitiligoTreatmentPage })));
+const InsomniaSleepDisordersPage = lazy(() => import("./Pages/treatment/InsomniaSleepDisordersPage.jsx").then(m => ({ default: m.InsomniaSleepDisordersPage })));
 
 // ─── CSS ──────────────────────────────────────────────────────────────────────
 import "./assets/css/flaticon.css";
@@ -223,6 +225,22 @@ function App() {
               <Route path="/treatment/premature-ejaculation-treatment-homeopathy" element={<PrematureEjaculationPage />} />
               <Route path="/treatment/premature-ejaculation/" element={<PrematureEjaculationPage />} />
               <Route path="/treatment/premature-ejaculation" element={<PrematureEjaculationPage />} />
+
+              {/* Vitiligo & Leucoderma */}
+              <Route path="/treatment/vitiligo-leucoderma-homeopathy/" element={<VitiligoTreatmentPage />} />
+              <Route path="/treatment/vitiligo-leucoderma-homeopathy" element={<VitiligoTreatmentPage />} />
+              <Route path="/treatment/vitiligo-treatment-homeopathy/" element={<VitiligoTreatmentPage />} />
+              <Route path="/treatment/vitiligo-treatment-homeopathy" element={<VitiligoTreatmentPage />} />
+              <Route path="/treatment/vitiligo/" element={<VitiligoTreatmentPage />} />
+              <Route path="/treatment/vitiligo" element={<VitiligoTreatmentPage />} />
+
+              {/* Insomnia & Sleep Disorders */}
+              <Route path="/treatment/insomnia-sleep-disorders-homeopathy/" element={<InsomniaSleepDisordersPage />} />
+              <Route path="/treatment/insomnia-sleep-disorders-homeopathy" element={<InsomniaSleepDisordersPage />} />
+              <Route path="/treatment/insomnia-treatment-homeopathy/" element={<InsomniaSleepDisordersPage />} />
+              <Route path="/treatment/insomnia-treatment-homeopathy" element={<InsomniaSleepDisordersPage />} />
+              <Route path="/treatment/insomnia/" element={<InsomniaSleepDisordersPage />} />
+              <Route path="/treatment/insomnia" element={<InsomniaSleepDisordersPage />} />
 
               {/* Misc */}
               <Route path="/kanishqterms-codition" element={<TermsAndConditions />} />

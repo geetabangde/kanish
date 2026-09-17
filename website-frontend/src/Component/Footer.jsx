@@ -137,21 +137,19 @@ const Footer = () => {
 
       <div class="container-fluid ps-lg-5">
         <div class="row ps-lg-5">
-          <div class="col-lg-3 col-md-3 col-sm-6 ">
-            <div class="footer__widget">
+          <div className="col-lg-3 col-md-4 col-sm-6">
+            <div className="footer__widget">
               <h5>Links</h5>
               <ul>
                 <li>
                   <Link to="/">Home</Link>
                 </li>
-
                 <li>
                   <Link to="/about">About Us</Link>
                 </li>
                 <li>
                   <Link to="/gallery">Gallery</Link>
                 </li>
-
                 <li>
                   <Link to="/contact">Contact</Link>
                 </li>
@@ -173,54 +171,104 @@ const Footer = () => {
               </ul>
             </div>
           </div>
-          {/* <div class="col-lg-2 col-md-3 col-sm-6"> */}
-          {/* <div class="footer__widget">
-                 <h5>Quick links</h5>
-                 <ul>
-                 <li><Link to="/">Book Appointment</Link></li>
-  <li><Link to="/">Online Consultation</Link></li>
-  <li><Link to="/">Homeopathy Treatments</Link></li>
-  <li><Link to="/">Face & Neck</Link></li>
-  <li><Link to="/">Fat Reduction</Link></li>
 
-                 </ul>
-             </div> */}
-          {/* </div> */}
-          <div class="col-lg-4 col-md-6 col-sm-6">
-            <div class="footer__address">
-              <h5>Contact Us</h5>
-
+          <div className="col-lg-5 col-md-5 col-sm-12">
+            <div className="footer__address">
+              <h5>Our Locations</h5>
               <ul className="list-unstyled">
-                <li>
-                  <FaMapMarkerAlt className="me-2" />
-                  Shop no. FF-20, Galleria Market, Gaur City 2, Greater Noida, Ghaziabad, Uttar Pradesh 201009
+                <li style={{ marginBottom: "25px" }}>
+                  <div className="d-flex align-items-start">
+                    <FaMapMarkerAlt
+                      className="me-2 mt-1 flex-shrink-0"
+                      style={{ color: "#258D78", fontSize: "18px" }}
+                    />
+                    <div>
+                      <div style={{ color: "#c4c4c4", fontSize: "14px", lineHeight: "1.6" }}>
+                        Shop no. FF-20, Galleria Market, Gaur City 2, Greater Noida, Ghaziabad, Uttar Pradesh 201009
+                      </div>
+                      <a
+                        href="https://www.google.com/maps/search/?api=1&query=Shop+no.+FF-20,+Galleria+Market,+Gaur+City+2,+Greater+Noida,+Ghaziabad,+Uttar+Pradesh+201009"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-sm text-white mt-2 d-inline-flex align-items-center gap-2"
+                        style={{
+                          backgroundColor: "#258D78",
+                          borderColor: "#258D78",
+                          fontSize: "13px",
+                          fontWeight: "500",
+                          padding: "6px 14px",
+                          borderRadius: "4px",
+                          transition: "all 0.3s ease",
+                        }}
+                        onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#1b6d5c")}
+                        onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#258D78")}
+                      >
+                        <FaMapMarkerAlt /> Open Location
+                      </a>
+                    </div>
+                  </div>
                 </li>
-                <li>
-                  <FaMapMarkerAlt className="me-2" />
-                  Shop 37, 1st Floor, Palm Street Shopping Complex, Greater
-                  Noida West, U.P - 201009
-                </li>
-                <li>
-                  <FaPhone className="me-2" />
-                  +91 9548489614
-                </li>
-                <li>
-                  <FaEnvelope className="me-2" />
-                  Dr.kapilsingh@yahoo.in
+                <li style={{ marginBottom: "0" }}>
+                  <div className="d-flex align-items-start">
+                    <FaMapMarkerAlt
+                      className="me-2 mt-1 flex-shrink-0"
+                      style={{ color: "#258D78", fontSize: "18px" }}
+                    />
+                    <div>
+                      <div style={{ color: "#c4c4c4", fontSize: "14px", lineHeight: "1.6" }}>
+                        Shop 37, 1st Floor, Palm Street Shopping Complex, Greater Noida West, U.P - 201009
+                      </div>
+                      <a
+                        href="https://www.google.com/maps/search/?api=1&query=Shop+37,+1st+Floor,+Palm+Street+Shopping+Complex,+Greater+Noida+West,+Uttar+Pradesh+201009"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-sm text-white mt-2 d-inline-flex align-items-center gap-2"
+                        style={{
+                          backgroundColor: "#258D78",
+                          borderColor: "#258D78",
+                          fontSize: "13px",
+                          fontWeight: "500",
+                          padding: "6px 14px",
+                          borderRadius: "4px",
+                          transition: "all 0.3s ease",
+                        }}
+                        onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#1b6d5c")}
+                        onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#258D78")}
+                      >
+                        <FaMapMarkerAlt /> Open Location
+                      </a>
+                    </div>
+                  </div>
                 </li>
               </ul>
             </div>
           </div>
-          <div class="col-lg-4 col-md-12 col-sm-6">
-            <div className="footer__map">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14012.25096404627!2d77.4235!3d28.6074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ceffc2e7b8b7d%3A0x1ad8718ad37a42f0!2sGaur%20City%20Galleria%2C%20Gaur%20City%202%2C%20Sector%204%2C%20Greater%20Noida%2C%20Uttar%20Pradesh%20201009!5e0!3m2!1sen!2sin!4v1727102170000!5m2!1sen!2sin"
-                height="190"
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="Gaur City Galleria Location"
-              ></iframe>
+
+          <div className="col-lg-4 col-md-3 col-sm-6">
+            <div className="footer__address">
+              <h5>Contact Us</h5>
+              <ul className="list-unstyled">
+                <li style={{ marginBottom: "22px" }}>
+                  <a
+                    href="tel:+919548489614"
+                    className="text-decoration-none d-inline-flex align-items-center"
+                    style={{ color: "#c4c4c4" }}
+                  >
+                    <FaPhone className="me-2" style={{ color: "#258D78", fontSize: "16px" }} />
+                    +91 9548489614
+                  </a>
+                </li>
+                <li style={{ marginBottom: "0" }}>
+                  <a
+                    href="mailto:Dr.kapilsingh@yahoo.in"
+                    className="text-decoration-none d-inline-flex align-items-center"
+                    style={{ color: "#c4c4c4" }}
+                  >
+                    <FaEnvelope className="me-2" style={{ color: "#258D78", fontSize: "16px" }} />
+                    Dr.kapilsingh@yahoo.in
+                  </a>
+                </li>
+              </ul>
             </div>
           </div>
         </div>

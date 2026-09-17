@@ -31,6 +31,8 @@ const NotFound = () => {
         { name: "Autism & ADHD in Children", path: "/treatment/autism-adhd-children-homeopathy/" },
         { name: "Erectile Dysfunction", path: "/treatment/erectile-dysfunction-treatment-homeopathy/" },
         { name: "Premature Ejaculation", path: "/treatment/premature-ejaculation-treatment-homeopathy/" },
+        { name: "Vitiligo & Leucoderma", path: "/treatment/vitiligo-leucoderma-homeopathy/" },
+        { name: "Insomnia & Sleep Disorders", path: "/treatment/insomnia-sleep-disorders-homeopathy/" },
         // Blogs / News
         { name: "Gluten Intolerance", path: "/news/gluten-intolerance" },
         { name: "Anxiety & Stress", path: "/news/homeopathy-for-anxiety-stress-relief" },

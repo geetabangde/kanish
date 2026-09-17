@@ -169,6 +169,18 @@ const allTreatments = [
     title: "Premature Ejaculation",
     image: "/images/lifestyle_disorders.webp",
     link: "/treatment/premature-ejaculation-treatment-homeopathy/"
+  },
+  {
+    id: "vitiligo-leucoderma",
+    title: "Vitiligo & Leucoderma",
+    image: "/images/skin_complaints.webp",
+    link: "/treatment/vitiligo-leucoderma-homeopathy/"
+  },
+  {
+    id: "insomnia-sleep-disorders",
+    title: "Insomnia & Sleep Disorders",
+    image: "/images/lifestyle_disorders.webp",
+    link: "/treatment/insomnia-sleep-disorders-homeopathy/"
   }
 ];
 

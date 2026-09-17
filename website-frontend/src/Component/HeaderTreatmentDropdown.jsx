@@ -47,7 +47,9 @@ export const diseases = [
   { name: "Obesity & Weight Management", path: "/treatment/obesity-weight-management/" },
   { name: "Autism & ADHD in Children", path: "/treatment/autism-adhd-children-homeopathy/" },
   { name: "Erectile Dysfunction", path: "/treatment/erectile-dysfunction-treatment-homeopathy/" },
-  { name: "Premature Ejaculation", path: "/treatment/premature-ejaculation-treatment-homeopathy/" }
+  { name: "Premature Ejaculation", path: "/treatment/premature-ejaculation-treatment-homeopathy/" },
+  { name: "Vitiligo & Leucoderma", path: "/treatment/vitiligo-leucoderma-homeopathy/" },
+  { name: "Insomnia & Sleep Disorders", path: "/treatment/insomnia-sleep-disorders-homeopathy/" }
 ];
 
 export const HeaderTreatmentDropdown = () => {
