@@ -11,7 +11,9 @@ import {
   FaMapMarkerAlt,
   FaPhone,
   FaEnvelope,
+  FaStar,
 } from "react-icons/fa";
+import qrCodeImg from "../assets/images/WhatsApp Image 2026-09-21 at 1.29.09 PM.jpeg";
 import { useNavigate } from "react-router-dom";
 import { FiClock } from "react-icons/fi";
 
@@ -187,7 +189,7 @@ const Footer = () => {
                         Shop no. FF-20, Galleria Market, Gaur City 2, Greater Noida, Ghaziabad, Uttar Pradesh 201009
                       </div>
                       <a
-                        href="https://www.google.com/maps/search/?api=1&query=Shop+no.+FF-20,+Galleria+Market,+Gaur+City+2,+Greater+Noida,+Ghaziabad,+Uttar+Pradesh+201009"
+                        href="https://www.google.com/maps/place/KANISHK+HOMEOPATHY/@28.619122,77.4234468,21z/data=!4m9!1m2!2m1!1sShop+no.+FF-20,+Galleria+Market,+Gaur+City+2,+Greater+Noida,+Ghaziabad,+Uttar+Pradesh+201009!3m5!1s0x390cefd1d4fd849b:0x5fc787beb79b5299!8m2!3d28.6191355!4d77.4236895!16s%2Fg%2F11f8nr0hk1?entry=ttu&g_ep=EgoyMDI2MDkxNi4wIKXMDSoASAFQAw%3D%3D"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn btn-sm text-white mt-2 d-inline-flex align-items-center gap-2"
@@ -269,6 +271,52 @@ const Footer = () => {
                   </a>
                 </li>
               </ul>
+
+              {/* Rate Us / Google Review QR Code */}
+              <div className="mt-4 pt-1">
+                <h5 style={{ marginBottom: "12px", fontSize: "18px" }}>Rate Us</h5>
+                <div
+                  className="p-2 d-inline-block"
+                  style={{
+                    background: "rgba(255, 255, 255, 0.06)",
+                    border: "1px solid rgba(255, 255, 255, 0.12)",
+                    borderRadius: "10px",
+                  }}
+                >
+                  <div
+                    className="bg-white rounded-3 p-2 d-inline-block shadow-sm"
+                    style={{ lineHeight: 0 }}
+                  >
+                    <img
+                      src={qrCodeImg}
+                      alt="Rate Us on Google - QR Code"
+                      style={{
+                        width: "165px",
+                        height: "165px",
+                        objectFit: "contain",
+                        borderRadius: "8px",
+                        display: "block",
+                      }}
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="d-flex align-items-center justify-content-between mt-2 px-1">
+                    {/* <span style={{ fontSize: "13px", color: "#e2e8f0", fontWeight: "500" }}>
+                      Google Review
+                    </span> */}
+                    {/* <div
+                      className="d-flex align-items-center ms-2"
+                      style={{ color: "#FBBC05", fontSize: "12px", gap: "2px" }}
+                    >
+                      <FaStar />
+                      <FaStar />
+                      <FaStar />
+                      <FaStar />
+                      <FaStar />
+                    </div> */}
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>

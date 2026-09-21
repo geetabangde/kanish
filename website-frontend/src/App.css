@@ -642,11 +642,12 @@ button, .btn {
 }
 
 .home-stats-value {
-    font-size: clamp(2.4rem, 4vw, 4.5rem);
-    line-height: 1;
+    font-size: clamp(2rem, 3.8vw, 4.2rem);
+    line-height: 1.1;
     font-weight: 800;
     color: #1f2a27;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
 }
 
 .home-stats-label {
@@ -679,4 +680,36 @@ button, .btn {
     background: #1f7967 !important;
     border-color: #1f7967 !important;
     color: #fff !important;
+}
+
+/* ─── Treatment Mega Menu Styles ────────────────────────────────────────────── */
+.treatment-mega-menu a:after {
+  display: none !important;
+  content: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  opacity: 0 !important;
+}
+
+.treatment-mega-item {
+  transition: all 0.2s ease-in-out !important;
+  border-radius: 6px !important;
+  padding: 6px 8px !important;
+  margin-bottom: 2px !important;
+  display: flex !important;
+  align-items: center !important;
+  color: #374151 !important;
+  text-decoration: none !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+  line-height: 1.35 !important;
+  letter-spacing: 0 !important;
+}
+
+.treatment-mega-item:hover {
+  background-color: #f0f8f6 !important;
+  color: #258D78 !important;
+  transform: translateX(4px) !important;
+  text-decoration: none !important;
 }

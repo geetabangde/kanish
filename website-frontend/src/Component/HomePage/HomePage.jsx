@@ -100,16 +100,17 @@ const testimonials = [
 ];
 const Testimonials = () => {
   const navigate = useNavigate();
-  const [stats, setStats] = useState({ patients: 0, years: 0, natural: 0 });
+  const [stats, setStats] = useState({ patients: "0", years: 0, natural: 0 });
   useEffect(() => {
     const duration = 1200;
     const start = performance.now();
     let rafId;
     const tick = (now) => {
       const progress = Math.min((now - start) / duration, 1);
+      const animatedLakh = (progress * 4.5).toFixed(1);
       setStats({
-        patients: Math.floor(5000 * progress),
-        years: Math.floor(10 * progress),
+        patients: progress < 1 ? `${animatedLakh} Lakh` : "4-5 Lakh",
+        years: Math.floor(18 * progress),
         natural: Math.floor(99 * progress),
       });
       if (progress < 1) rafId = requestAnimationFrame(tick);
