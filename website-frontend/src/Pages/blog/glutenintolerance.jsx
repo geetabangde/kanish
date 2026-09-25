@@ -5,6 +5,7 @@ import bd1 from "../../assets/img/blog/details/naturalblog.webp";
 import bd2 from "../../assets/img/blog/details/naturalblog2.webp";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const Gluten_Intolerance_Blog = () => {
   return (
@@ -115,6 +116,9 @@ export const Gluten_Intolerance_Blog = () => {
               </div>
 
               <div className="blog__details__text">
+                
+                <BlogMidArticleCTA topic="Gluten Intolerance" />
+
                 <div className="blog__details__text__item">
                   <h5> Homeopathic Support</h5>
                   <p>

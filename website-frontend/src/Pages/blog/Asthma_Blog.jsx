@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const Asthma_Blog = () => {
   return (
@@ -99,6 +100,9 @@ export const Asthma_Blog = () => {
                     Maintaining indoor air quality is essential for long-term control.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Asthma" />
 
                 <div class="blog__details__text__item">
                   <h5> Breathing Exercises</h5>

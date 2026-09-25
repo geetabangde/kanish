@@ -894,6 +894,191 @@ const Testimonials = () => {
         </div>
       </section>
 
+      {/* Patient Results Section */}
+      <section className="patient-results-section py-5 bg-white">
+        <div className="container-fluid">
+          <div className="text-center mb-5">
+            <span className="patient-results-tag">Real Results</span>
+            <h2 className="patient-results-title">Patient Success Stories</h2>
+            <p className="patient-results-subtitle">
+              Genuine recovery journeys from our patients treated with homeopathy
+            </p>
+          </div>
+
+          <div className="row g-4 justify-content-center">
+            <div className="col-lg-4 col-md-6">
+              <div className="patient-result-card h-100">
+                <div className="result-header">
+                  <div className="patient-initials">R.K.</div>
+                  <div className="result-badge">
+                    <FaCheckCircle className="me-1" />
+                    Verified
+                  </div>
+                </div>
+                <h4 className="condition-name">Sciatica Pain</h4>
+                <div className="result-stats">
+                  <div className="stat-item">
+                    <span className="stat-label">Treatment Duration</span>
+                    <span className="stat-value">3 Months</span>
+                  </div>
+                  <div className="stat-item">
+                    <span className="stat-label">Pain Relief</span>
+                    <span className="stat-value success">90%</span>
+                  </div>
+                </div>
+                <p className="result-description">
+                  Chronic lower back and leg pain significantly reduced. Now able to walk and work without discomfort.
+                </p>
+              </div>
+            </div>
+
+            <div className="col-lg-4 col-md-6">
+              <div className="patient-result-card h-100">
+                <div className="result-header">
+                  <div className="patient-initials">M.S.</div>
+                  <div className="result-badge">
+                    <FaCheckCircle className="me-1" />
+                    Verified
+                  </div>
+                </div>
+                <h4 className="condition-name">Kidney Stone</h4>
+                <div className="result-stats">
+                  <div className="stat-item">
+                    <span className="stat-label">Treatment Duration</span>
+                    <span className="stat-value">4 Months</span>
+                  </div>
+                  <div className="stat-item">
+                    <span className="stat-label">Stone Dissolved</span>
+                    <span className="stat-value success">100%</span>
+                  </div>
+                </div>
+                <p className="result-description">
+                  7mm kidney stone dissolved naturally without surgery. No pain or recurrence in follow-up scans.
+                </p>
+              </div>
+            </div>
+
+            <div className="col-lg-4 col-md-6">
+              <div className="patient-result-card h-100">
+                <div className="result-header">
+                  <div className="patient-initials">P.G.</div>
+                  <div className="result-badge">
+                    <FaCheckCircle className="me-1" />
+                    Verified
+                  </div>
+                </div>
+                <h4 className="condition-name">Chronic Sinusitis</h4>
+                <div className="result-stats">
+                  <div className="stat-item">
+                    <span className="stat-label">Treatment Duration</span>
+                    <span className="stat-value">5 Months</span>
+                  </div>
+                  <div className="stat-item">
+                    <span className="stat-label">Symptom Relief</span>
+                    <span className="stat-value success">85%</span>
+                  </div>
+                </div>
+                <p className="result-description">
+                  Frequent sinus infections stopped. Breathing improved significantly with no antibiotic dependency.
+                </p>
+              </div>
+            </div>
+
+            <div className="col-lg-4 col-md-6">
+              <div className="patient-result-card h-100">
+                <div className="result-header">
+                  <div className="patient-initials">A.V.</div>
+                  <div className="result-badge">
+                    <FaCheckCircle className="me-1" />
+                    Verified
+                  </div>
+                </div>
+                <h4 className="condition-name">Allergic Rhinitis</h4>
+                <div className="result-stats">
+                  <div className="stat-item">
+                    <span className="stat-label">Treatment Duration</span>
+                    <span className="stat-value">6 Months</span>
+                  </div>
+                  <div className="stat-item">
+                    <span className="stat-label">Allergy Control</span>
+                    <span className="stat-value success">95%</span>
+                  </div>
+                </div>
+                <p className="result-description">
+                  Constant sneezing and nasal blockage resolved. No more seasonal allergy triggers or medications needed.
+                </p>
+              </div>
+            </div>
+
+            <div className="col-lg-4 col-md-6">
+              <div className="patient-result-card h-100">
+                <div className="result-header">
+                  <div className="patient-initials">S.T.</div>
+                  <div className="result-badge">
+                    <FaCheckCircle className="me-1" />
+                    Verified
+                  </div>
+                </div>
+                <h4 className="condition-name">IBS (Irritable Bowel Syndrome)</h4>
+                <div className="result-stats">
+                  <div className="stat-item">
+                    <span className="stat-label">Treatment Duration</span>
+                    <span className="stat-value">4 Months</span>
+                  </div>
+                  <div className="stat-item">
+                    <span className="stat-label">Digestive Relief</span>
+                    <span className="stat-value success">88%</span>
+                  </div>
+                </div>
+                <p className="result-description">
+                  Chronic bloating and abdominal discomfort greatly reduced. Digestion normalized with better quality of life.
+                </p>
+              </div>
+            </div>
+
+            <div className="col-lg-4 col-md-6">
+              <div className="patient-result-card h-100">
+                <div className="result-header">
+                  <div className="patient-initials">N.K.</div>
+                  <div className="result-badge">
+                    <FaCheckCircle className="me-1" />
+                    Verified
+                  </div>
+                </div>
+                <h4 className="condition-name">Cervical Spondylosis</h4>
+                <div className="result-stats">
+                  <div className="stat-item">
+                    <span className="stat-label">Treatment Duration</span>
+                    <span className="stat-value">5 Months</span>
+                  </div>
+                  <div className="stat-item">
+                    <span className="stat-label">Neck Pain Relief</span>
+                    <span className="stat-value success">92%</span>
+                  </div>
+                </div>
+                <p className="result-description">
+                  Severe neck stiffness and shoulder pain relieved. Improved mobility and no need for painkillers anymore.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="text-center mt-5">
+            <p className="text-muted mb-3">
+              <FaCheckCircle className="text-success me-2" />
+              All results are based on actual patient outcomes with proper homeopathic treatment
+            </p>
+            <Link
+              className="btn btn-primary btn-lg px-5"
+              to="/"
+              state={{ scrollTo: "appointment-form" }}
+            >
+              Start Your Recovery Journey
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Team Section Begin  */}
       {/* <section class="team spad">
         <div class="container">

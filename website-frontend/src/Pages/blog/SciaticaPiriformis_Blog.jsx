@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
 import bloghero from "../../assets/img/blog/sciatica_piriformis_relief.jpg";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const SciaticaPiriformis_Blog = () => {
   const articleSchema = [
@@ -107,6 +108,9 @@ export const SciaticaPiriformis_Blog = () => {
                     3. <b>Mobility & Hip Rotation:</b> Piriformis flare-ups are sharply triggered by crossing one leg over the other, climbing stairs, or rotating the hip outward. In contrast, true sciatica pain frequently spikes during forward spinal bending, coughing, or sneezing (due to increased intra-abdominal pressure on spinal discs).
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Sciatica & Piriformis Syndrome" />
 
                 <div className="blog__details__text__item">
                   <h5>Why Conventional Painkillers Fall Short</h5>

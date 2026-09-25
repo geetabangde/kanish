@@ -5,6 +5,7 @@ import React from 'react'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 
 export const Vocal_Polyp_Blog = () => {
@@ -98,6 +99,9 @@ export const Vocal_Polyp_Blog = () => {
                     if hydration and nutrition are poor.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Vocal Cord Polyps" />
 
                 <div className="blog__details__text__item">
                   <h5>Vocal Exercises</h5>

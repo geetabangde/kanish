@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
 import bloghero from "../../assets/img/blog/sciatica_flareup_prevention.jpg";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const SciaticaFlareUps_Blog = () => {
   const articleSchema = [
@@ -104,6 +105,9 @@ export const SciaticaFlareUps_Blog = () => {
                     3. <b>Avoid Stomach Sleeping at All Costs:</b> Sleeping on your abdomen forces the neck to twist 90 degrees and exaggerates the lower back curve (hyperlordosis), creating direct pinch points along lumbar nerve roots.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Sciatica Flare-Ups" />
 
                 <div className="blog__details__text__item">
                   <h5>Ergonomic Daily Routine & Micro-Breaks</h5>

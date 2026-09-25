@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const PCOD_Blog = () => {
   return (
@@ -94,6 +95,9 @@ export const PCOD_Blog = () => {
                     play an important role in recovery.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="PCOD / PCOS" />
 
                 <div className="blog__details__text__item">
                   <h5> Role of Homeopathy in PCOD</h5>

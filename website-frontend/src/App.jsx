@@ -7,6 +7,7 @@ import Header from "./Component/Header";
 import Footer from "./Component/Footer";
 import ScrollToTop from "./Component/ScrolllTop";
 import FloatingCallButton from "./Component/FloatingCallButton";
+import BlogReadingEnhancements from "./Component/BlogReadingEnhancements";
 import Home from "./Pages/Home";
 
 // ─── Core Pages ───────────────────────────────────────────────────────────────
@@ -123,6 +124,7 @@ function App() {
     <>
       <Router>
         <ScrollToTop />
+        <BlogReadingEnhancements />
         <Header />
 
         <main>

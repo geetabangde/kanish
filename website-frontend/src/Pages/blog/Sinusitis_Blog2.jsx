@@ -3,6 +3,7 @@ import React from "react";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const Sinusitis_Blog2 = () => {
   return (
@@ -83,6 +84,9 @@ export const Sinusitis_Blog2 = () => {
                     recurring frequently and affecting daily comfort.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Sinusitis" />
 
                 <div className="blog__details__text__item">
                   <h5> Homeopathic Treatment</h5>

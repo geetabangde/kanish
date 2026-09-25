@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import SEO from "../../Component/SEO";
 
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const GlutenIntolerance_Blog = () => {
   return (
@@ -94,6 +95,9 @@ export const GlutenIntolerance_Blog = () => {
                     and nutritional balance.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Gluten Intolerance & Celiac Symptoms" />
 
                 <div className="blog__details__text__item">
                   <h5>Strengthening Gut Health</h5>

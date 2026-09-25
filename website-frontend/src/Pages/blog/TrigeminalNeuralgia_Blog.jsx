@@ -3,6 +3,7 @@ import React from "react";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const TrigeminalNeuralgia_Blog = () => {
   return (
@@ -79,6 +80,9 @@ export const TrigeminalNeuralgia_Blog = () => {
                     may sometimes intensify facial discomfort.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Trigeminal Neuralgia" />
 
                 <div className="blog__details__text__item">
                   <h5> Homeopathic Treatment Approach</h5>

@@ -2032,11 +2032,21 @@ margin-left: 44%;
 	margin-bottom: 60px;
 }
 
+.blog__hero__text h1,
 .blog__hero__text h2 {
+	font-size: 36px;
 	color: #ffffff;
 	font-weight: 600;
-	line-height: 47px;
+	line-height: 48px;
 	margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+	.blog__hero__text h1,
+	.blog__hero__text h2 {
+		font-size: 26px;
+		line-height: 36px;
+	}
 }
 
 .blog__hero__text ul li {

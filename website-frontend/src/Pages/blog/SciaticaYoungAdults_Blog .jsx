@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const SciaticaYoungAdults_Blog = () => {
   return (
@@ -98,6 +99,9 @@ export const SciaticaYoungAdults_Blog = () => {
                     indirectly worsen nerve inflammation.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Sciatica in Young Adults" />
 
                 <div className="blog__details__text__item">
                   <h5> Homeopathic Management</h5>

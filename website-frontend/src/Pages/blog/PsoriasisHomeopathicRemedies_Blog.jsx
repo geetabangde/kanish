@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
 import bloghero from "../../assets/img/blog/psoriasis_remedies.webp";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const PsoriasisHomeopathicRemedies_Blog = () => {
     const articleSchema = [
@@ -110,7 +111,10 @@ export const PsoriasisHomeopathicRemedies_Blog = () => {
                                     </p>
                                 </div>
 
-                                <div className="blog__details__text__item">
+                                
+                <BlogMidArticleCTA topic="Psoriasis Flare-ups" />
+
+                <div className="blog__details__text__item">
                                     <h5>3. Sulphur</h5>
                                     <p>
                                         <strong>Use Case:</strong> Sulphur is often considered the "king of anti-psoric remedies." It is indicated for severe itching and burning that worsens from warmth, especially the heat of the bed at night. The skin looks very unhealthy, dirty, and is heavily inflamed and red.

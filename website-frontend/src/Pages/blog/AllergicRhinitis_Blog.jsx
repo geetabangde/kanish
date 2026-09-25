@@ -3,6 +3,7 @@ import React from 'react'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import { Link } from 'react-router-dom'
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 const rhinitisHowTo = {
   "@context": "https://schema.org",
@@ -137,6 +138,9 @@ export const AllergicRhinitis_Blog = () => {
                     <Link to="/news/sinusitis">sinus congestion</Link> and pressure headaches.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Allergic Rhinitis" />
 
                 <div class="blog__details__text__item">
                   <h5> Strengthening Immunity</h5>

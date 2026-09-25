@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/leucorrhoea_blog.jpg";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const Leucorrhoea_Blog_New = () => {
   return (
@@ -63,6 +64,9 @@ export const Leucorrhoea_Blog_New = () => {
                     Apart from the noticeable change in the amount, consistency, and smell of the discharge, women suffering from abnormal leucorrhoea often experience severe itching, burning sensation during urination, redness in the intimate area, and profound weakness. A very common accompanying symptom is chronic lower backache and a feeling of heaviness in the pelvic region.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Leucorrhoea" />
 
                 <div className="blog__details__text__item">
                   <h5> The Drawbacks of Conventional Treatment</h5>

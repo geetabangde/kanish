@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const WomensHealth_Blog = () => {
   return (
@@ -67,6 +68,9 @@ export const WomensHealth_Blog = () => {
                     without relying on harsh antibiotics.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Women's Health & Hormonal Care" />
 
                 <div className="blog__details__text__item">
                   <h5> Regulating Menstrual Disorders</h5>

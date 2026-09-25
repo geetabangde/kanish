@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/eczema_hero.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const Eczema_Blog_New = () => {
   return (
@@ -64,6 +65,9 @@ export const Eczema_Blog_New = () => {
                   </p>
                 </div>
                 
+                
+                <BlogMidArticleCTA topic="Eczema & Skin Allergy" />
+
                 <div className="blog__details__text__item">
                   <h5> The Problem with Steroid Creams</h5>
                   <p>

@@ -3,6 +3,7 @@ import React from 'react'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const Sinusitis_Blog = () => {
   return (
@@ -88,6 +89,9 @@ export const Sinusitis_Blog = () => {
                     It also helps reduce breathing discomfort associated with allergic airway conditions.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Sinusitis & Nasal Blockage" />
 
                 <div className="blog__details__text__item">
                   <h5> Hydration</h5>

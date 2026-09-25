@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/gastritis_hero.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const Gastritis_Blog_New = () => {
   return (
@@ -55,6 +56,9 @@ export const Gastritis_Blog_New = () => {
                     • <b>Medications:</b> Frequent use of NSAIDs (painkillers like ibuprofen or aspirin) can irritate the stomach.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Gastritis & Acid Reflux" />
 
                 <div className="blog__details__text__item">
                   <h5> Signs and Symptoms</h5>

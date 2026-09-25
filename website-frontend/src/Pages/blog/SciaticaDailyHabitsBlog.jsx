@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const SciaticaDailyHabitsBlog = () => {
   return (
@@ -82,6 +83,9 @@ export const SciaticaDailyHabitsBlog = () => {
                     to protect the sciatic nerve.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Sciatica Pain Relief" />
 
                 <div className="blog__details__text__item">
                   <h5>Excessive Mobile & Screen Usage</h5>

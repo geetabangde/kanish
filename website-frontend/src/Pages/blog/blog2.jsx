@@ -6,6 +6,7 @@ import bd2 from "../../assets/img/blog/details/naturalblog2.webp";
 import author from "../../assets/img/blog/blog-author.webp";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from "../../Component/BlogMidArticleCTA";
 
 export const BlogDetails = () => {
   const sections = [
@@ -148,6 +149,8 @@ export const BlogDetails = () => {
               </div>
 
               <div className="blog__details__text">
+                <BlogMidArticleCTA topic="Everyday Health & Wellness" />
+
                 {sections.slice(2).map((sec, i) => (
                   <div className="blog__details__text__item" key={i}>
                     <h5>{sec.title}</h5>

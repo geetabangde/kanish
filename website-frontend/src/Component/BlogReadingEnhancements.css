@@ -1,0 +1,121 @@
+/* ==========================================================================
+   Blog Reading Progress Indicator (Fixed Slim Bar Below Sticky Navbar)
+   ========================================================================== */
+.blog-reading-progress-track {
+  position: fixed;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: rgba(0, 0, 0, 0.07);
+  z-index: 99999;
+  pointer-events: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.blog-reading-progress-fill {
+  position: relative;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #1b6d5c 0%, #258D78 40%, #2ec4a5 75%, #48bb78 100%);
+  box-shadow: 0 0 10px rgba(37, 141, 120, 0.9), 0 0 6px rgba(46, 196, 165, 0.8);
+  border-radius: 0 3px 3px 0;
+  transition: width 0.06s cubic-bezier(0.25, 0.1, 0.25, 1);
+  will-change: width;
+}
+
+.blog-reading-progress-glow {
+  position: absolute;
+  right: -2px;
+  top: -2px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 8px #2ec4a5, 0 0 14px #258D78;
+}
+
+/* ==========================================================================
+   Estimated Read Time Badge (Injected below Blog Title)
+   ========================================================================== */
+.blog-read-time-badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 18px auto;
+  animation: blogBadgeFadeIn 0.35s ease-out forwards;
+}
+
+.blog-read-time-badge .read-time-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 16px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50px;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+  transition: all 0.25s ease;
+}
+
+.blog-read-time-badge .read-time-pill:hover {
+  background: rgba(255, 255, 255, 0.28);
+  border-color: rgba(255, 255, 255, 0.55);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+}
+
+.blog-read-time-badge .read-time-icon {
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.2));
+}
+
+.blog-read-time-badge .read-time-label {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.blog-read-time-badge .read-time-dot {
+  opacity: 0.75;
+  font-size: 11px;
+}
+
+.blog-read-time-badge .read-time-words {
+  opacity: 0.92;
+  font-size: 12.5px;
+  font-weight: 400;
+}
+
+@keyframes blogBadgeFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .blog-reading-progress-track {
+    height: 4px;
+  }
+  .blog-read-time-badge .read-time-pill {
+    padding: 5px 12px;
+    font-size: 12px;
+  }
+  .blog-read-time-badge .read-time-words {
+    display: none;
+  }
+  .blog-read-time-badge .read-time-dot {
+    display: none;
+  }
+}

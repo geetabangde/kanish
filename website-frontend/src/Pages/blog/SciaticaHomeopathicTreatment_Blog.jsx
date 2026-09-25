@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const SciaticaHomeopathicTreatment_Blog = () => {
   const articleSchema = [
@@ -98,6 +99,9 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
                     flare-ups. It may also be helpful when sciatica overlaps with related joint or spinal issues.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Sciatica" />
 
                 <div className="blog__details__text__item">
                   <h5>Homeopathic Treatment Approach</h5>

@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/details/migraine_blog.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const Migraine_Blog = () => {
     return (
@@ -72,7 +73,10 @@ export const Migraine_Blog = () => {
                                     </p>
                                 </div>
 
-                                <div className="blog__details__text__item">
+                                
+                <BlogMidArticleCTA topic="Migraine & Chronic Headaches" />
+
+                <div className="blog__details__text__item">
                                     <h5>How Homeopathy Helps in Migraine</h5>
                                     <p>
                                         Homeopathy treats migraine by addressing the individual's unique constitution — their physical symptoms, emotional state, lifestyle, and personal triggers. Rather than suppressing pain, homeopathic remedies work to correct the underlying neurological and hormonal imbalances that cause migraines. With consistent treatment, patients typically experience a reduction in the frequency, duration, and intensity of attacks. Homeopathy is completely safe, non-habit forming, and suitable for all age groups including children and pregnant women.

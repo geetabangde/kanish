@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const VertigoBlog = () => {
   return (
@@ -96,6 +97,9 @@ export const VertigoBlog = () => {
                     absorption and overall stability.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Vertigo & Dizziness" />
 
                 <div className="blog__details__text__item">
                   <h5> Avoid Sudden Movements</h5>

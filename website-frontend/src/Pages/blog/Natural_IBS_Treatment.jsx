@@ -8,6 +8,7 @@ import SEO from "../../Component/SEO";
 import bd1 from '../../assets/img/blog/details/yonglady.webp'
 import bd2 from '../../assets/img/blog/IrritableBowelSyndrome.webp'
 import bloghero from '../../assets/img/blog/details/bolghero1.webp'
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 
 
@@ -102,6 +103,9 @@ export const Natural_IBS_Treatment = () => {
               </div>
 
               <div class="blog__details__text">
+                
+                <BlogMidArticleCTA topic="Irritable Bowel Syndrome (IBS)" />
+
                 <div class="blog__details__text__item">
                   <h5> Addressing Emotional Triggers</h5>
                   <p>

@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
 import bloghero from "../../assets/img/blog/Kidney_Stones.webp";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
     return (
@@ -91,7 +92,10 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                                     </p>
                                 </div>
 
-                                <div className="blog__details__text__item">
+                                
+                <BlogMidArticleCTA topic="Kidney Stones" />
+
+                <div className="blog__details__text__item">
                                     <h5>Benefits of Homeopathy</h5>
                                     <p>
                                         Homeopathy offers painless stone expulsion,

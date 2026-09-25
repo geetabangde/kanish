@@ -3,6 +3,7 @@ import React from "react";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const LumbarSpondylosis_Blog = () => {
   return (
@@ -99,6 +100,9 @@ export const LumbarSpondylosis_Blog = () => {
                     .
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Lumbar Spondylosis & Back Pain" />
 
                 <div className="blog__details__text__item">
                   <h5> Importance of Posture Correction</h5>

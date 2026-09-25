@@ -5,6 +5,7 @@ import SEO from "../../Component/SEO";
 // import bd1 from '../../assets/img/blog/details/yonglady.webp'
 // import bd2 from '../../assets/img/blog/IrritableBowelSyndrome.webp'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const Sciatica_Blog = () => {
   return (
@@ -99,6 +100,9 @@ export const Sciatica_Blog = () => {
                     Maintaining spinal alignment throughout the day is crucial for long-term relief.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Sciatica Nerve Pain" />
 
                 <div class="blog__details__text__item">
                   <h5> Heat and Cold Therapy</h5>

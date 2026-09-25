@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
 import bloghero from "../../assets/img/blog/cervical_spondylosis_exercises.webp";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const CervicalSpondylosisExercisesHomeopathy_Blog = () => {
     return (
@@ -96,7 +97,10 @@ export const CervicalSpondylosisExercisesHomeopathy_Blog = () => {
                                     </p>
                                 </div> */}
 
-                                <div className="blog__details__text__item">
+                                
+                <BlogMidArticleCTA topic="Cervical Spondylosis" />
+
+                <div className="blog__details__text__item">
                                     <h5>How Homeopathy Complements Exercise</h5>
                                     <p>
                                         While exercises strengthen muscles and improve mobility, they do not halt the underlying degenerative process or address acute inflammation effectively on their own. This is where homeopathy plays a vital role. Homeopathic medicines work internally to reduce inflammation in the joints, soothe compressed nerves, and slow down the degenerative changes in the cervical spine.

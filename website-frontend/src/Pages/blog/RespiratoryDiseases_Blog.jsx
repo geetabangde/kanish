@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const RespiratoryDiseases_Blog = () => {
   return (
@@ -67,6 +68,9 @@ export const RespiratoryDiseases_Blog = () => {
                     to understand how homeopathy can provide long-lasting comfort.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Respiratory Illnesses" />
 
                 <div className="blog__details__text__item">
                   <h5> Allergic Rhinitis & Dust Allergy</h5>

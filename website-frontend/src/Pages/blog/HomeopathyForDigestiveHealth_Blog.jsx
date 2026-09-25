@@ -4,6 +4,7 @@ import SEO from '../../Component/SEO'
 import bd1 from '../../assets/img/blog/details/yonglady.webp'
 import bd2 from '../../assets/img/blog/IrritableBowelSyndrome.webp'
 import bloghero from '../../assets/img/blog/details/bolghero1.webp'
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const HomeopathyForDigestiveHealth_Blog = () => {
     const breadcrumb = {
@@ -104,7 +105,10 @@ export const HomeopathyForDigestiveHealth_Blog = () => {
                                     </p>
                                 </div>
 
-                                <div class="blog__details__text__item">
+                                
+                <BlogMidArticleCTA topic="Digestive Health & IBS" />
+
+                <div class="blog__details__text__item">
                                     <h5>Liver disorders and digestive detox</h5>
                                     <p>
                                         The liver plays a vital role in digestion, metabolism, and toxin removal. Homeopathy supports liver function, digestion, and gentle detox pathways to help the body process food more efficiently. For liver-related gut support, see our

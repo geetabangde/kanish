@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/hairfall_hero.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const HairFall_Blog_New = () => {
   return (
@@ -63,6 +64,9 @@ export const HairFall_Blog_New = () => {
                     Identifying hair fall early can prevent significant loss. Look out for excess hair on your pillow in the morning, a wider parting line, a thinner ponytail, or noticing more hair than usual falling out while washing or brushing.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Hair Fall & Alopecia" />
 
                 <div className="blog__details__text__item">
                   <h5> How Homeopathy Helps</h5>

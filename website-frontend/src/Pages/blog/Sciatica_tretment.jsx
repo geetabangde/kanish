@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const Sciatica_Blog_One = () => {
   return (
@@ -74,6 +75,9 @@ export const Sciatica_Blog_One = () => {
                     often extending below the knee.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Sciatica Nerve Relief" />
 
                 <div class="blog__details__text__item">
                   <h5>Role of Homeopathy in Sciatica</h5>

@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const CommonDiseasesHomeopathy_Blog = () => {
   return (
@@ -105,6 +106,9 @@ export const CommonDiseasesHomeopathy_Blog = () => {
                     are addressed by improving gut function and metabolism.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Chronic Health Diseases" />
 
                 <div className="blog__details__text__item">
                   <h5> Joint & Spine Problems</h5>

@@ -13,3 +13,5 @@ Disallow: /*?*
 Disallow: /?*
 
 Sitemap: https://kanishkhomeopathy.com/sitemap.xml
+Sitemap: https://kanishkhomeopathy.com/image-sitemap.xml
+Sitemap: https://kanishkhomeopathy.com/video-sitemap.xml

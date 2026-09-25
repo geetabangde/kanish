@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO";
 import bloghero from "../../assets/img/blog/diabetes_management.webp";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const DiabetesManagementHomeopathy_Blog = () => {
     return (
@@ -71,7 +72,10 @@ export const DiabetesManagementHomeopathy_Blog = () => {
                                     </ul>
                                 </div>
 
-                                <div className="blog__details__text__item">
+                                
+                <BlogMidArticleCTA topic="Diabetes Management" />
+
+                <div className="blog__details__text__item">
                                     <h5>Common Homeopathic Remedies for Diabetes Management</h5>
                                     <p>
                                         Some frequently prescribed medicines (which should only be taken under professional guidance) include:

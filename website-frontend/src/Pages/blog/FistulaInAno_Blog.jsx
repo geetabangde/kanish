@@ -5,6 +5,7 @@ import bd1 from "../../assets/img/blog/details/naturalblog.webp";
 import bd2 from "../../assets/img/blog/details/naturalblog2.webp";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from "../../Component/SEO";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const FistulaInAno_Blog = () => {
   return (
@@ -124,6 +125,9 @@ export const FistulaInAno_Blog = () => {
                     constitution.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Fistula-in-Ano" />
 
                 <div className="blog__details__text__item">
                   <h5> Managing Pain & Discomfort</h5>

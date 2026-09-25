@@ -6,6 +6,7 @@ import SEO from "../../Component/SEO";
 // import bd1 from '../../assets/img/blog/details/yonglady.webp'
 // import bd2 from '../../assets/img/blog/IrritableBowelSyndrome.webp'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const Intestinal_Obstruction_Blog = () => {
 
@@ -69,6 +70,9 @@ export const Intestinal_Obstruction_Blog = () => {
                     <Link to="/news/allergic-rhinitis"> allergic conditions</Link> due to immune imbalance.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Intestinal Obstruction" />
 
                 <div class="blog__details__text__item">
                   <h5> Homeopathic Support</h5>

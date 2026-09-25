@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const SciaticaHomeopathyBenefits_Blog = () => {
   return (
@@ -59,6 +60,9 @@ export const SciaticaHomeopathyBenefits_Blog = () => {
                     Homeopathy doesn't treat the disease name alone; it treats the individual. A homeopathic practitioner considers your specific symptoms, such as the exact type of pain (burning, shooting, or aching), what makes it better or worse, and your overall medical history. This personalized approach ensures the prescribed remedy is perfectly matched to your unique experience of sciatica.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Sciatica Pain" />
 
                 <div className="blog__details__text__item">
                   <h5>Addresses the Root Cause</h5>

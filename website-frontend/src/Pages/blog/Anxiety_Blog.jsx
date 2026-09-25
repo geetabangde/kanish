@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 const anxietyHowTo = {
   "@context": "https://schema.org",
@@ -111,6 +112,9 @@ export const Anxiety_Blog = () => {
                     Work-related pressure is a significant contributor to chronic stress. Balancing professional responsibilities with personal life can be challenging. Homeopathy can help improve your resilience to stress, allowing you to handle workplace demands with greater calm and focus. Alongside treatment, practicing time management and setting healthy boundaries can further reduce the impact of professional stress on your mental health.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Anxiety & Stress" />
 
                 <div className="blog__details__text__item">
                   <h5>Natural Ways to Improve Sleep</h5>

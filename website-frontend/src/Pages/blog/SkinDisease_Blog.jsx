@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 export const SkinDisease_Blog = () => {
   return (
@@ -105,6 +106,9 @@ export const SkinDisease_Blog = () => {
                     or joint discomfort.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Skin Diseases & Allergies" />
 
                 <div class="blog__details__text__item">
                   <h5> Common Skin Conditions Treated</h5>

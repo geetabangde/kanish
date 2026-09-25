@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from '../../Component/SEO';
+import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 
 const kidneyHowTo = {
   "@context": "https://schema.org",
@@ -111,6 +112,9 @@ export const KidneyStones_Blog = () => {
                     Reducing your intake of sodium and animal proteins can significantly lower your risk of developing certain types of kidney stones. A diet rich in fruits and vegetables provides essential nutrients and helps maintain a healthy pH balance in the urinary tract, which is vital for preventing crystal formation.
                   </p>
                 </div>
+
+                
+                <BlogMidArticleCTA topic="Kidney Stones" />
 
                 <div className="blog__details__text__item">
                   <h5>The Role of Homeopathy</h5>
