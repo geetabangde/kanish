@@ -5,6 +5,7 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 import TreatmentStickyBar from "../../Component/TreatmentStickyBar.jsx";
+import { FAQWithSearch } from "../../Component/FAQWithSearch.jsx";
 
 export function SciaticaPage() {
   const breadcrumb = {
@@ -17,51 +18,41 @@ export function SciaticaPage() {
     ]
   };
 
-  const sciaticaFaqs = {
+  const sciaticaFaqs = [
+    {
+      q: "What is Sciatica?",
+      a: "Sciatica is a condition characterized by pain that radiates along the path of the sciatic nerve, which runs from the lower back through the hips and buttocks and down each leg. It typically affects one side of the body and can range from a mild ache to sharp, burning pain that makes walking and sitting difficult."
+    },
+    {
+      q: "What are the common symptoms of Sciatica?",
+      a: "Common symptoms of sciatica include lower back pain, pain radiating down one leg, burning or shooting sensations, numbness, tingling, and muscle weakness in the affected leg or foot. Pain typically worsens when sitting for long periods, sneezing, or coughing, and may make standing or walking uncomfortable for extended durations."
+    },
+    {
+      q: "Can Sciatica be treated without surgery?",
+      a: "Yes, sciatica can often be treated effectively without surgery. Homeopathic treatment, physiotherapy, lifestyle modifications, postural correction, and targeted stretching exercises are widely used to relieve sciatic nerve compression. Homeopathy in particular focuses on long-term nerve healing and addressing the root cause rather than just suppressing pain temporarily."
+    },
+    {
+      q: "What causes Sciatica pain to worsen?",
+      a: "Sciatica pain commonly worsens due to prolonged sitting, poor posture, sudden bending or twisting movements, obesity, sedentary lifestyle, and heavy lifting. Sleeping on a soft mattress, wearing high heels, and muscle tension in the piriformis area can also aggravate sciatic nerve pressure and intensify pain along the leg."
+    },
+    {
+      q: "How long does Sciatica take to heal with homeopathic treatment?",
+      a: "The healing time for sciatica with homeopathic treatment varies based on the severity and underlying cause. Mild cases may show improvement within 4 to 8 weeks, while chronic or severe sciatica may require 3 to 6 months of consistent treatment. Homeopathy works gradually by reducing nerve inflammation, strengthening the spine, and preventing recurrence for lasting relief."
+    }
+  ];
+
+  // JSON-LD Schema for SEO
+  const sciaticaFaqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What is Sciatica?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sciatica is a condition characterized by pain that radiates along the path of the sciatic nerve, which runs from the lower back through the hips and buttocks and down each leg. It typically affects one side of the body and can range from a mild ache to sharp, burning pain that makes walking and sitting difficult."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What are the common symptoms of Sciatica?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Common symptoms of sciatica include lower back pain, pain radiating down one leg, burning or shooting sensations, numbness, tingling, and muscle weakness in the affected leg or foot. Pain typically worsens when sitting for long periods, sneezing, or coughing, and may make standing or walking uncomfortable for extended durations."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can Sciatica be treated without surgery?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, sciatica can often be treated effectively without surgery. Homeopathic treatment, physiotherapy, lifestyle modifications, postural correction, and targeted stretching exercises are widely used to relieve sciatic nerve compression. Homeopathy in particular focuses on long-term nerve healing and addressing the root cause rather than just suppressing pain temporarily."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What causes Sciatica pain to worsen?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sciatica pain commonly worsens due to prolonged sitting, poor posture, sudden bending or twisting movements, obesity, sedentary lifestyle, and heavy lifting. Sleeping on a soft mattress, wearing high heels, and muscle tension in the piriformis area can also aggravate sciatic nerve pressure and intensify pain along the leg."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How long does Sciatica take to heal with homeopathic treatment?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "The healing time for sciatica with homeopathic treatment varies based on the severity and underlying cause. Mild cases may show improvement within 4 to 8 weeks, while chronic or severe sciatica may require 3 to 6 months of consistent treatment. Homeopathy works gradually by reducing nerve inflammation, strengthening the spine, and preventing recurrence for lasting relief."
-        }
+    "mainEntity": sciaticaFaqs.map(faq => ({
+      "@type": "Question",
+      "name": faq.q,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": faq.a
       }
-    ]
+    }))
   };
 
   return (
@@ -71,7 +62,7 @@ export function SciaticaPage() {
         description="Get lasting sciatica pain relief in Greater Noida with personalized homeopathic care. Learn causes, symptoms, FAQs, and why homeopathy may help without surgery."
         keywords="Sciatica Treatment, Sciatic Nerve Pain, Lower Back Pain, Leg Pain, Chronic Sciatica, Homeopathy for Sciatica"
         canonical="https://www.kanishkhomeopathy.com/treatment/sciatica-pain-relief-greater-noida"
-        jsonLd={[sciaticaFaqs, breadcrumb]}
+        jsonLd={[sciaticaFaqSchema, breadcrumb]}
       />
       <TreatmentStickyBar treatmentName="Sciatica Treatment" />
 
@@ -278,6 +269,9 @@ export function SciaticaPage() {
         </section>
 
         <RelatedTreatmentsWidget currentId="sciatica" />
+
+        {/* FAQ Section with Search */}
+        <FAQWithSearch faqData={sciaticaFaqs} />
 
         <Appoinmentform />
 

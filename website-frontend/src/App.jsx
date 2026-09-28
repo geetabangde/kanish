@@ -9,6 +9,7 @@ import ScrollToTop from "./Component/ScrolllTop";
 import FloatingCallButton from "./Component/FloatingCallButton";
 import BlogReadingEnhancements from "./Component/BlogReadingEnhancements";
 import Home from "./Pages/Home";
+import { SkeletonTreatmentPage, SkeletonBlogList, SkeletonPage } from "./Component/SkeletonLoader";
 
 // ─── Core Pages ───────────────────────────────────────────────────────────────
 const About = lazy(() => import("./Pages/About").then(m => ({ default: m.About })));
@@ -21,6 +22,7 @@ const PaymentSuccess = lazy(() => import("./Pages/PatmentSuccefull"));
 const TermsAndConditions = lazy(() => import("./Pages/TermsandCondition"));
 const PrivacyPolicy = lazy(() => import("./Pages/PrivactandPolicy"));
 const ThankYou = lazy(() => import("./Pages/ThankYou"));
+
 
 
 // ─── Blog Pages ───────────────────────────────────────────────────────────────
@@ -114,10 +116,10 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
 // ─── Loading Fallback ─────────────────────────────────────────────────────────
-// Silent placeholder — same background as page, no visible flash or text
-const PageLoader = () => (
-  <div style={{ minHeight: "60vh", background: "#fff" }} />
-);
+// Skeleton loaders for better UX during page loads
+const TreatmentPageLoader = () => <SkeletonTreatmentPage />;
+const BlogPageLoader = () => <SkeletonBlogList />;
+const GenericPageLoader = () => <SkeletonPage />;
 
 function App() {
   return (
@@ -128,7 +130,7 @@ function App() {
         <Header />
 
         <main>
-          <Suspense fallback={<PageLoader />}>
+          <Suspense fallback={<GenericPageLoader />}>
             <Routes>
               {/* Core */}
               <Route path="/" element={<Home />} />
@@ -139,7 +141,7 @@ function App() {
               <Route path="/youtube" element={<YoutubePage />} />
               <Route path="natural-ibs-treatment" element={<Natural_IBS_Treatment />} />
 
- 
+
               {/* Blog */}
               <Route path="/news/glutenintolerance" element={<Gluten_Intolerance_Blog />} />
               <Route path="/news/sciatica" element={<Sciatica_Blog />} />
