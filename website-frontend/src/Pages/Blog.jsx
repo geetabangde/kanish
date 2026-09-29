@@ -34,8 +34,17 @@ import imgGastritisHero from "../assets/img/blog/gastritis_hero.webp";
 import imgLeucorrhoeaHero from "../assets/img/blog/leucorrhoea_blog.jpg";
 import imgSciaticaPiriformis from "../assets/img/blog/sciatica_piriformis_relief.jpg";
 import imgSciaticaFlareUps from "../assets/img/blog/sciatica_flareup_prevention.jpg";
+import imgHomeopathySep27 from "../assets/img/blog/homeopathy_care_27_sep.jpg";
 
 const BLOGS = [
+  {
+    id: 40,
+    title: "Holistic Healing: Natural Homeopathic Care",
+    image: imgHomeopathySep27,
+    slug: "/news/holistic-healing-homeopathic-care",
+    author: "Dr. Kapil Singh",
+    date: "Sep 27, 2026",
+  },
   {
     id: 39,
     title: "Sciatica Flare-Ups: Prevention, Sleeping Postures & Homeopathic Care",

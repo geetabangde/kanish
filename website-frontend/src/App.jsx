@@ -67,6 +67,7 @@ const Gastritis_Blog_New = lazy(() => import("./Pages/blog/Gastritis_Blog_New.js
 const Leucorrhoea_Blog_New = lazy(() => import("./Pages/blog/Leucorrhoea_Blog_New.jsx").then(m => ({ default: m.Leucorrhoea_Blog_New })));
 const SciaticaPiriformis_Blog = lazy(() => import("./Pages/blog/SciaticaPiriformis_Blog.jsx").then(m => ({ default: m.SciaticaPiriformis_Blog })));
 const SciaticaFlareUps_Blog = lazy(() => import("./Pages/blog/SciaticaFlareUps_Blog.jsx").then(m => ({ default: m.SciaticaFlareUps_Blog })));
+const HolisticHealing_Blog = lazy(() => import("./Pages/blog/HolisticHealing_Blog.jsx").then(m => ({ default: m.HolisticHealing_Blog })));
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
 const GlutenIntolerancePage = lazy(() => import("./Pages/treatment/GlutenIntolerancePage.jsx").then(m => ({ default: m.GlutenIntolerancePage })));
@@ -183,6 +184,7 @@ function App() {
               <Route path="/news/leucorrhoea-treatment" element={<Leucorrhoea_Blog_New />} />
               <Route path="/news/sciatica-vs-piriformis-syndrome" element={<SciaticaPiriformis_Blog />} />
               <Route path="/news/sciatica-flare-ups-prevention" element={<SciaticaFlareUps_Blog />} />
+              <Route path="/news/holistic-healing-homeopathic-care" element={<HolisticHealing_Blog />} />
 
               {/* Treatment */}
               <Route path="/treatment/gluten-intolerance" element={<GlutenIntolerancePage />} />

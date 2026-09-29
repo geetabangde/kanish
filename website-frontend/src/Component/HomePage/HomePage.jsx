@@ -1072,6 +1072,7 @@ const Testimonials = () => {
               className="btn btn-primary btn-lg px-5"
               to="/"
               state={{ scrollTo: "appointment-form" }}
+              style={{background: "#258D78"}}
             >
               Start Your Recovery Journey
             </Link>
