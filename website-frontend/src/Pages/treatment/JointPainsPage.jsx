@@ -1,4 +1,5 @@
 import React from "react";
+import { FaCheckCircle } from "react-icons/fa";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
@@ -118,7 +119,7 @@ export function JointPainsPage() {
         {/* SYMPTOMS */}
         <section className="py-5 bg-white border-top border-bottom">
           <div className="container">
-            <h2 className="fw-bold text-center mb-4">Common Symptoms</h2>
+            <h2 className="fw-bold text-center mb-4">Are you experiencing these symptoms?</h2>
 
             <div className="row g-4">
               {[
@@ -131,9 +132,10 @@ export function JointPainsPage() {
                 "Cracking or grinding sensation",
                 "Difficulty walking or moving joints"
               ].map((symptom, index) => (
-                <div key={index} className="col-md-3 col-sm-6">
-                  <div className="p-4 rounded shadow-sm bg-light text-center h-100 border">
-                    <h6 className="fw-bold mb-0">{symptom}</h6>
+                <div key={index} className="col-md-4 col-sm-6">
+                  <div className="p-3 rounded shadow-sm bg-white h-100 border d-flex align-items-center">
+                    <FaCheckCircle className="text-success me-3 fs-4 flex-shrink-0" />
+                    <h6 className="fw-bold mb-0 text-dark">{symptom}</h6>
                   </div>
                 </div>
               ))}

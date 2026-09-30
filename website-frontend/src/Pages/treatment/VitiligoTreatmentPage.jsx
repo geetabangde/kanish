@@ -1,4 +1,5 @@
 import React from "react";
+import { FaCheckCircle } from "react-icons/fa";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
@@ -216,10 +217,10 @@ export function VitiligoTreatmentPage() {
                   desc: "Depigmented areas lack natural UV protection from melanin, leading to rapid sunburn, mild burning sensation, and redness upon sun exposure."
                 }
               ].map((symptom, index) => (
-                <div key={index} className="col-md-3 col-sm-6">
-                  <div className="p-4 rounded shadow-sm bg-light text-center h-100 border">
-                    <h6 className="fw-bold text-dark mb-2">{symptom.title}</h6>
-                    <p className="small text-muted mb-0">{symptom.desc}</p>
+                <div key={index} className="col-md-4 col-sm-6">
+                  <div className="p-3 rounded shadow-sm bg-white h-100 border d-flex align-items-center">
+                    <FaCheckCircle className="text-success me-3 fs-4 flex-shrink-0" />
+                    <h6 className="fw-bold mb-0 text-dark">{symptom.title}</h6>
                   </div>
                 </div>
               ))}

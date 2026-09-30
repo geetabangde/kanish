@@ -1,4 +1,5 @@
 import React from "react";
+import { FaCheckCircle } from "react-icons/fa";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
@@ -144,7 +145,7 @@ export function AnxietyDepressionPage() {
         {/* SYMPTOMS SECTION */}
         <section className="py-5 bg-white border-top border-bottom">
           <div className="container">
-            <h2 className="fw-bold text-center mb-4">Common Symptoms of Anxiety & Depression</h2>
+            <h2 className="fw-bold text-center mb-4">Are you experiencing these symptoms?</h2>
             <div className="row g-4">
               {[
                 { title: "Excessive Worry & Fear", desc: "Persistent racing thoughts and catastrophic expectations about everyday situations." },
@@ -156,10 +157,10 @@ export function AnxietyDepressionPage() {
                 { title: "Brain Fog & Lack of Concentration", desc: "Memory lapses, indecisiveness, and difficulty focusing on work or academic tasks." },
                 { title: "Unexplained Physical Aches", desc: "Chronic muscle tension in neck, shoulders, jaw clenching, and tension headaches." }
               ].map((symptom, index) => (
-                <div key={index} className="col-md-3 col-sm-6">
-                  <div className="p-4 rounded shadow-sm bg-light text-center h-100 border">
-                    <h6 className="fw-bold text-dark mb-2">{symptom.title}</h6>
-                    <p className="small text-muted mb-0">{symptom.desc}</p>
+                <div key={index} className="col-md-4 col-sm-6">
+                  <div className="p-3 rounded shadow-sm bg-white h-100 border d-flex align-items-center">
+                    <FaCheckCircle className="text-success me-3 fs-4 flex-shrink-0" />
+                    <h6 className="fw-bold mb-0 text-dark">{symptom.title}</h6>
                   </div>
                 </div>
               ))}
