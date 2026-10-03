@@ -5,6 +5,7 @@ import { Link } from 'react-router-dom';
 import SEO from '../../Component/SEO.jsx';
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
+import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import cervicalImg from "../../assets/img/cervical_spondylosis_relief.webp";
 
 export function CervicalSpondylosisPage() {
@@ -282,6 +283,8 @@ export function CervicalSpondylosisPage() {
             </div>
           </div>
         </section>
+        <DosAndDonts disease="cervical-spondylosis" />
+
 
         <RelatedTreatmentsWidget currentId="cervical-spondylosis" />
 

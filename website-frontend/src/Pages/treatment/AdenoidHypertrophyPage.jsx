@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
+import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import adenoidImg from "../../assets/img/adenoid_treatment_kids.webp";
 
 export function AdenoidHypertrophyPage() {
@@ -243,6 +244,8 @@ export function AdenoidHypertrophyPage() {
             </p>
           </div>
         </section>
+        <DosAndDonts disease="adenoid-hypertrophy" />
+
 
         <RelatedTreatmentsWidget currentId="adenoid-hypertrophy" />
 

@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
+import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import slipDiscImg from "../../assets/img/slip_disc_recovery.webp";
 
 export function SlipDiscPage() {
@@ -282,6 +283,8 @@ export function SlipDiscPage() {
             </div>
           </div>
         </section>
+        <DosAndDonts disease="slip-disc" />
+
 
         <RelatedTreatmentsWidget currentId="slip-disc" />
 

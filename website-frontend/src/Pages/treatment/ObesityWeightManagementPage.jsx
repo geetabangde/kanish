@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
+import DosAndDonts from "../../Component/DosAndDonts.jsx";
 
 export function ObesityWeightManagementPage() {
   const breadcrumb = {
@@ -300,27 +301,12 @@ export function ObesityWeightManagementPage() {
             </p>
           </div>
         </section>
+        <DosAndDonts disease="obesity" />
+
 
         <RelatedTreatmentsWidget currentId="obesity-weight-management" />
 
         <Appoinmentform />
-
-        {/* PATIENT FAQS */}
-        <section className="py-5 bg-white border-top">
-          <div className="container">
-            <h2 className="fw-bold text-center mb-4">Patient FAQs</h2>
-            <div className="row g-4">
-              {patientFaqs.map((item, index) => (
-                <div key={index} className="col-md-6">
-                  <div className="p-4 border rounded h-100 bg-light">
-                    <h5 className="fw-bold">{item.q}</h5>
-                    <p className="mb-0 text-muted">{item.a}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
 
         {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">

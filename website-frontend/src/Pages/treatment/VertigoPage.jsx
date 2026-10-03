@@ -151,6 +151,8 @@ export function VertigoPage() {
           </ul>
         </div>
       </section>
+        <DosAndDonts disease="vertigo" />
+
 
       {/* CTA SECTION */}
       <section className="py-5 bg-warning text-dark text-center">

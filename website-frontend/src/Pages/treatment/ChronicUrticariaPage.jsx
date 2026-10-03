@@ -3,6 +3,8 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from 'react-router-dom';
 import SEO from '../../Component/SEO.jsx'
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
+import { FaCheckCircle } from "react-icons/fa";
+import DosAndDonts from "../../Component/DosAndDonts.jsx";
 
 export function ChronicUrticariaPage() {
   const breadcrumb = {
@@ -152,6 +154,8 @@ export function ChronicUrticariaPage() {
             </ul>
           </div>
         </section>
+        <DosAndDonts disease="chronic-urticaria" />
+
         <Appoinmentform />
 
 

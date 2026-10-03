@@ -3,7 +3,9 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
-import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
+import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";import DosAndDonts from "../../Component/DosAndDonts.jsx";
+import { FaCheckCircle } from "react-icons/fa";
+
 
 export function KidneyStonePage() {
   const breadcrumb = {
@@ -223,6 +225,8 @@ export function KidneyStonePage() {
             </p>
           </div>
         </section>
+        <DosAndDonts disease="kidney-stone" />
+
 
         <RelatedTreatmentsWidget currentId="kidney-stone" />
 

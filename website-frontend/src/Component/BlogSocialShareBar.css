@@ -1,0 +1,329 @@
+/* ==========================================================================
+   Blog Sticky Social Bar (Task #326)
+   - Icons: Facebook, Instagram, WhatsApp, YouTube
+   - Left margin fixed on Desktop
+   - Bottom fixed bar on Mobile
+   ========================================================================== */
+
+/* ─── Desktop Layout (Default: min-width: 992px) ────────────────────────── */
+.blog-sticky-share-bar {
+  position: fixed;
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 998;
+  animation: blogShareBarFadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.blog-share-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 14px 10px;
+  border-radius: 40px;
+  border: 1px solid rgba(226, 232, 240, 0.85);
+  box-shadow: 
+    0 10px 25px -5px rgba(0, 0, 0, 0.08),
+    0 8px 10px -6px rgba(0, 0, 0, 0.04),
+    0 0 0 1px rgba(0, 0, 0, 0.03);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.blog-share-inner:hover {
+  box-shadow: 
+    0 16px 32px -4px rgba(0, 0, 0, 0.12),
+    0 8px 16px -6px rgba(0, 0, 0, 0.06);
+  border-color: rgba(37, 141, 120, 0.3);
+}
+
+/* Header / Label */
+.blog-share-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  color: #64748b;
+  padding: 2px 0 6px 0;
+  user-select: none;
+}
+
+.blog-share-label-icon {
+  font-size: 13px;
+  color: #258D78;
+}
+
+.blog-share-label-text {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.blog-share-divider {
+  width: 22px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #cbd5e1, transparent);
+  margin-bottom: 8px;
+}
+
+/* Items List */
+.blog-share-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.blog-share-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Base Button Style */
+.blog-share-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  text-decoration: none;
+  background: #f8fafc;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+  padding: 0;
+  outline: none;
+}
+
+.blog-share-btn:focus-visible {
+  outline: 2px solid #258D78;
+  outline-offset: 2px;
+}
+
+.blog-share-icon {
+  font-size: 18px;
+  transition: transform 0.25s ease;
+}
+
+/* 1. WhatsApp Specific */
+.blog-share-btn.share-whatsapp {
+  background: #f0fdf4;
+  color: #16a34a;
+  border-color: rgba(34, 197, 94, 0.2);
+}
+
+.blog-share-btn.share-whatsapp:hover {
+  background: #25D366;
+  color: #ffffff;
+  border-color: #25D366;
+  transform: translateY(-2px) scale(1.08);
+  box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+}
+
+/* 2. Facebook Specific */
+.blog-share-btn.share-facebook {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+.blog-share-btn.share-facebook:hover {
+  background: #1877F2;
+  color: #ffffff;
+  border-color: #1877F2;
+  transform: translateY(-2px) scale(1.08);
+  box-shadow: 0 6px 16px rgba(24, 119, 242, 0.4);
+}
+
+/* 3. Instagram Specific */
+.blog-share-btn.share-instagram {
+  background: #fdf2f8;
+  color: #db2777;
+  border-color: rgba(219, 39, 119, 0.2);
+}
+
+.blog-share-btn.share-instagram:hover {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  color: #ffffff;
+  border-color: transparent;
+  transform: translateY(-2px) scale(1.08);
+  box-shadow: 0 6px 16px rgba(220, 39, 67, 0.4);
+}
+
+/* 4. YouTube Specific */
+.blog-share-btn.share-youtube {
+  background: #fef2f2;
+  color: #dc2626;
+  border-color: rgba(239, 68, 68, 0.2);
+}
+
+.blog-share-btn.share-youtube:hover {
+  background: #FF0000;
+  color: #ffffff;
+  border-color: #FF0000;
+  transform: translateY(-2px) scale(1.08);
+  box-shadow: 0 6px 16px rgba(255, 0, 0, 0.4);
+}
+
+/* Desktop Tooltips */
+.blog-share-tooltip {
+  position: absolute;
+  left: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%) translateX(-6px);
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+.blog-share-tooltip::before {
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  border-width: 4px;
+  border-style: solid;
+  border-color: transparent #0f172a transparent transparent;
+}
+
+.blog-share-item:hover .blog-share-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(-50%) translateX(0);
+}
+
+/* ─── Mobile Layout (max-width: 991px) ──────────────────────────────────── */
+@media (max-width: 991px) {
+  .blog-sticky-share-bar {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: auto;
+    transform: none;
+    width: 100%;
+    z-index: 9995;
+    animation: blogShareBarSlideUp 0.35s ease-out forwards;
+  }
+
+  .blog-share-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    border-radius: 16px 16px 0 0;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+    border-top: 1px solid rgba(226, 232, 240, 0.95);
+    padding: 10px 20px;
+    padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .blog-share-label {
+    flex-direction: row;
+    gap: 6px;
+    padding: 0;
+  }
+
+  .blog-share-label-icon {
+    font-size: 15px;
+  }
+
+  .blog-share-label-text {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+
+  .blog-share-divider {
+    display: none;
+  }
+
+  .blog-share-items {
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  .blog-share-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .blog-share-icon {
+    font-size: 16px;
+  }
+
+  /* Disable hover tooltips on touch devices */
+  .blog-share-tooltip {
+    display: none;
+  }
+
+  /* Elevate mobile Floating Call Button on blog reading pages so they never collide */
+  body.is-blog-article .floating-call-btn {
+    bottom: 74px !important;
+    transition: bottom 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+/* Extra small mobile adjustments */
+@media (max-width: 480px) {
+  .blog-share-inner {
+    padding: 8px 14px;
+    padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .blog-share-items {
+    gap: 10px;
+  }
+
+  .blog-share-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .blog-share-icon {
+    font-size: 15px;
+  }
+
+  .blog-share-label-text {
+    font-size: 11px;
+  }
+}
+
+/* ─── Keyframe Animations ───────────────────────────────────────────────── */
+@keyframes blogShareBarFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(calc(-50% + 12px));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes blogShareBarSlideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}

@@ -148,6 +148,8 @@ export function TarsalTumourPage() {
             </ul>
           </div>
         </section>
+        <DosAndDonts disease="tarsal-tumour" />
+
         <Appoinmentform />
 
         {/* CTA SECTION */}

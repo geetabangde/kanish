@@ -3,9 +3,11 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
-import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
+import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";import DosAndDonts from "../../Component/DosAndDonts.jsx";
+
 import TreatmentStickyBar from "../../Component/TreatmentStickyBar.jsx";
-import { FAQWithSearch } from "../../Component/FAQWithSearch.jsx";
+import { FaCheckCircle } from "react-icons/fa";
+
 
 export function SciaticaPage() {
   const breadcrumb = {
@@ -268,13 +270,12 @@ export function SciaticaPage() {
             </div>
           </div>
         </section>
+        <DosAndDonts disease="sciatica" />
+
 
         <RelatedTreatmentsWidget currentId="sciatica" />
 
-        {/* FAQ Section with Search */}
-        <FAQWithSearch faqData={sciaticaFaqs} />
-
-        <Appoinmentform />
+<Appoinmentform />
 
         {/* CTA SECTION */}
         <section className="py-5 bg-warning text-dark text-center">

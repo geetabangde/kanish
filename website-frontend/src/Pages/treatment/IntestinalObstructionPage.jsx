@@ -152,6 +152,8 @@ export function IntestinalObstructionPage() {
             </ul>
           </div>
         </section>
+        <DosAndDonts disease="intestinal-obstruction" />
+
 
         <Appoinmentform />
 

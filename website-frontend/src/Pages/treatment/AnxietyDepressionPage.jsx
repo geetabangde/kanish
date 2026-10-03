@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
+import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import TreatmentStickyBar from "../../Component/TreatmentStickyBar.jsx";
 
 export function AnxietyDepressionPage() {
@@ -338,45 +339,10 @@ export function AnxietyDepressionPage() {
           </div>
         </section>
 
-        {/* FREQUENTLY ASKED QUESTIONS */}
-        <section className="py-5 bg-white border-top border-bottom">
+        {/* YMYL COMPLIANCE MEDICAL & MENTAL HEALTH DISCLAIMER */}
+        <section className="py-4 bg-white border-top border-bottom">
           <div className="container">
-            <h2 className="fw-bold text-center mb-4">Frequently Asked Questions</h2>
             <div className="row justify-content-center">
-              <div className="col-lg-9">
-                <div className="accordion" id="anxietyFaqAccordion">
-                  {patientFaqs.map((faq, index) => (
-                    <div className="accordion-item mb-3 border rounded shadow-sm" key={index}>
-                      <h2 className="accordion-header" id={`heading${index}`}>
-                        <button
-                          className="accordion-button collapsed fw-bold"
-                          type="button"
-                          data-bs-toggle="collapse"
-                          data-bs-target={`#collapse${index}`}
-                          aria-expanded="false"
-                          aria-controls={`collapse${index}`}
-                        >
-                          {faq.q}
-                        </button>
-                      </h2>
-                      <div
-                        id={`collapse${index}`}
-                        className="accordion-collapse collapse"
-                        aria-labelledby={`heading${index}`}
-                        data-bs-parent="#anxietyFaqAccordion"
-                      >
-                        <div className="accordion-body text-muted">
-                          {faq.a}
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-
-            {/* YMYL COMPLIANCE MEDICAL & MENTAL HEALTH DISCLAIMER */}
-            <div className="row justify-content-center mt-4">
               <div className="col-lg-9">
                 <div className="alert alert-secondary border-start border-4 border-warning p-4">
                   <h6 className="fw-bold text-dark">
@@ -394,6 +360,8 @@ export function AnxietyDepressionPage() {
             </div>
           </div>
         </section>
+        <DosAndDonts disease="anxiety-depression" />
+
 
         <RelatedTreatmentsWidget currentId="anxiety-depression" />
 

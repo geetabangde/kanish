@@ -139,6 +139,8 @@ export function GlutenIntolerancePage() {
             </ul>
           </div>
         </section>
+        <DosAndDonts disease="gluten-intolerance" />
+
 
         <Appoinmentform />
 

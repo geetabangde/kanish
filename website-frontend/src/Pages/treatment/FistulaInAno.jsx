@@ -151,6 +151,8 @@ export function FistulaInAno() {
             </ul>
           </div>
         </section>
+        <DosAndDonts disease="fistula-in-ano" />
+
 
         <Appoinmentform />
 

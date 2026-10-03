@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
+import DosAndDonts from "../../Component/DosAndDonts.jsx";
 
 export function AsthmaPage() {
   const breadcrumb = {
@@ -210,6 +211,8 @@ export function AsthmaPage() {
             </p>
           </div>
         </section>
+        <DosAndDonts disease="asthma" />
+
 
         <RelatedTreatmentsWidget currentId="asthma" />
 

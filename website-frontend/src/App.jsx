@@ -8,6 +8,7 @@ import Footer from "./Component/Footer";
 import ScrollToTop from "./Component/ScrolllTop";
 import FloatingCallButton from "./Component/FloatingCallButton";
 import BlogReadingEnhancements from "./Component/BlogReadingEnhancements";
+import BlogSocialShareBar from "./Component/BlogSocialShareBar";
 import Home from "./Pages/Home";
 import { SkeletonTreatmentPage, SkeletonBlogList, SkeletonPage } from "./Component/SkeletonLoader";
 
@@ -128,6 +129,7 @@ function App() {
       <Router>
         <ScrollToTop />
         <BlogReadingEnhancements />
+        <BlogSocialShareBar />
         <Header />
 
         <main>

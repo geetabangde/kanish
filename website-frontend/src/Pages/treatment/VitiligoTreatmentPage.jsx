@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
+import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import TreatmentStickyBar from "../../Component/TreatmentStickyBar.jsx";
 
 export function VitiligoTreatmentPage() {
@@ -381,45 +382,8 @@ export function VitiligoTreatmentPage() {
             </div>
           </div>
         </section>
+        <DosAndDonts disease="vitiligo" />
 
-        {/* FREQUENTLY ASKED QUESTIONS */}
-        <section className="py-5 bg-white border-top border-bottom">
-          <div className="container">
-            <h2 className="fw-bold text-center mb-4">Frequently Asked Questions</h2>
-            <div className="row justify-content-center">
-              <div className="col-lg-9">
-                <div className="accordion" id="vitiligoFaqAccordion">
-                  {patientFaqs.map((faq, index) => (
-                    <div className="accordion-item mb-3 border rounded shadow-sm" key={index}>
-                      <h2 className="accordion-header" id={`vitiligoHeading${index}`}>
-                        <button
-                          className="accordion-button collapsed fw-bold"
-                          type="button"
-                          data-bs-toggle="collapse"
-                          data-bs-target={`#vitiligoCollapse${index}`}
-                          aria-expanded="false"
-                          aria-controls={`vitiligoCollapse${index}`}
-                        >
-                          {faq.q}
-                        </button>
-                      </h2>
-                      <div
-                        id={`vitiligoCollapse${index}`}
-                        className="accordion-collapse collapse"
-                        aria-labelledby={`vitiligoHeading${index}`}
-                        data-bs-parent="#vitiligoFaqAccordion"
-                      >
-                        <div className="accordion-body text-muted">
-                          {faq.a}
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
 
         <RelatedTreatmentsWidget currentId="vitiligo-leucoderma" />
 
