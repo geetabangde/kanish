@@ -2,11 +2,12 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { lazy, Suspense } from "react";
 
-// ─── Eagerly loaded (always needed) ───────────────────────────────────────────
+// ─── Eagerly loaded
 import Header from "./Component/Header";
 import Footer from "./Component/Footer";
 import ScrollToTop from "./Component/ScrolllTop";
 import FloatingCallButton from "./Component/FloatingCallButton";
+import FirstConsultationPopup from "./Component/FirstConsultationPopup";
 import BlogReadingEnhancements from "./Component/BlogReadingEnhancements";
 import BlogSocialShareBar from "./Component/BlogSocialShareBar";
 import Home from "./Pages/Home";
@@ -262,6 +263,7 @@ function App() {
 
         <Footer />
         <FloatingCallButton />
+        <FirstConsultationPopup />
       </Router>
     </>
   );
