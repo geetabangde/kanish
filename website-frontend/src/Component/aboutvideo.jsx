@@ -94,7 +94,7 @@ export default function AboutSection() {
             <div className="about__text">
               <div className="section-title">
                 <span>ABOUT OUR CLINIC</span>
-                <h1 className="section-title-text">Welcome to the Kanishk Homeopathy</h1>
+                <h2 className="section-title-text">Welcome to Kanishk Homeopathy</h2>
               </div>
 
               <p>

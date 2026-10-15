@@ -8,7 +8,8 @@ const ThankYou = () => {
             <SEO
                 title="Thank You | Kanishk Homeopathy"
                 description="Thank you for contacting Kanishk Homeopathy. Dr. Kapil Singh will get back to you shortly."
-                canonical="https://www.kanishkhomeopathy.com/thank-you"
+                canonical="https://kanishkhomeopathy.com/thank-you"
+                noindex={true}
             />
 
             <section className="spad" style={{ minHeight: "60vh", display: "flex", alignItems: "center" }}>
@@ -23,7 +24,7 @@ const ThankYou = () => {
                                 </svg>
                             </div>
 
-                            <h2 style={{ color: "#258D78", marginBottom: "15px" }}>Thank You!</h2>
+                            <h1 style={{ color: "#258D78", marginBottom: "15px" }}>Thank You!</h1>
                             <p style={{ fontSize: "17px", color: "#555", marginBottom: "10px" }}>
                                 We have received your message.
                             </p>

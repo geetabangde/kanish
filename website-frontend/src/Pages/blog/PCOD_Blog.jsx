@@ -24,7 +24,7 @@ export const PCOD_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>PCOD (Polycystic Ovarian Disease): Causes, Symptoms & Natural Management</h2>
+                  <h1>PCOD (Polycystic Ovarian Disease): Causes, Symptoms & Natural Management</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Jan 05, 2025</li>
@@ -39,7 +39,7 @@ export const PCOD_Blog = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> What is PCOD?</h5>
+                  <h2> What is PCOD?</h2>
                   <p>
                     PCOD (Polycystic Ovarian Disease) is a hormonal disorder in women
                     where the ovaries produce excess androgens, leading to irregular
@@ -48,7 +48,7 @@ export const PCOD_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Common Causes of PCOD</h5>
+                  <h2> Common Causes of PCOD</h2>
                   <p>
                     PCOD is often caused by hormonal imbalance, insulin resistance,
                     unhealthy lifestyle, genetic factors, and stress.
@@ -58,7 +58,7 @@ export const PCOD_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Signs & Symptoms</h5>
+                  <h2>Signs & Symptoms</h2>
                   <p>
                     Common symptoms include irregular periods, weight gain,
                     acne, hair fall, facial hair growth, infertility,
@@ -67,7 +67,7 @@ export const PCOD_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Role of Insulin Resistance</h5>
+                  <h2>Role of Insulin Resistance</h2>
                   <p>
                     Insulin resistance plays a major role in PCOD.
                     It increases androgen levels and worsens symptoms.
@@ -76,7 +76,7 @@ export const PCOD_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>PCOD & Skin Problems</h5>
+                  <h2>PCOD & Skin Problems</h2>
                   <p>
                     Hormonal imbalance in PCOD often leads to skin issues
                     such as acne and pigmentation.
@@ -87,7 +87,7 @@ export const PCOD_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Stress & Hormonal Health</h5>
+                  <h2> Stress & Hormonal Health</h2>
                   <p>
                     Chronic stress disrupts hormone regulation and
                     worsens PCOD symptoms.
@@ -100,7 +100,7 @@ export const PCOD_Blog = () => {
                 <BlogMidArticleCTA topic="PCOD / PCOS" />
 
                 <div className="blog__details__text__item">
-                  <h5> Role of Homeopathy in PCOD</h5>
+                  <h2> Role of Homeopathy in PCOD</h2>
                   <p>
                     Homeopathy treats PCOD by correcting hormonal imbalance
                     at the root level. Remedies are selected based on
@@ -109,7 +109,7 @@ export const PCOD_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Diet & Lifestyle Changes</h5>
+                  <h2> Diet & Lifestyle Changes</h2>
                   <p>
                     A low-glycemic diet, regular exercise, proper sleep,
                     and stress management significantly improve PCOD.
@@ -118,7 +118,7 @@ export const PCOD_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> PCOD & Fertility</h5>
+                  <h2> PCOD & Fertility</h2>
                   <p>
                     PCOD can affect ovulation and fertility,
                     but with proper treatment and cycle regulation,
@@ -127,7 +127,7 @@ export const PCOD_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Management</h5>
+                  <h2> Long-Term Management</h2>
                   <p>
                     PCOD requires consistent treatment, lifestyle discipline,
                     and hormonal balance. With holistic care,
@@ -136,7 +136,7 @@ export const PCOD_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> When to Seek Medical Help</h5>
+                  <h2> When to Seek Medical Help</h2>
                   <p>
                     If symptoms like prolonged irregular cycles,
                     excessive weight gain, or infertility persist,
@@ -145,7 +145,7 @@ export const PCOD_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Conclusion</h5>
+                  <h2> Conclusion</h2>
                   <p>
                     PCOD is manageable with the right approach.
                     Homeopathy, combined with lifestyle correction,

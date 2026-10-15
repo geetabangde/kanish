@@ -24,7 +24,7 @@ export const WomensHealth_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Homeopathy for Women's Health: PCOD, Fibroids & More</h2>
+                  <h1>Homeopathy for Women's Health: PCOD, Fibroids & More</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Jun 15, 2026</li>
@@ -39,7 +39,7 @@ export const WomensHealth_Blog = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> Empowering Women's Health Naturally</h5>
+                  <h2> Empowering Women's Health Naturally</h2>
                   <p>
                     Women experience unique health challenges at different stages of life. Conditions like PCOD, 
                     leucorrhoea, menstrual disorders, and uterine fibroids are becoming increasingly common due to 
@@ -49,7 +49,7 @@ export const WomensHealth_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> PCOD Treatment Without Side Effects in Greater Noida</h5>
+                  <h2> PCOD Treatment Without Side Effects in Greater Noida</h2>
                   <p>
                     <Link to="/news/pcod">Polycystic Ovarian Disease (PCOD)</Link> affects hormone levels, leading to irregular periods, weight gain, 
                     and <Link to="/treatment/acne-rosacea">acne</Link>. Unlike hormonal pills that merely regulate bleeding, homeopathy focuses on correcting the 
@@ -60,7 +60,7 @@ export const WomensHealth_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Safe Management of Leucorrhoea</h5>
+                  <h2> Safe Management of Leucorrhoea</h2>
                   <p>
                     Leucorrhoea, or excessive white vaginal discharge, can cause discomfort, weakness, and itching. 
                     It often results from infections or hormonal shifts. Homeopathic medicines treat the root cause, 
@@ -73,7 +73,7 @@ export const WomensHealth_Blog = () => {
                 <BlogMidArticleCTA topic="Women's Health & Hormonal Care" />
 
                 <div className="blog__details__text__item">
-                  <h5> Regulating Menstrual Disorders</h5>
+                  <h2> Regulating Menstrual Disorders</h2>
                   <p>
                     From painful cramps (dysmenorrhea) and heavy bleeding (menorrhagia) to irregular or absent periods 
                     (amenorrhea), menstrual irregularities can disrupt daily life. Homeopathy takes into account the emotional 
@@ -83,7 +83,7 @@ export const WomensHealth_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Non-Surgical Treatment for Uterine Fibroids</h5>
+                  <h2> Non-Surgical Treatment for Uterine Fibroids</h2>
                   <p>
                     Uterine fibroids are non-cancerous growths that can cause heavy bleeding, pelvic pain, and pressure. 
                     While surgery is commonly recommended, homeopathy offers a conservative approach. Tailored remedies 
@@ -93,7 +93,7 @@ export const WomensHealth_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> A Holistic Approach to Wellness</h5>
+                  <h2> A Holistic Approach to Wellness</h2>
                   <p>
                     By choosing homeopathy, women can manage these complex health issues safely. Along with proper nutrition, 
                     stress management, and an <Link to="/treatment/lifestyle-disorders-diabetes-hypertension/">active lifestyle</Link>, homeopathic treatment ensures long-term well-being and a 

@@ -123,9 +123,9 @@ const NotFound = () => {
                         </div>
 
                         <div className="treatment-links mb-5">
-                            <h4 className="fw-bold mb-4 d-flex align-items-center justify-content-center">
+                            <h3 className="fw-bold mb-4 d-flex align-items-center justify-content-center fs-4">
                                 <FaStethoscope className="me-2 text-primary" /> Popular Treatments
-                            </h4>
+                            </h3>
                             <div className="d-flex flex-wrap justify-content-center gap-2">
                                 {treatments.map((t, index) => (
                                     <Link 

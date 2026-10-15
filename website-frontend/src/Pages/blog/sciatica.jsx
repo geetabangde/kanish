@@ -28,7 +28,7 @@ export const Sciatica_Blog = () => {
             <div class="row d-flex justify-content-center">
               <div class="col-lg-7 text-center">
                 <div class="blog__hero__text">
-                  <h2>Understanding and Managing Sciatica Naturally</h2>
+                  <h1>Understanding and Managing Sciatica Naturally</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Aug 29, 2025</li>
@@ -45,7 +45,7 @@ export const Sciatica_Blog = () => {
               <div class="blog__details__text">
 
                 <div class="blog__details__text__item">
-                  <h5> What is Sciatica?</h5>
+                  <h2> What is Sciatica?</h2>
                   <p>
                     Sciatica occurs when the sciatic nerve is irritated or compressed, causing sharp, shooting pain that radiates
                     from the lower back down to one or both legs. Symptoms may include tingling, numbness, or weakness in the leg.
@@ -55,7 +55,7 @@ export const Sciatica_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Common Causes</h5>
+                  <h2> Common Causes</h2>
                   <p>
                     Herniated discs, spinal stenosis, and injuries to the lower back are the most common causes.
                     Weak core muscles, poor posture, and prolonged sitting can worsen symptoms.
@@ -65,7 +65,7 @@ export const Sciatica_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Recognizing Symptoms</h5>
+                  <h2> Recognizing Symptoms</h2>
                   <p>
                     Sciatica symptoms typically include lower back pain radiating to the leg, burning or tingling sensations,
                     numbness, and weakness in the leg or foot. Pain may intensify while sitting, sneezing, or standing for long periods.
@@ -74,7 +74,7 @@ export const Sciatica_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Homeopathic Remedies</h5>
+                  <h2> Homeopathic Remedies</h2>
                   <p>
                     Homeopathic treatments aim to relieve pain and reduce inflammation naturally.
                     <i>Arnica Montana</i> helps with pain from injury, <i>Rhus Toxicodendron</i> eases stiffness,
@@ -84,7 +84,7 @@ export const Sciatica_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Importance of Exercise</h5>
+                  <h2> Importance of Exercise</h2>
                   <p>
                     Gentle stretching, yoga, and low-impact exercises strengthen the back and core, improving flexibility and reducing nerve compression.
                     Consistent activity enhances blood flow, supports spinal alignment, and reduces the frequency and severity of flare-ups.
@@ -93,7 +93,7 @@ export const Sciatica_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Maintaining Good Posture</h5>
+                  <h2> Maintaining Good Posture</h2>
                   <p>
                     Proper posture while sitting, standing, and lifting prevents extra pressure on the sciatic nerve.
                     Ergonomic chairs, lumbar supports, and conscious posture adjustments can reduce discomfort.
@@ -105,7 +105,7 @@ export const Sciatica_Blog = () => {
                 <BlogMidArticleCTA topic="Sciatica Nerve Pain" />
 
                 <div class="blog__details__text__item">
-                  <h5> Heat and Cold Therapy</h5>
+                  <h2> Heat and Cold Therapy</h2>
                   <p>
                     Alternating heat and cold applications reduces inflammation and eases muscle tension.
                     Ice packs help decrease swelling, while heat packs relax tight muscles and promote blood flow.
@@ -114,7 +114,7 @@ export const Sciatica_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Weight Management</h5>
+                  <h2> Weight Management</h2>
                   <p>
                     Excess weight can increase stress on the spine and sciatic nerve.
                     Maintaining a healthy weight through balanced diet and regular exercise reduces pressure on the lower back.
@@ -123,7 +123,7 @@ export const Sciatica_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Stress Management</h5>
+                  <h2> Stress Management</h2>
                   <p>
                     Stress can worsen pain perception and lead to muscle tension.
                     Techniques such as meditation, deep breathing, and mindfulness reduce discomfort.
@@ -132,7 +132,7 @@ export const Sciatica_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Sleeping Positions</h5>
+                  <h2> Sleeping Positions</h2>
                   <p>
                     Proper sleeping posture supports spinal alignment and reduces nerve pressure.
                     Lying on the back with a pillow under the knees or on the side with a pillow between the legs can alleviate pain.
@@ -141,7 +141,7 @@ export const Sciatica_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Avoiding Aggravating Activities</h5>
+                  <h2> Avoiding Aggravating Activities</h2>
                   <p>
                     Activities such as heavy lifting, sudden twisting, or prolonged sitting can worsen sciatica.
                     Modifying movements and using correct techniques reduce strain.
@@ -150,7 +150,7 @@ export const Sciatica_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Long-Term Management</h5>
+                  <h2> Long-Term Management</h2>
                   <p>
                     Combining homeopathy, exercise, posture correction, and lifestyle adjustments ensures lasting relief.
                     Patients report improved mobility, reduced pain, and enhanced quality of life.

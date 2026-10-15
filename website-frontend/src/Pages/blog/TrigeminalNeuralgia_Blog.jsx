@@ -25,7 +25,7 @@ export const TrigeminalNeuralgia_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Trigeminal Neuralgia: Causes, Symptoms & Natural Relief</h2>
+                  <h1>Trigeminal Neuralgia: Causes, Symptoms & Natural Relief</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>March 08, 2025</li>
@@ -40,7 +40,7 @@ export const TrigeminalNeuralgia_Blog = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> What is Trigeminal Neuralgia?</h5>
+                  <h2> What is Trigeminal Neuralgia?</h2>
                   <p>
                     Trigeminal neuralgia is a chronic nerve disorder affecting the trigeminal nerve,
                     which supplies sensation to the face. It is characterized by sudden,
@@ -50,7 +50,7 @@ export const TrigeminalNeuralgia_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Main Causes</h5>
+                  <h2> Main Causes</h2>
                   <p>
                     The most common cause is compression of the trigeminal nerve by nearby blood vessels.
                     Other causes include nerve degeneration, inflammation, or neurological conditions.
@@ -61,7 +61,7 @@ export const TrigeminalNeuralgia_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Recognizing Symptoms</h5>
+                  <h2> Recognizing Symptoms</h2>
                   <p>
                     Symptoms include sudden, stabbing, or burning pain on one side of the face.
                     Pain episodes may be triggered by chewing, talking, brushing teeth,
@@ -71,7 +71,7 @@ export const TrigeminalNeuralgia_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Common Triggers</h5>
+                  <h2> Common Triggers</h2>
                   <p>
                     Facial movements, cold air exposure, stress,
                     and pressure on specific facial points often trigger pain episodes.
@@ -85,7 +85,7 @@ export const TrigeminalNeuralgia_Blog = () => {
                 <BlogMidArticleCTA topic="Trigeminal Neuralgia" />
 
                 <div className="blog__details__text__item">
-                  <h5> Homeopathic Treatment Approach</h5>
+                  <h2> Homeopathic Treatment Approach</h2>
                   <p>
                     Homeopathy aims to calm nerve irritation,
                     reduce pain intensity, and prevent recurrence.
@@ -96,7 +96,7 @@ export const TrigeminalNeuralgia_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Role of Stress Management</h5>
+                  <h2> Role of Stress Management</h2>
                   <p>
                     Stress is a major aggravating factor in nerve pain.
                     Mental relaxation, meditation, and proper sleep
@@ -107,7 +107,7 @@ export const TrigeminalNeuralgia_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Diet & Lifestyle Care</h5>
+                  <h2> Diet & Lifestyle Care</h2>
                   <p>
                     Avoiding extremely hot or cold foods,
                     maintaining regular meal timings,
@@ -117,7 +117,7 @@ export const TrigeminalNeuralgia_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Importance of Early Diagnosis</h5>
+                  <h2> Importance of Early Diagnosis</h2>
                   <p>
                     Early diagnosis and timely treatment
                     help prevent worsening of nerve damage.
@@ -127,7 +127,7 @@ export const TrigeminalNeuralgia_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Relief & Prevention</h5>
+                  <h2> Long-Term Relief & Prevention</h2>
                   <p>
                     With individualized homeopathic treatment,
                     trigger avoidance, and lifestyle correction,

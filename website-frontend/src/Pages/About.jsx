@@ -146,7 +146,7 @@ export const About = () => {
             <div class="row">
                 <div class="col-lg-12 text-center">
                     <div class="breadcrumb__text">
-                        <h2>About Us</h2>
+                        {/* <h1>About Us</h1> */}
                         <div class="breadcrumb__links">
                             <Link to="/">Home</Link>
                             <span>About</span>
@@ -304,7 +304,7 @@ export const About = () => {
 <section className="py-5 bg-light" id="our-history">
   <div className="container">
     <div className="text-center mb-5">
-      <h4 className="fw-bold mb-3">OUR HISTORY</h4>
+      <h2 className="fw-bold mb-3 fs-3">OUR HISTORY</h2>
       <p className="text-muted">
         A legacy of healing, trust, and natural wellness through decades of dedicated service.
       </p>
@@ -315,7 +315,7 @@ export const About = () => {
       <div className="col-lg-6 col-md-6">
         <div className="services__item-about">
           <div className="services__item__text-about">
-            <h5>Founded in 1993</h5>
+            <h3 className="fs-5 fw-bold">Founded in 1993</h3>
             <p>
               Kanishk Homeopathy was founded in 1993 by my father, <br/>
               <strong> Dr. R. B. Singh</strong>, a renowned homeopathic physician.
@@ -331,7 +331,7 @@ export const About = () => {
       <div className="col-lg-6 col-md-6">
         <div className="services__item-about">
           <div className="services__item__text-about">
-            <h5>Early Growth & Trust</h5>
+            <h3 className="fs-5 fw-bold">Early Growth & Trust</h3>
             <p>
               The first clinic in Modinagar started during a growing phase of homeopathy,
               and patient numbers were initially modest. Within a year, the practice
@@ -345,7 +345,7 @@ export const About = () => {
       <div className="col-lg-6 col-md-6">
         <div className="services__item-about">
           <div className="services__item__text-about">
-            <h5>Expansion Journey</h5>
+            <h3 className="fs-5 fw-bold">Expansion Journey</h3>
             <p>
               Expansion began in <strong>2013</strong> with a second center in Muradnagar,
               followed by a clinic in <strong>Noida in 2015</strong> and another in
@@ -361,7 +361,7 @@ export const About = () => {
       <div className="col-lg-6 col-md-6">
         <div className="services__item-about">
           <div className="services__item__text-about">
-            <h5>Today & Our Mission</h5>
+            <h3 className="fs-5 fw-bold">Today & Our Mission</h3>
             <p>
               Today, Kanishk Homeopathy continues to grow every day and is actively
               expanding its presence through digital platforms. What sets us apart
@@ -386,65 +386,5 @@ export const About = () => {
 )
 }
 
+export default About;
 
-
-
-  //  <section className="py-5 bg-light" id="our-history">
-  //     <div className="container">
-  //       <div className="text-center mb-5">
-  //         <h4 className="fw-bold mb-3">OUR HISTORY</h4>
-  //         {/* <h2 className="fw-bold">Journey of Kanishq Homeopathy</h2> */}
-  //         <p className="text-muted">A legacy of healing, trust, and natural wellness through decades of dedicated service.</p>
-  //       </div>
-
-  //       <div className="row g-4">
-  //         {/* <div className="col-md-6">
-  //           <div className="p-4 bg-white shadow rounded h-100">
-  //             <h5 className="text-success">Founded in 2005</h5>
-  //             <p>Started with a vision to offer holistic healing rooted in classical homeopathy. Our first clinic opened with a mission to restore natural health.</p>
-  //           </div>
-  //         </div> */}
-  //              <div class="col-lg-6 col-md-6">
-  //                             <div class="services__item-about">
-              
-  //                                 <div class="services__item__text-about">
-  //                                      <h5 className="">Founded in 2005</h5>
-  //             <p>Started with a vision to offer holistic healing rooted in classical homeopathy. Our first clinic opened with a mission to restore natural health.
-  //                                     </p>
-  //                                 </div>
-  //                             </div>
-  //                         </div>
-
-
-  //                            <div class="col-lg-6 col-md-6">
-  //                             <div class="services__item-about">
-              
-  //                                 <div class="services__item__text-about">
-  //                                      <h5 className="">2010 – Growing Trust</h5>
-  //             <p>Gained community trust by successfully treating chronic conditions with individualized care. Patient stories became the foundation of our growth.</p>
-  //                                 </div>
-  //                             </div>
-  //                         </div>
-
-  //                              <div class="col-lg-6 col-md-6">
-  //                             <div class="services__item-about">
-              
-  //                                 <div class="services__item__text-about">
-  //                                      <h5 className="">2016 – Expanded Reach</h5>
-  //             <p>Opened additional branches and started offering online consultations, making natural healthcare accessible to a wider audience.</p>
-  //                                 </div>
-  //                             </div>
-  //                         </div>
-         
-  //         <div class="col-lg-6 col-md-6">
-  //                             <div class="services__item-about">
-              
-  //                                 <div class="services__item__text-about">
-  //                                     <h5 className="">Today</h5>
-  //             <p>Kanishk Homeopathy stands as a trusted name in natural healthcare, combining tradition with innovation to heal and empower lives across generations.</p>
-  //                                 </div>
-  //                             </div>
-  //     </div>
-  //       </div>
-  //     </div>
-  //   </section>

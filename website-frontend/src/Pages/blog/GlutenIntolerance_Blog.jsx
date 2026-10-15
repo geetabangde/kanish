@@ -27,7 +27,7 @@ export const GlutenIntolerance_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Understanding Gluten Intolerance: Symptoms & Natural Management</h2>
+                  <h1>Understanding Gluten Intolerance: Symptoms & Natural Management</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Oct 30, 2025</li>
@@ -43,7 +43,7 @@ export const GlutenIntolerance_Blog = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> What Is Gluten Intolerance?</h5>
+                  <h2> What Is Gluten Intolerance?</h2>
                   <p>
                     <Link to="/treatment/gluten-intolerance"> Gluten intolerance</Link> is a condition where the body reacts poorly to gluten,
                     a protein found in wheat, barley, and rye. It mainly affects digestion and
@@ -52,7 +52,7 @@ export const GlutenIntolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Common Causes</h5>
+                  <h2> Common Causes</h2>
                   <p>
                     The condition may develop due to genetic factors, weakened gut lining,
                     immune sensitivity, or chronic digestive issues such as{" "}
@@ -61,7 +61,7 @@ export const GlutenIntolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Key Symptoms to Watch</h5>
+                  <h2> Key Symptoms to Watch</h2>
                   <p>
                     Symptoms include bloating, abdominal pain, gas, fatigue, headaches,
                     brain fog, joint discomfort, and skin reactions. These often appear
@@ -70,7 +70,7 @@ export const GlutenIntolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Homeopathic Management</h5>
+                  <h2>Homeopathic Management</h2>
                   <p>
                     Homeopathy aims to heal the gut naturally by reducing inflammation and
                     improving digestion. Remedies such as <i>Nux Vomica</i>, <i>Lycopodium</i>,
@@ -79,7 +79,7 @@ export const GlutenIntolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Eliminating Gluten</h5>
+                  <h2> Eliminating Gluten</h2>
                   <p>
                     Avoid foods made from wheat, barley, rye, bread, pasta, and baked items.
                     Being mindful of food labels helps prevent accidental gluten exposure
@@ -88,7 +88,7 @@ export const GlutenIntolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Healthy Gluten-Free Choices</h5>
+                  <h2> Healthy Gluten-Free Choices</h2>
                   <p>
                     Opt for rice, millet, quinoa, buckwheat, corn, and gluten-free flours.
                     These alternatives improve digestion while maintaining energy levels
@@ -100,7 +100,7 @@ export const GlutenIntolerance_Blog = () => {
                 <BlogMidArticleCTA topic="Gluten Intolerance & Celiac Symptoms" />
 
                 <div className="blog__details__text__item">
-                  <h5>Strengthening Gut Health</h5>
+                  <h2>Strengthening Gut Health</h2>
                   <p>
                     Probiotics, curd, buttermilk, fiber-rich foods, and adequate hydration
                     help restore gut balance and reduce sensitivity to trigger foods.
@@ -108,7 +108,7 @@ export const GlutenIntolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Reducing Digestive Inflammation</h5>
+                  <h2> Reducing Digestive Inflammation</h2>
                   <p>
                     Anti-inflammatory foods such as turmeric, ginger, leafy vegetables,
                     nuts, and fruits help calm the digestive tract and enhance nutrient absorption.
@@ -116,7 +116,7 @@ export const GlutenIntolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Addressing Nutritional Deficiencies</h5>
+                  <h2> Addressing Nutritional Deficiencies</h2>
                   <p>
                     Gluten intolerance may affect absorption of iron, vitamin B12, and folate.
                     A nutrient-rich diet or guided supplementation supports long-term vitality.
@@ -124,7 +124,7 @@ export const GlutenIntolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Avoid Processed Foods</h5>
+                  <h2> Avoid Processed Foods</h2>
                   <p>
                     Processed and packaged foods often contain hidden gluten and preservatives
                     that aggravate symptoms. Fresh, home-cooked meals are always a better option.
@@ -132,7 +132,7 @@ export const GlutenIntolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Stress & Lifestyle Balance</h5>
+                  <h2> Stress & Lifestyle Balance</h2>
                   <p>
                     Stress impacts gut health significantly. Practices like yoga, meditation,
                     and adequate sleep help improve digestion and reduce sensitivity reactions.
@@ -140,7 +140,7 @@ export const GlutenIntolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Digestive Care</h5>
+                  <h2> Long-Term Digestive Care</h2>
                   <p>
                     With consistent gluten avoidance, gut-supportive nutrition, and personalized
                     homeopathic care, long-term digestive wellness can be achieved naturally.

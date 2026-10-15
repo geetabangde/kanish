@@ -24,7 +24,7 @@ export const LumbarSpondylosis_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Lumbar Spondylosis: Causes, Symptoms & Natural Relief</h2>
+                  <h1>Lumbar Spondylosis: Causes, Symptoms & Natural Relief</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>March 03, 2025</li>
@@ -38,7 +38,7 @@ export const LumbarSpondylosis_Blog = () => {
             <div className="col-lg-8">
               <div className="blog__details__text">
                 <div className="blog__details__text__item">
-                  <h5> What is Lumbar Spondylosis?</h5>
+                  <h2> What is Lumbar Spondylosis?</h2>
                   <p>
                     Lumbar spondylosis is a degenerative condition affecting the
                     lower spine, commonly caused by age-related wear and tear of
@@ -51,7 +51,7 @@ export const LumbarSpondylosis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Main Causes</h5>
+                  <h2> Main Causes</h2>
                   <p>
                     Common causes include aging, prolonged sitting, poor
                     posture, obesity, lack of physical activity, and repetitive
@@ -65,7 +65,7 @@ export const LumbarSpondylosis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Recognizing Symptoms</h5>
+                  <h2> Recognizing Symptoms</h2>
                   <p>
                     Symptoms include persistent lower back pain, stiffness after
                     rest, difficulty bending, numbness or tingling in the legs,
@@ -76,7 +76,7 @@ export const LumbarSpondylosis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Risk Factors</h5>
+                  <h2> Risk Factors</h2>
                   <p>
                     Risk factors include advancing age, excess body weight, poor
                     ergonomic habits, heavy lifting, and lack of spinal
@@ -87,7 +87,7 @@ export const LumbarSpondylosis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Homeopathic Treatment Approach</h5>
+                  <h2> Homeopathic Treatment Approach</h2>
                   <p>
                     Homeopathy focuses on reducing inflammation, relieving nerve
                     pressure, and improving spinal mobility naturally. Remedies
@@ -105,7 +105,7 @@ export const LumbarSpondylosis_Blog = () => {
                 <BlogMidArticleCTA topic="Lumbar Spondylosis & Back Pain" />
 
                 <div className="blog__details__text__item">
-                  <h5> Importance of Posture Correction</h5>
+                  <h2> Importance of Posture Correction</h2>
                   <p>
                     Maintaining correct posture while sitting, standing, and
                     sleeping significantly reduces strain on the lumbar spine.
@@ -115,7 +115,7 @@ export const LumbarSpondylosis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Physical Activity & Exercises</h5>
+                  <h2> Physical Activity & Exercises</h2>
                   <p>
                     Gentle stretching, yoga, and strengthening exercises improve
                     flexibility and spinal support. Controlled physical activity
@@ -129,7 +129,7 @@ export const LumbarSpondylosis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Weight Management</h5>
+                  <h2> Weight Management</h2>
                   <p>
                     Excess body weight increases pressure on the lumbar spine.
                     Maintaining a healthy weight reduces mechanical stress and
@@ -138,7 +138,7 @@ export const LumbarSpondylosis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Stress & Muscle Tension</h5>
+                  <h2> Stress & Muscle Tension</h2>
                   <p>
                     Chronic stress leads to muscle tightness and worsens back
                     pain. Relaxation techniques, meditation, and adequate sleep
@@ -147,7 +147,7 @@ export const LumbarSpondylosis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Relief & Prevention</h5>
+                  <h2> Long-Term Relief & Prevention</h2>
                   <p>
                     With individualized homeopathic treatment, lifestyle
                     correction, posture improvement, and regular exercise,

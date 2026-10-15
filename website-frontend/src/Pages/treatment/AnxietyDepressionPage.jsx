@@ -6,6 +6,7 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
+import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 import TreatmentStickyBar from "../../Component/TreatmentStickyBar.jsx";
 
 export function AnxietyDepressionPage() {
@@ -161,7 +162,7 @@ export function AnxietyDepressionPage() {
                 <div key={index} className="col-md-4 col-sm-6">
                   <div className="p-3 rounded shadow-sm bg-white h-100 border d-flex align-items-center">
                     <FaCheckCircle className="text-success me-3 fs-4 flex-shrink-0" />
-                    <h6 className="fw-bold mb-0 text-dark">{symptom.title}</h6>
+                    <span className="fw-bold mb-0 text-dark">{symptom.title}</span>
                   </div>
                 </div>
               ))}
@@ -209,7 +210,7 @@ export function AnxietyDepressionPage() {
               ].map((item, idx) => (
                 <div key={idx} className="col-md-6">
                   <div className="p-4 border rounded bg-light h-100">
-                    <h5 className="fw-bold text-danger mb-2">{item.title}</h5>
+                    <h3 className="fw-bold text-danger mb-2 fs-5">{item.title}</h3>
                     <p className="text-muted mb-0">{item.desc}</p>
                   </div>
                 </div>
@@ -254,7 +255,7 @@ export function AnxietyDepressionPage() {
               ].map((item, idx) => (
                 <div key={idx} className="col-md-4">
                   <div className="p-4 rounded border bg-white h-100 shadow-sm">
-                    <h5 className="fw-bold" style={{ color: "#258D78" }}>{item.remedy}</h5>
+                    <h3 className="fw-bold fs-5" style={{ color: "#258D78" }}>{item.remedy}</h3>
                     <p className="text-muted small mb-0">{item.desc}</p>
                   </div>
                 </div>
@@ -263,7 +264,7 @@ export function AnxietyDepressionPage() {
           </div>
         </section>
 
-        {/* COMPARISON TABLE */}
+        {/* COMPARISON TABLE (COMMENTED OUT)
         <section className="py-5 bg-white border-top border-bottom">
           <div className="container">
             <h2 className="fw-bold text-center mb-4">Treatment Comparison: Homeopathy vs Conventional Care</h2>
@@ -307,6 +308,7 @@ export function AnxietyDepressionPage() {
             </div>
           </div>
         </section>
+        */}
 
         {/* TESTIMONIALS SECTION */}
         <section className="py-5">
@@ -321,7 +323,7 @@ export function AnxietyDepressionPage() {
                   <p className="text-muted fst-italic">
                     "I had suffered from terrifying panic attacks and claustrophobia for over two years. Conventional anti-anxiety pills made me feel emotionally numb and exhausted all day. Under Dr. Kapil Singh's compassionate care at Kanishk Homeopathy, my constitutional remedy made a world of difference within 6 weeks. My panic attacks have completely stopped, and I feel like myself again without any medication dependency."
                   </p>
-                  <h6 className="fw-bold mb-0 text-dark">— Rajesh M., Senior Software Architect, Noida</h6>
+                  <span className="fw-bold mb-0 text-dark">— Rajesh M., Senior Software Architect, Noida</span>
                 </div>
               </div>
               <div className="col-md-6">
@@ -332,7 +334,7 @@ export function AnxietyDepressionPage() {
                   <p className="text-muted fst-italic">
                     "After a major personal bereavement, I fell into deep depression, insomnia, and nervous stomach issues. Dr. Kapil listened to my entire life history patiently and prescribed Ignatia and Kali Phos. Gradually, the heavy weight in my chest lifted, my sleep cycle normalised, and my vitality returned naturally. Homeopathy gave me back my peace of mind."
                   </p>
-                  <h6 className="fw-bold mb-0 text-dark">— Sunita V., Educator, Greater Noida West</h6>
+                  <span className="fw-bold mb-0 text-dark">— Sunita V., Educator, Greater Noida West</span>
                 </div>
               </div>
             </div>
@@ -345,10 +347,10 @@ export function AnxietyDepressionPage() {
             <div className="row justify-content-center">
               <div className="col-lg-9">
                 <div className="alert alert-secondary border-start border-4 border-warning p-4">
-                  <h6 className="fw-bold text-dark">
+                  <p className="fw-bold text-dark">
                     <i className="fa fa-info-circle me-2 text-warning"></i>
                     Important Mental Health & Emergency Psychiatric Disclaimer (YMYL Compliance)
-                  </h6>
+                  </p>
                   <p className="mb-2 text-muted small">
                     The medical and psychological information provided on this webpage is published for informational and holistic wellness awareness purposes only. It is not intended to serve as a substitute for acute hospital emergency care or formal psychiatric crisis intervention. Homeopathic remedies are prescribed as safe, individualized, complementary constitutional therapy for mild to moderate anxiety, stress, emotional burnout, and mood stabilization.
                   </p>
@@ -360,6 +362,9 @@ export function AnxietyDepressionPage() {
             </div>
           </div>
         </section>
+                {/* HEALING JOURNEY TIMELINE (CRO 319) */}
+        <HealingJourneyTimeline disease="anxiety-depression" />
+
         <DosAndDonts disease="anxiety-depression" />
 
 

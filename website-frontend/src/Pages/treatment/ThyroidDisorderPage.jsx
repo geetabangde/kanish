@@ -6,6 +6,7 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
+import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 
 export function ThyroidDisorderPage() {
   const breadcrumb = {
@@ -89,7 +90,7 @@ export function ThyroidDisorderPage() {
             <div className="row g-4">
               <div className="col-md-6">
                 <div className="p-4 rounded shadow-sm bg-light h-100 border">
-                  <h4 className="fw-bold text-primary mb-3">Symptoms of Hypothyroidism</h4>
+                  <h3 className="fw-bold text-primary mb-3 fs-5">Symptoms of Hypothyroidism</h3>
                   <ul className="fs-5 text-muted">
                     <li>Unexplained weight gain and difficulty losing weight</li>
                     <li>Extreme fatigue and sluggishness</li>
@@ -103,7 +104,7 @@ export function ThyroidDisorderPage() {
               </div>
               <div className="col-md-6">
                 <div className="p-4 rounded shadow-sm bg-light h-100 border">
-                  <h4 className="fw-bold text-danger mb-3">Symptoms of Hyperthyroidism</h4>
+                  <h3 className="fw-bold text-danger mb-3 fs-5">Symptoms of Hyperthyroidism</h3>
                   <ul className="fs-5 text-muted">
                     <li>Sudden weight loss despite increased appetite</li>
                     <li>Rapid or irregular heartbeat (Palpitations)</li>
@@ -143,7 +144,7 @@ export function ThyroidDisorderPage() {
               ].map((item, index) => (
                 <div key={index} className="col-md-3 col-sm-6">
                   <div className="p-4 rounded bg-light border h-100 shadow-sm">
-                    <h5 className="fw-bold">{item.title}</h5>
+                    <h3 className="fw-bold fs-5">{item.title}</h3>
                     <p className="mb-0 text-muted">{item.desc}</p>
                   </div>
                 </div>
@@ -151,6 +152,9 @@ export function ThyroidDisorderPage() {
             </div>
           </div>
         </section>
+                {/* HEALING JOURNEY TIMELINE (CRO 319) */}
+        <HealingJourneyTimeline disease="thyroid-disorder" />
+
         <DosAndDonts disease="thyroid-disorder" />
 
 

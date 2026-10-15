@@ -24,7 +24,7 @@ export const Eczema_Blog_New = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Eczema: Causes, Symptoms & Natural Management</h2>
+                  <h1>Eczema: Causes, Symptoms & Natural Management</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Aug 03, 2026</li>
@@ -39,14 +39,14 @@ export const Eczema_Blog_New = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> What is Eczema?</h5>
+                  <h2> What is Eczema?</h2>
                   <p>
                     Eczema, also known as atopic dermatitis, is a chronic skin condition that makes your skin red, itchy, dry, and inflamed. It can affect people of all ages but is very common in infants and children. Eczema is often associated with other allergic conditions like asthma or hay fever, and it tends to flare up periodically before subsiding.
                   </p>
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Main Causes and Triggers</h5>
+                  <h2> Main Causes and Triggers</h2>
                   <p>
                     Eczema is often linked to a genetic variation that affects the skin's ability to retain moisture and protect against bacteria, irritants, and allergens. Common triggers include:
                     <br/><br/>
@@ -59,7 +59,7 @@ export const Eczema_Blog_New = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Common Symptoms</h5>
+                  <h2> Common Symptoms</h2>
                   <p>
                     Symptoms can vary widely from person to person but typically include severe itching (especially at night), dry and scaly skin, red to brownish-gray patches, and small raised bumps that may leak fluid when scratched. Over time, chronic scratching can cause the skin to become thickened, cracked, and highly sensitive.
                   </p>
@@ -69,28 +69,28 @@ export const Eczema_Blog_New = () => {
                 <BlogMidArticleCTA topic="Eczema & Skin Allergy" />
 
                 <div className="blog__details__text__item">
-                  <h5> The Problem with Steroid Creams</h5>
+                  <h2> The Problem with Steroid Creams</h2>
                   <p>
                     While topical steroids are often prescribed for immediate relief, long-term use can lead to skin thinning, discoloration, and "topical steroid withdrawal" when you stop using them. They suppress the immune response locally but do not cure the underlying internal imbalance causing the eczema.
                   </p>
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Homeopathic Treatment Approach</h5>
+                  <h2> Homeopathic Treatment Approach</h2>
                   <p>
                     Homeopathy addresses the root cause of eczema by modifying the body's immune response and promoting internal healing, rather than just suppressing external symptoms. Remedies like <i>Sulphur</i>, <i>Graphites</i>, <i>Natrum Mur</i>, and <i>Mezereum</i> are carefully selected based on the individual's specific symptoms, constitutional type, and emotional state. Homeopathy offers a safe, non-toxic, and long-lasting solution for skin allergies.
                   </p>
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Diet and Lifestyle Tips for Eczema</h5>
+                  <h2> Diet and Lifestyle Tips for Eczema</h2>
                   <p>
                     Managing eczema naturally requires a holistic approach. It is highly recommended to wear loose, breathable cotton clothing and to use mild, fragrance-free soaps. Keeping the skin well-moisturized with natural oils (like coconut or almond oil) immediately after bathing helps lock in moisture. Additionally, incorporating an anti-inflammatory diet rich in Omega-3 fatty acids, fresh vegetables, and probiotic-rich foods can support skin health from the inside out.
                   </p>
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Care</h5>
+                  <h2> Long-Term Care</h2>
                   <p>
                     With consistent homeopathic treatment, allergen control, and proper skin hygiene, eczema can be effectively managed and eventually resolved. For personalized and detailed care, visit our clinic or contact us for a consultation.
                   </p>

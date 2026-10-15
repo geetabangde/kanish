@@ -29,7 +29,7 @@ export const Intestinal_Obstruction_Blog = () => {
             <div class="row d-flex justify-content-center">
               <div class="col-lg-7 text-center">
                 <div class="blog__hero__text">
-                  <h2>Understanding and Managing Intestinal Obstruction Naturally</h2>
+                  <h1>Understanding and Managing Intestinal Obstruction Naturally</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Sep 07, 2025</li>
@@ -44,7 +44,7 @@ export const Intestinal_Obstruction_Blog = () => {
               <div class="blog__details__text">
 
                 <div class="blog__details__text__item">
-                  <h5> What is Intestinal Obstruction?</h5>
+                  <h2> What is Intestinal Obstruction?</h2>
                   <p>
                     Intestinal obstruction occurs when the intestine is blocked,
                     affecting digestion and nutrient absorption. Digestive disorders such as
@@ -54,7 +54,7 @@ export const Intestinal_Obstruction_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Common Causes</h5>
+                  <h2> Common Causes</h2>
                   <p>
                     Causes include adhesions, hernias, tumors, or inflammation.
                     Chronic gut inflammation may also coexist with conditions discussed in
@@ -63,7 +63,7 @@ export const Intestinal_Obstruction_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Recognizing Symptoms</h5>
+                  <h2> Recognizing Symptoms</h2>
                   <p>
                     Symptoms include pain, bloating, vomiting, and constipation.
                     Digestive stress can also aggravate issues like
@@ -75,7 +75,7 @@ export const Intestinal_Obstruction_Blog = () => {
                 <BlogMidArticleCTA topic="Intestinal Obstruction" />
 
                 <div class="blog__details__text__item">
-                  <h5> Homeopathic Support</h5>
+                  <h2> Homeopathic Support</h2>
                   <p>
                     Homeopathy supports digestion gently and holistically.
                     Similar principles are used in treating nerve-related pain like
@@ -84,7 +84,7 @@ export const Intestinal_Obstruction_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Diet & Lifestyle Adjustments</h5>
+                  <h2> Diet & Lifestyle Adjustments</h2>
                   <p>
                     Light meals, hydration, and stress control are essential.
                     Lifestyle discipline also plays a role in ENT-related conditions such as
@@ -93,7 +93,7 @@ export const Intestinal_Obstruction_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Long-Term Management</h5>
+                  <h2> Long-Term Management</h2>
                   <p>
                     Long-term relief comes from combining diet, remedies, and emotional balance.
                     Similar holistic care is effective in chronic digestive conditions like

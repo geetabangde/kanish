@@ -158,7 +158,7 @@ const Header = () => {
           {/* Mobile Menu Icon (Right) */}
           <button
             type="button"
-            className="canvas__open"
+            className="canvas__open d-lg-none"
             onClick={toggleMobileMenu}
             aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
             aria-expanded={isMobileMenuOpen}

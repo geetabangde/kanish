@@ -24,7 +24,7 @@ export const Sinusitis_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Understanding and Managing Sinusitis Naturally</h2>
+                  <h1>Understanding and Managing Sinusitis Naturally</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Oct 24, 2025</li>
@@ -39,7 +39,7 @@ export const Sinusitis_Blog = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> What is Sinusitis?</h5>
+                  <h2> What is Sinusitis?</h2>
                   <p>
                     Sinusitis is the inflammation or swelling of the sinuses, leading to blocked nasal passages,
                     congestion, facial pain, and headaches. It is often linked with conditions like{" "}
@@ -48,7 +48,7 @@ export const Sinusitis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Common Causes</h5>
+                  <h2> Common Causes</h2>
                   <p>
                     Sinusitis may develop due to viral or bacterial infections, nasal polyps, or allergies.
                     Respiratory issues such as{" "}
@@ -57,7 +57,7 @@ export const Sinusitis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Recognizing Symptoms</h5>
+                  <h2> Recognizing Symptoms</h2>
                   <p>
                     Common symptoms include nasal blockage, facial pressure, postnasal drip, fatigue,
                     and headaches. Neck stiffness caused by{" "}
@@ -66,7 +66,7 @@ export const Sinusitis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Homeopathic Remedies</h5>
+                  <h2>Homeopathic Remedies</h2>
                   <p>
                     Homeopathy treats sinusitis by addressing the root cause.
                     Remedies like <i>Belladonna</i> help acute congestion, while <i>Silicea</i> supports chronic sinusitis.
@@ -75,7 +75,7 @@ export const Sinusitis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Nasal Irrigation</h5>
+                  <h2>Nasal Irrigation</h2>
                   <p>
                     Saline nasal irrigation helps clear allergens and mucus, especially useful for patients
                     suffering from allergy-related sinus congestion.
@@ -83,7 +83,7 @@ export const Sinusitis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Steam Inhalation</h5>
+                  <h2> Steam Inhalation</h2>
                   <p>
                     Steam inhalation loosens mucus and improves sinus drainage.
                     It also helps reduce breathing discomfort associated with allergic airway conditions.
@@ -94,7 +94,7 @@ export const Sinusitis_Blog = () => {
                 <BlogMidArticleCTA topic="Sinusitis & Nasal Blockage" />
 
                 <div className="blog__details__text__item">
-                  <h5> Hydration</h5>
+                  <h2> Hydration</h2>
                   <p>
                     Staying well hydrated thins nasal secretions and supports sinus drainage.
                     Proper hydration also benefits digestive health, especially for people with{" "}
@@ -103,7 +103,7 @@ export const Sinusitis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Diet Adjustments</h5>
+                  <h2> Diet Adjustments</h2>
                   <p>
                     An anti-inflammatory diet supports faster recovery.
                     Avoiding trigger foods is particularly important for individuals with{" "}
@@ -112,7 +112,7 @@ export const Sinusitis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Avoiding Irritants</h5>
+                  <h2> Avoiding Irritants</h2>
                   <p>
                     Exposure to smoke, dust, and pollution can worsen sinus symptoms.
                     Reducing environmental triggers helps prevent chronic inflammation.
@@ -120,7 +120,7 @@ export const Sinusitis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Stress Management</h5>
+                  <h2> Stress Management</h2>
                   <p>
                     Chronic stress weakens immunity and delays healing.
                     Practices like meditation and yoga help balance the nervous system and support sinus recovery.
@@ -128,7 +128,7 @@ export const Sinusitis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Regular Monitoring</h5>
+                  <h2> Regular Monitoring</h2>
                   <p>
                     Monitoring symptom frequency and severity helps assess progress.
                     Persistent sinusitis should be evaluated to prevent long-term complications.
@@ -136,7 +136,7 @@ export const Sinusitis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Care</h5>
+                  <h2> Long-Term Care</h2>
                   <p>
                     Long-term sinus relief requires a holistic approach—homeopathy, lifestyle balance,
                     and allergy management. Consistent care improves breathing, immunity, and overall well-being.

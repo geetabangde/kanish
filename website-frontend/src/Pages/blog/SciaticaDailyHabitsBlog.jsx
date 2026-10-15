@@ -24,7 +24,7 @@ export const SciaticaDailyHabitsBlog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Daily Habits That Worsen Sciatica Pain</h2>
+                  <h1>Daily Habits That Worsen Sciatica Pain</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Feb 15, 2026</li>
@@ -39,7 +39,7 @@ export const SciaticaDailyHabitsBlog = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5>Understanding Sciatica</h5>
+                  <h2>Understanding Sciatica</h2>
                   <p>
                     Sciatica is a painful condition caused by irritation or compression of the sciatic nerve.
                     It leads to radiating pain from the lower back to the legs and is often accompanied by
@@ -49,7 +49,7 @@ export const SciaticaDailyHabitsBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Prolonged Sitting</h5>
+                  <h2>Prolonged Sitting</h2>
                   <p>
                     Sitting for long hours, especially with poor posture, increases pressure on spinal discs
                     and worsens sciatica pain. Desk workers and drivers are at higher risk.
@@ -58,7 +58,7 @@ export const SciaticaDailyHabitsBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Poor Sleeping Positions</h5>
+                  <h2>Poor Sleeping Positions</h2>
                   <p>
                     Sleeping on a soft mattress or in awkward positions can aggravate sciatica symptoms.
                     Side sleeping with knee support or using a firm mattress helps reduce nerve compression
@@ -67,7 +67,7 @@ export const SciaticaDailyHabitsBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Lack of Physical Activity</h5>
+                  <h2>Lack of Physical Activity</h2>
                   <p>
                     A sedentary lifestyle weakens core muscles, increasing spinal strain.
                     Gentle exercises, stretching, and guided movement play a vital role in natural
@@ -76,7 +76,7 @@ export const SciaticaDailyHabitsBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Incorrect Lifting Techniques</h5>
+                  <h2>Incorrect Lifting Techniques</h2>
                   <p>
                     Lifting heavy objects incorrectly places sudden stress on the lower back,
                     triggering sharp sciatica pain. Always bend at the knees and keep the spine straight
@@ -88,7 +88,7 @@ export const SciaticaDailyHabitsBlog = () => {
                 <BlogMidArticleCTA topic="Sciatica Pain Relief" />
 
                 <div className="blog__details__text__item">
-                  <h5>Excessive Mobile & Screen Usage</h5>
+                  <h2>Excessive Mobile & Screen Usage</h2>
                   <p>
                     Continuous screen use promotes slouched posture, increasing spinal compression.
                     This habit contributes not only to sciatica symptoms but also conditions like{" "}
@@ -97,7 +97,7 @@ export const SciaticaDailyHabitsBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Stress & Mental Tension</h5>
+                  <h2>Stress & Mental Tension</h2>
                   <p>
                     Chronic stress tightens muscles and intensifies nerve sensitivity.
                     Stress management techniques such as meditation and breathing exercises
@@ -106,7 +106,7 @@ export const SciaticaDailyHabitsBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Unhealthy Diet Choices</h5>
+                  <h2>Unhealthy Diet Choices</h2>
                   <p>
                     Poor nutrition increases inflammation and delays nerve healing.
                     A balanced diet supports nerve health and complements holistic
@@ -115,7 +115,7 @@ export const SciaticaDailyHabitsBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Homeopathy for Sciatica</h5>
+                  <h2>Homeopathy for Sciatica</h2>
                   <p>
                     Homeopathic treatment focuses on reducing nerve inflammation,
                     relieving pain, and preventing recurrence. Remedies are prescribed
@@ -124,7 +124,7 @@ export const SciaticaDailyHabitsBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Corrective Daily Habits</h5>
+                  <h2>Corrective Daily Habits</h2>
                   <p>
                     Maintaining good posture, staying active, managing stress,
                     and following a disciplined routine significantly improve outcomes.
@@ -134,7 +134,7 @@ export const SciaticaDailyHabitsBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Long-Term Sciatica Relief</h5>
+                  <h2>Long-Term Sciatica Relief</h2>
                   <p>
                     Avoiding harmful daily habits and following personalized treatment
                     ensures lasting relief from sciatica pain. For expert guidance,

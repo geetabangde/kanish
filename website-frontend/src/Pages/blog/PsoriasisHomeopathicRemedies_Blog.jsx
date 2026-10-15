@@ -52,7 +52,7 @@ export const PsoriasisHomeopathicRemedies_Blog = () => {
                         <div className="row d-flex justify-content-center">
                             <div className="col-lg-7 text-center">
                                 <div className="blog__hero__text">
-                                    <h2>Homeopathic Remedies for Psoriasis Flares</h2>
+                                    <h1>Homeopathic Remedies for Psoriasis Flares</h1>
                                     <ul>
                                         <li>Dr. Kapil Singh</li>
                                         <li>Last updated: Jul 02, 2026</li>
@@ -68,7 +68,7 @@ export const PsoriasisHomeopathicRemedies_Blog = () => {
                             <div className="blog__details__text">
 
                                 <div className="blog__details__text__item">
-                                    <h5>Understanding Psoriasis and Homeopathic Approach</h5>
+                                    <h2>Understanding Psoriasis and Homeopathic Approach</h2>
                                     <p>
                                         Psoriasis is a chronic autoimmune condition that speeds up the growth cycle of skin cells, causing them to build up rapidly on the surface of the skin. This results in scaling, redness, and inflammation. The excessive skin cells form thick, silvery scales and itchy, dry, red patches that are sometimes painful. Psoriasis flares can be triggered by stress, weather changes, infections, and certain medications. 
                                     </p>
@@ -78,21 +78,21 @@ export const PsoriasisHomeopathicRemedies_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Why Choose Homeopathy for Psoriasis?</h5>
+                                    <h2>Why Choose Homeopathy for Psoriasis?</h2>
                                     <p>
                                         Homeopathic treatment is non-toxic and free from harsh side effects often associated with long-term steroid use. It is especially beneficial for chronic conditions like psoriasis because it aims for long-lasting relief by enhancing the body's natural healing capabilities. Homeopathy considers not just the physical skin symptoms, but also the emotional and mental state of the patient, which are crucial as stress is a major trigger for psoriasis flares.
                                     </p>
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>5 Common Homeopathic Remedies for Psoriasis</h5>
+                                    <h2>5 Common Homeopathic Remedies for Psoriasis</h2>
                                     <p>
                                         Here are five frequently prescribed homeopathic remedies for managing psoriasis flares, along with their specific use cases. Remember, self-medication is not advised, and it's best to consult an experienced homeopath.
                                     </p>
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>1. Arsenicum Album (Ars. Alb.)</h5>
+                                    <h2>1. Arsenicum Album (Ars. Alb.)</h2>
                                     <p>
                                         <strong>Use Case:</strong> This remedy is highly indicated for individuals experiencing psoriasis with intense itching and a burning sensation. The skin often appears dry, rough, and covered with scales. The itching is typically worse at night and from cold, but is relieved by applying warmth. 
                                     </p>
@@ -102,7 +102,7 @@ export const PsoriasisHomeopathicRemedies_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>2. Graphites</h5>
+                                    <h2>2. Graphites</h2>
                                     <p>
                                         <strong>Use Case:</strong> Graphites is beneficial for psoriasis where the skin feels thick, rough, and leathery. It's specifically suited for skin folds—such as behind the ears, in the bends of joints (elbows and knees), or the groin area.
                                     </p>
@@ -115,7 +115,7 @@ export const PsoriasisHomeopathicRemedies_Blog = () => {
                 <BlogMidArticleCTA topic="Psoriasis Flare-ups" />
 
                 <div className="blog__details__text__item">
-                                    <h5>3. Sulphur</h5>
+                                    <h2>3. Sulphur</h2>
                                     <p>
                                         <strong>Use Case:</strong> Sulphur is often considered the "king of anti-psoric remedies." It is indicated for severe itching and burning that worsens from warmth, especially the heat of the bed at night. The skin looks very unhealthy, dirty, and is heavily inflamed and red.
                                     </p>
@@ -125,7 +125,7 @@ export const PsoriasisHomeopathicRemedies_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>4. Sepia</h5>
+                                    <h2>4. Sepia</h2>
                                     <p>
                                         <strong>Use Case:</strong> Sepia is primarily prescribed for psoriasis appearing in circular patches (nummular psoriasis). The skin exhibits a brownish or purplish hue and is dry and scaly. It often affects the face, scalp, and joints.
                                     </p>
@@ -135,7 +135,7 @@ export const PsoriasisHomeopathicRemedies_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>5. Petroleum</h5>
+                                    <h2>5. Petroleum</h2>
                                     <p>
                                         <strong>Use Case:</strong> Petroleum is the remedy of choice for psoriasis that significantly worsens during the winter months. The skin becomes extremely dry, rough, thick, and cracks deeply. These cracks often bleed and are very painful.
                                     </p>
@@ -145,7 +145,7 @@ export const PsoriasisHomeopathicRemedies_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Lifestyle Tips for Managing Psoriasis Flares</h5>
+                                    <h2>Lifestyle Tips for Managing Psoriasis Flares</h2>
                                     <p>
                                         In addition to homeopathic remedies, lifestyle adjustments can significantly reduce the frequency and severity of psoriasis flares:
                                     </p>
@@ -158,7 +158,7 @@ export const PsoriasisHomeopathicRemedies_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Conclusion</h5>
+                                    <h2>Conclusion</h2>
                                     <p>
                                         Homeopathy provides a safe, effective, and deeply healing approach for managing psoriasis flares. By addressing the internal imbalances and strengthening the immune system, homeopathic remedies offer a sustainable path to clear skin. For personalized homeopathic care and expert consultation, visit our <Link to="/treatment/skin-diseases-psoriasis-eczema/">Skin Complaints Treatment</Link> page. Let us help you achieve lasting relief naturally.
                                     </p>

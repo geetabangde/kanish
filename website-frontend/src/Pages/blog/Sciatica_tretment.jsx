@@ -24,7 +24,7 @@ export const Sciatica_Blog_One = () => {
             <div class="row justify-content-center">
               <div class="col-lg-7 text-center">
                 <div class="blog__hero__text">
-                  <h2>Sciatica: Causes, Symptoms & Natural Relief</h2>
+                  <h1>Sciatica: Causes, Symptoms & Natural Relief</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Fab 05, 2026</li>
@@ -39,7 +39,7 @@ export const Sciatica_Blog_One = () => {
               <div class="blog__details__text">
 
                 <div class="blog__details__text__item">
-                  <h5>What is Sciatica?</h5>
+                  <h2>What is Sciatica?</h2>
                   <p>
                     Sciatica is nerve pain caused by irritation or compression of the sciatic nerve,
                     which runs from the lower back through the hips and down each leg.
@@ -49,7 +49,7 @@ export const Sciatica_Blog_One = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Main Causes of Sciatica</h5>
+                  <h2>Main Causes of Sciatica</h2>
                   <p>
                     Common causes include slipped disc, spinal degeneration,
                     prolonged sitting, poor posture, and muscle tightness.
@@ -59,7 +59,7 @@ export const Sciatica_Blog_One = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Common Symptoms</h5>
+                  <h2>Common Symptoms</h2>
                   <p>
                     Symptoms include sharp or burning pain in the lower back,
                     radiating pain in legs, numbness, tingling sensation,
@@ -68,7 +68,7 @@ export const Sciatica_Blog_One = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Sciatica vs General Back Pain</h5>
+                  <h2>Sciatica vs General Back Pain</h2>
                   <p>
                     Unlike normal back pain, sciatica follows a nerve path
                     and usually affects only one side of the body,
@@ -80,7 +80,7 @@ export const Sciatica_Blog_One = () => {
                 <BlogMidArticleCTA topic="Sciatica Nerve Relief" />
 
                 <div class="blog__details__text__item">
-                  <h5>Role of Homeopathy in Sciatica</h5>
+                  <h2>Role of Homeopathy in Sciatica</h2>
                   <p>
                     Homeopathy treats the root cause of nerve inflammation
                     without suppressing symptoms.
@@ -92,7 +92,7 @@ export const Sciatica_Blog_One = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Posture & Daily Habits</h5>
+                  <h2>Posture & Daily Habits</h2>
                   <p>
                     Avoid prolonged sitting, incorrect sleeping posture,
                     and sudden bending movements.
@@ -101,7 +101,7 @@ export const Sciatica_Blog_One = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Exercise & Movement</h5>
+                  <h2>Exercise & Movement</h2>
                   <p>
                     Mild stretching, walking, and guided physiotherapy
                     help reduce nerve compression and improve mobility.
@@ -110,7 +110,7 @@ export const Sciatica_Blog_One = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Diet & Nerve Health</h5>
+                  <h2>Diet & Nerve Health</h2>
                   <p>
                     Anti-inflammatory foods, adequate hydration,
                     and avoiding processed foods support nerve healing
@@ -119,7 +119,7 @@ export const Sciatica_Blog_One = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Long-Term Management</h5>
+                  <h2>Long-Term Management</h2>
                   <p>
                     With personalized homeopathic treatment,
                     lifestyle correction, and posture care,

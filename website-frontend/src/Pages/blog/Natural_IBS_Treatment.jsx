@@ -34,7 +34,7 @@ export const Natural_IBS_Treatment = () => {
             <div class="row d-flex justify-content-center">
               <div class="col-lg-7 text-center">
                 <div class="blog__hero__text">
-                  <h2>Managing Irritable Bowel Syndrome Naturally with Homeopathy</h2>
+                  <h1>Managing Irritable Bowel Syndrome Naturally with Homeopathy</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Jul 29, 2025</li>
@@ -50,7 +50,7 @@ export const Natural_IBS_Treatment = () => {
 
               <div class="blog__details__text">
                 <div class="blog__details__text__item">
-                  <h5> Understanding IBS Holistically</h5>
+                  <h2> Understanding IBS Holistically</h2>
                   <p>
                     Irritable Bowel Syndrome (IBS) is a chronic functional disorder of the intestines characterized by
                     abdominal pain, bloating, constipation, and diarrhea. Digestive sensitivity may also overlap with
@@ -60,7 +60,7 @@ export const Natural_IBS_Treatment = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Individualized Homeopathic Remedies</h5>
+                  <h2> Individualized Homeopathic Remedies</h2>
                   <p>
                     Homeopathy treats the individual, not just the diagnosis. Remedies like <i>Nux Vomica</i>,
                     <i> Lycopodium</i>, and <i>Argentum Nitricum</i> are selected based on symptoms, lifestyle, and stress
@@ -107,7 +107,7 @@ export const Natural_IBS_Treatment = () => {
                 <BlogMidArticleCTA topic="Irritable Bowel Syndrome (IBS)" />
 
                 <div class="blog__details__text__item">
-                  <h5> Addressing Emotional Triggers</h5>
+                  <h2> Addressing Emotional Triggers</h2>
                   <p>
                     Emotional stress is a major IBS trigger. Remedies like <i>Ignatia</i> and <i>Gelsemium</i> help regulate
                     the gut-brain axis. Stress-related digestive flare-ups are also commonly seen in chronic ENT issues
@@ -117,7 +117,7 @@ export const Natural_IBS_Treatment = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Long-Term Relief and Confidence</h5>
+                  <h2> Long-Term Relief and Confidence</h2>
                   <p>
                     With consistent care, patients experience better digestion, increased energy, and freedom from food
                     anxiety. Homeopathy empowers individuals to regain control of their health naturally and confidently.

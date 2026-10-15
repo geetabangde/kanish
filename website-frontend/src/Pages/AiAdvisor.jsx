@@ -153,7 +153,7 @@ const AiAdvisor = () => {
         {results && (
           <Row className="justify-content-center">
             <Col md={10}>
-              <h3 className="fw-bold mb-4 text-center">Top 3 Recommendations</h3>
+              <h2 className="fw-bold mb-4 text-center fs-3">Top 3 Recommendations</h2>
               <Row>
                 {results.map((product, index) => (
                   <Col md={4} key={index} className="mb-4">

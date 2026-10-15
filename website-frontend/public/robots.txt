@@ -3,12 +3,12 @@ Allow: /
 Allow: /treatment/
 Allow: /news/
 Allow: /gallery/
+Allow: /privacy-policy
+Allow: /kanishqterms-codition
 Disallow: /admin/
 Disallow: /auth/
 Disallow: /payment-success
 Disallow: /thank-you
-Disallow: /privacy-policy
-Disallow: /kanishqterms-codition
 Disallow: /*?*
 Disallow: /?*
 

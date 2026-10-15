@@ -49,7 +49,7 @@ export const SciaticaFlareUps_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-8 text-center">
                 <div className="blog__hero__text">
-                  <h2>Sciatica Flare-Ups: Prevention, Sleeping Postures & Homeopathic Care</h2>
+                  <h1>Sciatica Flare-Ups: Prevention, Sleeping Postures & Homeopathic Care</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Sep 15, 2026</li>
@@ -63,7 +63,7 @@ export const SciaticaFlareUps_Blog = () => {
             <div className="col-lg-8">
               <div className="blog__details__text">
                 <div className="blog__details__text__item">
-                  <h5>Why Do Sciatica Flare-Ups Happen Suddenly?</h5>
+                  <h2>Why Do Sciatica Flare-Ups Happen Suddenly?</h2>
                   <p>
                     Anyone who has managed sciatica knows that peaceful days can suddenly be shattered by an intense, agonizing flare-up. You might simply bend down to tie your shoelaces, wake up from an awkward sleeping angle, or step into an air-conditioned room, and a searing electric shock ripples down your leg.
                   </p>
@@ -77,7 +77,7 @@ export const SciaticaFlareUps_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Top Triggers Behind Acute Sciatica Attacks</h5>
+                  <h2>Top Triggers Behind Acute Sciatica Attacks</h2>
                   <p>
                     Most flare-ups are not random accidents; they stem from cumulative spinal stress:
                   </p>
@@ -93,7 +93,7 @@ export const SciaticaFlareUps_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Optimal Sleeping Postures to Decompress the Sciatic Nerve</h5>
+                  <h2>Optimal Sleeping Postures to Decompress the Sciatic Nerve</h2>
                   <p>
                     Nighttime can be the most challenging phase for sciatica patients. When you lie down, gravity no longer compresses your spine vertically, but awkward twisting angles can squeeze the nerve roots for hours:
                   </p>
@@ -110,7 +110,7 @@ export const SciaticaFlareUps_Blog = () => {
                 <BlogMidArticleCTA topic="Sciatica Flare-Ups" />
 
                 <div className="blog__details__text__item">
-                  <h5>Ergonomic Daily Routine & Micro-Breaks</h5>
+                  <h2>Ergonomic Daily Routine & Micro-Breaks</h2>
                   <p>
                     Preventing recurring flare-ups requires integrating spinal ergonomics into your work and home environment:
                   </p>
@@ -123,7 +123,7 @@ export const SciaticaFlareUps_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>The Homeopathic Advantage: Calming Nerve Inflammation Safely</h5>
+                  <h2>The Homeopathic Advantage: Calming Nerve Inflammation Safely</h2>
                   <p>
                     Unlike conventional steroid anti-inflammatories which carry risks of stomach ulcers and systemic side effects, constitutional homeopathy provides deep, biological relief by stimulating the body’s innate restorative capacity:
                   </p>
@@ -141,7 +141,7 @@ export const SciaticaFlareUps_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Sustainable Long-Term Healing with Dr. Kapil Singh</h5>
+                  <h2>Sustainable Long-Term Healing with Dr. Kapil Singh</h2>
                   <p>
                     A sciatica flare-up is a warning sign that your musculoskeletal balance and nervous system require thoughtful, individualized attention. At <b>Kanishk Homeopathy</b>, <b>Dr. Kapil Singh</b> conducts thorough evaluations of each patient's spinal alignment, medical history, and specific symptom triggers.
                   </p>

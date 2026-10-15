@@ -1,12 +1,89 @@
-/treatment/sciatica-pain-relief-greater-noida    /treatment/sciatica                  301
-/treatment/chronic-sinusitis-relief-homeopathy/  /treatment/sinusitis                 301
-/treatment/ibs-irritable-bowel-syndrome-cure/    /treatment/ibs                      301
-/treatment/asthma-management-homeopathy/         /treatment/asthma                   301
-/treatment/joint-pain-arthritis-homeopathy/      /treatment/joint-pains              301
-/treatment/skin-diseases-psoriasis-eczema/       /treatment/skin-complaints          301
-/treatment/homeopathy-kidney-stone-removal/      /treatment/kidney-stone             301
-/treatment/pediatric-homeopathy-child-healthcare/ /treatment/child-healthcare-problems 301
-/treatment/slip-disc-recovery-without-surgery/   /treatment/slip-disc                301
-/treatment/adenoid-hypertrophy-children-homeopathy/ /treatment/adenoid-hypertrophy    301
-/treatment/gallbladder-stone-homeopathy/         /treatment/gall-stone               301
-/*                                               /index.html                         200
+# ==============================================================================
+# Direct 301 Redirects to Canonical URLs (Task 336 Redirect Chain Cleanup)
+# ==============================================================================
+
+# Core & Legacy Page Redirects
+/blog                                        /news                                                301
+/blog/                                       /news                                                301
+
+# Treatment Short & Legacy Aliases -> Canonical Destination (Direct 1-Hop 301)
+/treatment/sciatica                          /treatment/sciatica-pain-relief-greater-noida        301
+/treatment/sciatica/                         /treatment/sciatica-pain-relief-greater-noida        301
+/treatment/chronic-sinusitis-relief-homeopathy /treatment/chronic-sinusitis-relief-homeopathy/    301
+/treatment/sinusitis                         /treatment/chronic-sinusitis-relief-homeopathy/      301
+/treatment/sinusitis/                        /treatment/chronic-sinusitis-relief-homeopathy/      301
+/treatment/ibs                               /treatment/ibs-irritable-bowel-syndrome-cure/        301
+/treatment/ibs/                              /treatment/ibs-irritable-bowel-syndrome-cure/        301
+/treatment/ibs-irritable-bowel-syndrome-cure /treatment/ibs-irritable-bowel-syndrome-cure/        301
+/treatment/asthma                            /treatment/asthma-management-homeopathy/             301
+/treatment/asthma/                           /treatment/asthma-management-homeopathy/             301
+/treatment/asthma-management-homeopathy      /treatment/asthma-management-homeopathy/             301
+/treatment/joint-pains                       /treatment/joint-pain-arthritis-homeopathy/          301
+/treatment/joint-pains/                      /treatment/joint-pain-arthritis-homeopathy/          301
+/treatment/joint-pain-arthritis-homeopathy   /treatment/joint-pain-arthritis-homeopathy/          301
+/treatment/skin-complaints                   /treatment/skin-diseases-psoriasis-eczema/           301
+/treatment/skin-complaints/                  /treatment/skin-diseases-psoriasis-eczema/           301
+/treatment/skin-diseases-psoriasis-eczema    /treatment/skin-diseases-psoriasis-eczema/           301
+/treatment/kidney-stone                      /treatment/homeopathy-kidney-stone-removal/          301
+/treatment/kidney-stone/                     /treatment/homeopathy-kidney-stone-removal/          301
+/treatment/homeopathy-kidney-stone-removal   /treatment/homeopathy-kidney-stone-removal/          301
+/treatment/child-healthcare-problems         /treatment/pediatric-homeopathy-child-healthcare/     301
+/treatment/child-healthcare-problems/        /treatment/pediatric-homeopathy-child-healthcare/     301
+/treatment/pediatric-homeopathy-child-healthcare /treatment/pediatric-homeopathy-child-healthcare/ 301
+/treatment/slip-disc                         /treatment/slip-disc-recovery-without-surgery/       301
+/treatment/slip-disc/                        /treatment/slip-disc-recovery-without-surgery/       301
+/treatment/slip-disc-recovery-without-surgery /treatment/slip-disc-recovery-without-surgery/       301
+/treatment/adenoid-hypertrophy               /treatment/adenoid-hypertrophy-children-homeopathy/  301
+/treatment/adenoid-hypertrophy/              /treatment/adenoid-hypertrophy-children-homeopathy/  301
+/treatment/adenoid-hypertrophy-children-homeopathy /treatment/adenoid-hypertrophy-children-homeopathy/ 301
+/treatment/gall-stone                        /treatment/gallbladder-stone-homeopathy/             301
+/treatment/gall-stone/                       /treatment/gallbladder-stone-homeopathy/             301
+/treatment/gallbladder-stone-homeopathy      /treatment/gallbladder-stone-homeopathy/             301
+
+# Duplicate Slug Cleanups (Erectile Dysfunction, Premature Ejaculation, Vitiligo, Insomnia, Obesity)
+/treatment/erectile-dysfunction              /treatment/erectile-dysfunction-treatment-homeopathy/ 301
+/treatment/erectile-dysfunction/             /treatment/erectile-dysfunction-treatment-homeopathy/ 301
+/treatment/erectile-dysfunction-treatment-homeopathy /treatment/erectile-dysfunction-treatment-homeopathy/ 301
+/treatment/premature-ejaculation             /treatment/premature-ejaculation-treatment-homeopathy/ 301
+/treatment/premature-ejaculation/            /treatment/premature-ejaculation-treatment-homeopathy/ 301
+/treatment/premature-ejaculation-treatment-homeopathy /treatment/premature-ejaculation-treatment-homeopathy/ 301
+/treatment/vitiligo                          /treatment/vitiligo-leucoderma-homeopathy/           301
+/treatment/vitiligo/                         /treatment/vitiligo-leucoderma-homeopathy/           301
+/treatment/vitiligo-treatment-homeopathy     /treatment/vitiligo-leucoderma-homeopathy/           301
+/treatment/vitiligo-treatment-homeopathy/    /treatment/vitiligo-leucoderma-homeopathy/           301
+/treatment/vitiligo-leucoderma-homeopathy    /treatment/vitiligo-leucoderma-homeopathy/           301
+/treatment/insomnia                          /treatment/insomnia-sleep-disorders-homeopathy/      301
+/treatment/insomnia/                         /treatment/insomnia-sleep-disorders-homeopathy/      301
+/treatment/insomnia-treatment-homeopathy     /treatment/insomnia-sleep-disorders-homeopathy/      301
+/treatment/insomnia-treatment-homeopathy/    /treatment/insomnia-sleep-disorders-homeopathy/      301
+/treatment/insomnia-sleep-disorders-homeopathy /treatment/insomnia-sleep-disorders-homeopathy/   301
+/treatment/obesity-weight-management         /treatment/obesity-weight-management/                301
+/treatment/autism-adhd-children-homeopathy   /treatment/autism-adhd-children-homeopathy/          301
+/treatment/pcod                              /treatment/pcos-treatment-homeopathy/                301
+/treatment/pcos-treatment-homeopathy         /treatment/pcos-treatment-homeopathy/                301
+/treatment/hair-fall-treatment-homeopathy    /treatment/hair-fall-treatment-homeopathy/           301
+/treatment/thyroid-disorder-homeopathy       /treatment/thyroid-disorder-homeopathy/              301
+/treatment/migraine-headache-homeopathy      /treatment/migraine-headache-homeopathy/             301
+/treatment/leucorrhoea-homeopathy            /treatment/leucorrhoea-homeopathy/                   301
+/treatment/eczema-atopic-dermatitis          /treatment/eczema-atopic-dermatitis/                 301
+/treatment/anxiety-depression-homeopathy     /treatment/anxiety-depression-homeopathy/            301
+/treatment/piles-fistula-homeopathy          /treatment/piles-fistula-homeopathy/                 301
+
+# Blog Aliases Direct 301 Redirects
+/blog/natural-ibs-treatment                  /natural-ibs-treatment                               301
+/news/natural-ibs-treatment                  /natural-ibs-treatment                               301
+/blog/gluten-intolerance                     /news/gluten-intolerance                             301
+/blog/sciatica                               /news/sciatica                                       301
+/blog/sinusitis                              /news/sinusitis                                      301
+/blog/fistula-in-ano                         /news/fistula-in-ano                                 301
+/blog/intestinal-obstruction                 /news/intestinal-obstruction                         301
+/blog/lumbar-spondylosis                     /news/lumbarSpondylosis                              301
+/blog/trigeminal-neuralgia                   /news/trigeminalNeuralgia                            301
+/blog/vertigo-treatment                      /news/vertigo                                        301
+/blog/vocal-polyps                           /news/vocal-polyp                                    301
+/blog/allergic-rhinitis                      /news/allergic-rhinitis                              301
+/blog/homeopathy-vs-allopathy-kidney-stones  /news/homeopathy-vs-allopathy-kidneystone            301
+/blog/natural-healing                        /news/natural-healing                                301
+
+# SPA Routing Fallback
+/*                                           /index.html                                          200

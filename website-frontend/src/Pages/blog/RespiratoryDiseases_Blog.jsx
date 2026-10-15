@@ -24,7 +24,7 @@ export const RespiratoryDiseases_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Comprehensive Homeopathic Care for Respiratory Diseases</h2>
+                  <h1>Comprehensive Homeopathic Care for Respiratory Diseases</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Jun 09, 2026</li>
@@ -39,7 +39,7 @@ export const RespiratoryDiseases_Blog = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> Understanding Respiratory Disorders</h5>
+                  <h2> Understanding Respiratory Disorders</h2>
                   <p>
                     Respiratory diseases encompass a wide range of conditions that affect the lungs and airways. 
                     Common ailments like <Link to="/treatment/asthma-management-homeopathy/">asthma</Link>, <Link to="/treatment/chronic-sinusitis-relief-homeopathy/">sinusitis</Link>, <Link to="/treatment/allergic-rhinitis-dust-allergy/">allergic rhinitis</Link>, and <Link to="/treatment/adenoid-hypertrophy-children-homeopathy/">adenoid hypertrophy</Link> can severely 
@@ -49,7 +49,7 @@ export const RespiratoryDiseases_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Asthma Management in Homeopathy</h5>
+                  <h2> Asthma Management in Homeopathy</h2>
                   <p>
                     <Link to="/treatment/asthma-management-homeopathy/">Asthma</Link> involves chronic inflammation of the airways, leading to breathlessness and wheezing. 
                     Unlike conventional methods that often rely heavily on inhalers, homeopathy aims to reduce airway sensitivity 
@@ -59,7 +59,7 @@ export const RespiratoryDiseases_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Chronic Sinusitis Relief</h5>
+                  <h2> Chronic Sinusitis Relief</h2>
                   <p>
                     <Link to="/treatment/chronic-sinusitis-relief-homeopathy/">Sinusitis</Link> is characterized by the inflammation of the sinus cavities, causing facial pain, nasal congestion, 
                     and persistent headaches. Homeopathic remedies help in clearing out excessive mucus and reducing the 
@@ -73,7 +73,7 @@ export const RespiratoryDiseases_Blog = () => {
                 <BlogMidArticleCTA topic="Respiratory Illnesses" />
 
                 <div className="blog__details__text__item">
-                  <h5> Allergic Rhinitis & Dust Allergy</h5>
+                  <h2> Allergic Rhinitis & Dust Allergy</h2>
                   <p>
                     Frequent sneezing, runny nose, and itchy eyes are hallmark symptoms of <Link to="/treatment/allergic-rhinitis-dust-allergy/">allergic rhinitis</Link>, commonly triggered 
                     by dust and pollen. By strengthening the immune system, homeopathy helps desensitize the body against these 
@@ -83,7 +83,7 @@ export const RespiratoryDiseases_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Adenoid Hypertrophy in Children</h5>
+                  <h2> Adenoid Hypertrophy in Children</h2>
                   <p>
                     Enlarged adenoids in children can lead to mouth breathing, snoring, and frequent ear infections. 
                     Before considering surgery, many parents turn to homeopathy as a safe and non-invasive alternative to 
@@ -93,7 +93,7 @@ export const RespiratoryDiseases_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> A Holistic Path to Better Breathing</h5>
+                  <h2> A Holistic Path to Better Breathing</h2>
                   <p>
                     Homeopathy doesn't just suppress the symptoms; it works in harmony with your body to restore balance 
                     and enhance lung capacity. With personalized constitutional remedies, lifestyle modifications, and 

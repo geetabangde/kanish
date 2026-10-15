@@ -46,7 +46,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Sciatica: Causes, Symptoms & Homeopathic Treatment</h2>
+                  <h1>Sciatica: Causes, Symptoms & Homeopathic Treatment</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Last updated: Jul 27, 2026</li>
@@ -60,7 +60,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
             <div className="col-lg-8">
               <div className="blog__details__text">
                 <div className="blog__details__text__item">
-                  <h5>What is Sciatica?</h5>
+                  <h2>What is Sciatica?</h2>
                   <p>
                     Sciatica is pain that travels along the sciatic nerve from the lower back into the buttock and
                     down the leg. It is often caused by pressure on the nerve from a slipped disc, spinal narrowing,
@@ -70,7 +70,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Common Causes of Sciatica</h5>
+                  <h2>Common Causes of Sciatica</h2>
                   <p>
                     The most common causes include a herniated disc, lumbar spondylosis, prolonged sitting, poor
                     posture, heavy lifting, and muscle spasm in the lower back. Conditions such as{" "}
@@ -81,7 +81,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Typical Symptoms Patients Notice</h5>
+                  <h2>Typical Symptoms Patients Notice</h2>
                   <p>
                     Patients usually describe lower back pain with shooting pain into the leg, numbness, tingling,
                     weakness, and discomfort while sitting or standing for long periods. In severe cases, even
@@ -91,7 +91,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Why Homeopathy May Help</h5>
+                  <h2>Why Homeopathy May Help</h2>
                   <p>
                     Homeopathy does not focus on the condition name alone. It looks at the patient’s pain pattern,
                     triggers, posture habits, sleep quality, and overall health. That individualized approach is
@@ -104,7 +104,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
                 <BlogMidArticleCTA topic="Sciatica" />
 
                 <div className="blog__details__text__item">
-                  <h5>Homeopathic Treatment Approach</h5>
+                  <h2>Homeopathic Treatment Approach</h2>
                   <p>
                     Remedies are selected according to whether the pain is better from rest, movement, pressure, or
                     heat. The goal is to reduce inflammation, improve comfort, and support recovery without depending
@@ -114,7 +114,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Lifestyle Tips for Recovery</h5>
+                  <h2>Lifestyle Tips for Recovery</h2>
                   <p>
                     A supportive chair, regular walking, proper lifting technique, weight control, and avoiding long
                     sitting periods can all reduce sciatic nerve strain. Stretching and core strengthening can also
@@ -125,7 +125,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>When to Seek Help</h5>
+                  <h2>When to Seek Help</h2>
                   <p>
                     If sciatica pain is severe, keeps coming back, or is affecting your work and sleep, it is time to
                     get proper care. Persistent nerve pain should not be ignored, especially when it is linked with
@@ -134,7 +134,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Book a Consultation</h5>
+                  <h2>Book a Consultation</h2>
                   <p>
                     If you are looking for natural care for sciatic nerve pain, visit our{" "}
                     <Link to="/treatment/sciatica-pain-relief-greater-noida">Sciatica Treatment</Link> page to book

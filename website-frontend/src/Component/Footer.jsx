@@ -290,6 +290,8 @@ const Footer = () => {
                     <img
                       src={qrCodeImg}
                       alt="Rate Us on Google - QR Code"
+                      width="165"
+                      height="165"
                       style={{
                         width: "165px",
                         height: "165px",

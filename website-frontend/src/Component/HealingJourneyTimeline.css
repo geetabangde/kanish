@@ -1,0 +1,312 @@
+/* src/Component/HealingJourneyTimeline.css */
+
+.healing-journey-section {
+  background: linear-gradient(180deg, #f8fafc 0%, #f0fdf4 40%, #f8fafc 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.healing-journey-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+  padding: 6px 16px;
+  border-radius: 9999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.healing-journey-title {
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+
+.healing-journey-subtitle {
+  color: #475569;
+  font-size: 1.05rem;
+  max-width: 680px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Timeline Container */
+.healing-timeline-wrapper {
+  position: relative;
+  max-width: 860px;
+  margin: 0 auto;
+  padding-left: 20px;
+}
+
+/* Vertical Spine Line */
+.healing-timeline-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 35px;
+  bottom: 45px;
+  left: 47px;
+  width: 4px;
+  background: linear-gradient(180deg, #10b981 0%, #0d9488 50%, #059669 100%);
+  border-radius: 4px;
+  z-index: 1;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.25);
+}
+
+/* Step Item */
+.healing-timeline-step {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 32px;
+  z-index: 2;
+}
+
+.healing-timeline-step:last-child {
+  margin-bottom: 0;
+}
+
+/* Node Indicator */
+.healing-step-indicator {
+  flex-shrink: 0;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 6px #ffffff, 0 6px 20px rgba(5, 150, 105, 0.35);
+  margin-right: 24px;
+  z-index: 3;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.healing-timeline-step:hover .healing-step-indicator {
+  transform: scale(1.08);
+  box-shadow: 0 0 0 6px #d1fae5, 0 8px 24px rgba(5, 150, 105, 0.45);
+}
+
+.healing-step-number {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  opacity: 0.9;
+  line-height: 1;
+}
+
+.healing-step-icon {
+  font-size: 1.15rem;
+  margin-top: 2px;
+}
+
+/* Card Content */
+.healing-step-card {
+  flex: 1;
+  background: #ffffff;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 18px;
+  padding: 24px 28px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  position: relative;
+}
+
+.healing-step-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(16, 185, 129, 0.12);
+  border-color: rgba(16, 185, 129, 0.4);
+}
+
+/* Meta pill & duration */
+.healing-step-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.healing-step-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  background: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #dcfce7;
+}
+
+.healing-step-duration {
+  font-size: 0.8rem;
+  color: #64748b;
+  font-weight: 600;
+  background: #f8fafc;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+}
+
+.healing-step-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.healing-step-desc {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+/* Highlights List */
+.healing-step-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 8px 16px;
+  margin-bottom: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.healing-highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: #334155;
+  line-height: 1.4;
+}
+
+.healing-check-icon {
+  color: #10b981;
+  font-size: 0.95rem;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+/* Outcome Box */
+.healing-step-outcome {
+  background: #f0fdf4;
+  border-left: 3px solid #10b981;
+  border-radius: 0 8px 8px 0;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  color: #166534;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Bottom CTA & Trust Bar */
+.healing-timeline-cta-box {
+  background: #ffffff;
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: 20px;
+  padding: 24px 32px;
+  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.08);
+  margin-top: 40px;
+}
+
+.healing-cta-btn {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  color: #ffffff !important;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 12px 28px;
+  border-radius: 9999px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.35);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.healing-cta-btn:hover {
+  background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.45);
+}
+
+.healing-trust-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  color: #475569;
+  font-weight: 600;
+}
+
+.healing-trust-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767.98px) {
+  .healing-timeline-wrapper {
+    padding-left: 0;
+  }
+
+  .healing-timeline-wrapper::before {
+    left: 21px;
+    top: 25px;
+    bottom: 25px;
+  }
+
+  .healing-step-indicator {
+    width: 44px;
+    height: 44px;
+    margin-right: 14px;
+    box-shadow: 0 0 0 4px #ffffff, 0 4px 12px rgba(5, 150, 105, 0.3);
+  }
+
+  .healing-step-number {
+    font-size: 0.65rem;
+  }
+
+  .healing-step-icon {
+    font-size: 0.95rem;
+  }
+
+  .healing-step-card {
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+
+  .healing-step-title {
+    font-size: 1.1rem;
+  }
+
+  .healing-step-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .healing-timeline-cta-box {
+    padding: 20px 16px;
+  }
+}

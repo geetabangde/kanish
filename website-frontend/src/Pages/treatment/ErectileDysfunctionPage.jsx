@@ -6,6 +6,7 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
+import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 
 export function ErectileDysfunctionPage() {
   const breadcrumb = {
@@ -186,7 +187,7 @@ export function ErectileDysfunctionPage() {
                 <div key={index} className="col-md-4 col-sm-6">
                   <div className="p-3 rounded shadow-sm bg-white h-100 border d-flex align-items-center">
                     <FaCheckCircle className="text-success me-3 fs-4 flex-shrink-0" />
-                    <h6 className="fw-bold mb-0 text-dark">{symptom}</h6>
+                    <span className="fw-bold mb-0 text-dark">{symptom}</span>
                   </div>
                 </div>
               ))}
@@ -248,7 +249,7 @@ export function ErectileDysfunctionPage() {
               ].map((item, index) => (
                 <div key={index} className="col-md-3 col-sm-6">
                   <div className="p-4 rounded bg-light border h-100 shadow-sm">
-                    <h5 className="fw-bold">{item.title}</h5>
+                    <h3 className="fw-bold fs-5">{item.title}</h3>
                     <p className="mb-0 text-muted">{item.desc}</p>
                   </div>
                 </div>
@@ -292,6 +293,9 @@ export function ErectileDysfunctionPage() {
             </p>
           </div>
         </section>
+                {/* HEALING JOURNEY TIMELINE (CRO 319) */}
+        <HealingJourneyTimeline disease="erectile-dysfunction" />
+
         <DosAndDonts disease="erectile-dysfunction" />
 
 

@@ -6,6 +6,7 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
+import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 import TreatmentStickyBar from "../../Component/TreatmentStickyBar.jsx";
 
 export function PilesFistulaPage() {
@@ -153,7 +154,7 @@ export function PilesFistulaPage() {
                 <div key={index} className="col-md-4 col-sm-6">
                   <div className="p-3 rounded shadow-sm bg-white h-100 border d-flex align-items-center">
                     <FaCheckCircle className="text-success me-3 fs-4 flex-shrink-0" />
-                    <h6 className="fw-bold mb-0 text-dark">{symptom.title}</h6>
+                    <span className="fw-bold mb-0 text-dark">{symptom.title}</span>
                   </div>
                 </div>
               ))}
@@ -212,7 +213,7 @@ export function PilesFistulaPage() {
               ].map((item, idx) => (
                 <div key={idx} className="col-md-6">
                   <div className="p-4 border rounded bg-light h-100">
-                    <h5 className="fw-bold text-danger mb-2">{item.title}</h5>
+                    <h3 className="fw-bold text-danger mb-2 fs-5">{item.title}</h3>
                     <p className="text-muted mb-0">{item.desc}</p>
                   </div>
                 </div>
@@ -257,7 +258,7 @@ export function PilesFistulaPage() {
               ].map((item, idx) => (
                 <div key={idx} className="col-md-4">
                   <div className="p-4 rounded border bg-white h-100 shadow-sm">
-                    <h5 className="fw-bold" style={{ color: "#258D78" }}>{item.remedy}</h5>
+                    <h3 className="fw-bold fs-5" style={{ color: "#258D78" }}>{item.remedy}</h3>
                     <p className="text-muted small mb-0">{item.desc}</p>
                   </div>
                 </div>
@@ -266,7 +267,7 @@ export function PilesFistulaPage() {
           </div>
         </section>
 
-        {/* COMPARISON TABLE */}
+        {/* COMPARISON TABLE (COMMENTED OUT)
         <section className="py-5 bg-white border-top border-bottom">
           <div className="container">
             <h2 className="fw-bold text-center mb-4">Treatment Comparison: Homeopathy vs Conventional Surgery</h2>
@@ -316,6 +317,7 @@ export function PilesFistulaPage() {
             </div>
           </div>
         </section>
+        */}
 
         {/* REAL PATIENT TESTIMONIALS */}
         <section className="py-5">
@@ -330,7 +332,7 @@ export function PilesFistulaPage() {
                   <p className="text-muted fst-italic">
                     "I had an anal fistula operated on twice in Delhi, but it recurred within 8 months both times with agonizing pus discharge. A colleague recommended Dr. Kapil Singh at Kanishk Homeopathy. Within 2 months of taking Silicea and Nitric Acid, the discharge completely halted, and the tract healed shut. It has been 2 years now with zero recurrence. Homeopathy saved me from a third surgery!"
                   </p>
-                  <h6 className="fw-bold mb-0 text-dark">— Amit K., Business Owner, Greater Noida</h6>
+                  <span className="fw-bold mb-0 text-dark">— Amit K., Business Owner, Greater Noida</span>
                 </div>
               </div>
               <div className="col-md-6">
@@ -341,12 +343,15 @@ export function PilesFistulaPage() {
                   <p className="text-muted fst-italic">
                     "I suffered from grade-3 bleeding piles and painful fissures for over four years due to desk work. Passing stools felt like passing broken glass. Dr. Kapil's homeopathic medicine brought miraculous relief within 10 days. The bleeding stopped completely, and my digestion normalised. I am forever grateful."
                   </p>
-                  <h6 className="fw-bold mb-0 text-dark">— Neha P., Corporate Executive, Gaur City 2</h6>
+                  <span className="fw-bold mb-0 text-dark">— Neha P., Corporate Executive, Gaur City 2</span>
                 </div>
               </div>
             </div>
           </div>
         </section>
+                {/* HEALING JOURNEY TIMELINE (CRO 319) */}
+        <HealingJourneyTimeline disease="piles-fistula" />
+
         <DosAndDonts disease="piles-fistula" />
 
 

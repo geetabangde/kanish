@@ -6,6 +6,7 @@ import SEO from "../../Component/SEO.jsx";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
+import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 import TreatmentStickyBar from "../../Component/TreatmentStickyBar.jsx";
 
 export function VitiligoTreatmentPage() {
@@ -221,7 +222,7 @@ export function VitiligoTreatmentPage() {
                 <div key={index} className="col-md-4 col-sm-6">
                   <div className="p-3 rounded shadow-sm bg-white h-100 border d-flex align-items-center">
                     <FaCheckCircle className="text-success me-3 fs-4 flex-shrink-0" />
-                    <h6 className="fw-bold mb-0 text-dark">{symptom.title}</h6>
+                    <span className="fw-bold mb-0 text-dark">{symptom.title}</span>
                   </div>
                 </div>
               ))}
@@ -284,7 +285,7 @@ export function VitiligoTreatmentPage() {
               ].map((item, idx) => (
                 <div key={idx} className="col-md-6">
                   <div className="p-4 border rounded bg-light h-100">
-                    <h5 className="fw-bold text-danger mb-2">{item.title}</h5>
+                    <h3 className="fw-bold text-danger mb-2 fs-5">{item.title}</h3>
                     <p className="text-muted mb-0">{item.desc}</p>
                   </div>
                 </div>
@@ -329,7 +330,7 @@ export function VitiligoTreatmentPage() {
               ].map((item, idx) => (
                 <div key={idx} className="col-md-4">
                   <div className="p-4 rounded border bg-white h-100 shadow-sm">
-                    <h5 className="fw-bold" style={{ color: "#258D78" }}>{item.remedy}</h5>
+                    <h3 className="fw-bold fs-5" style={{ color: "#258D78" }}>{item.remedy}</h3>
                     <p className="text-muted small mb-0">{item.desc}</p>
                   </div>
                 </div>
@@ -338,7 +339,7 @@ export function VitiligoTreatmentPage() {
           </div>
         </section>
 
-        {/* COMPARISON TABLE */}
+        {/* COMPARISON TABLE (COMMENTED OUT)
         <section className="py-5 bg-white border-top border-bottom">
           <div className="container">
             <h2 className="fw-bold text-center mb-4">Treatment Comparison: Homeopathy vs Conventional Care</h2>
@@ -382,6 +383,10 @@ export function VitiligoTreatmentPage() {
             </div>
           </div>
         </section>
+        */}
+                {/* HEALING JOURNEY TIMELINE (CRO 319) */}
+        <HealingJourneyTimeline disease="vitiligo" />
+
         <DosAndDonts disease="vitiligo" />
 
 

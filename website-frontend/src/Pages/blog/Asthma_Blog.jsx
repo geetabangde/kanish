@@ -24,7 +24,7 @@ export const Asthma_Blog = () => {
             <div class="row d-flex justify-content-center">
               <div class="col-lg-7 text-center">
                 <div class="blog__hero__text">
-                  <h2>Asthma: Causes, Symptoms & Natural Homeopathic Care</h2>
+                  <h1>Asthma: Causes, Symptoms & Natural Homeopathic Care</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Dec 12, 2025</li>
@@ -39,7 +39,7 @@ export const Asthma_Blog = () => {
               <div class="blog__details__text">
 
                 <div class="blog__details__text__item">
-                  <h5> What is Asthma?</h5>
+                  <h2> What is Asthma?</h2>
                   <p>
                     Asthma is a chronic respiratory condition in which the airways become inflamed,
                     narrow, and overly sensitive, leading to breathing difficulty.
@@ -52,7 +52,7 @@ export const Asthma_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Main Causes</h5>
+                  <h2> Main Causes</h2>
                   <p>
                     Asthma triggers include dust, pollen, smoke, pollution, cold air,
                     respiratory infections, and emotional stress.
@@ -63,7 +63,7 @@ export const Asthma_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Common Symptoms</h5>
+                  <h2> Common Symptoms</h2>
                   <p>
                     Typical symptoms include wheezing, shortness of breath,
                     chest tightness, coughing (especially at night or early morning),
@@ -72,7 +72,7 @@ export const Asthma_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Asthma vs Allergic Bronchitis</h5>
+                  <h2> Asthma vs Allergic Bronchitis</h2>
                   <p>
                     Unlike{" "}
                     <Link to="/treatment/allergic-bronchitis">Allergic Bronchitis</Link>,
@@ -82,7 +82,7 @@ export const Asthma_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Homeopathic Treatment</h5>
+                  <h2> Homeopathic Treatment</h2>
                   <p>
                     Homeopathy works by reducing airway inflammation,
                     strengthening respiratory immunity,
@@ -93,7 +93,7 @@ export const Asthma_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Avoiding Triggers</h5>
+                  <h2> Avoiding Triggers</h2>
                   <p>
                     Avoiding dust exposure, smoke, cold air,
                     and sudden weather changes significantly reduces asthma flare-ups.
@@ -105,7 +105,7 @@ export const Asthma_Blog = () => {
                 <BlogMidArticleCTA topic="Asthma" />
 
                 <div class="blog__details__text__item">
-                  <h5> Breathing Exercises</h5>
+                  <h2> Breathing Exercises</h2>
                   <p>
                     Controlled breathing techniques and pranayama
                     improve lung capacity and oxygen flow.
@@ -116,7 +116,7 @@ export const Asthma_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Immunity & Allergies</h5>
+                  <h2> Immunity & Allergies</h2>
                   <p>
                     Weak immunity increases allergic sensitivity.
                     Strengthening immunity helps manage asthma
@@ -126,7 +126,7 @@ export const Asthma_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Diet & Nutrition</h5>
+                  <h2> Diet & Nutrition</h2>
                   <p>
                     Warm fluids, turmeric, ginger,
                     seasonal fruits, and antioxidant-rich foods
@@ -135,7 +135,7 @@ export const Asthma_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Lifestyle Management</h5>
+                  <h2> Lifestyle Management</h2>
                   <p>
                     Regular exercise, stress control,
                     avoiding cold exposure, and maintaining proper sleep routines
@@ -144,7 +144,7 @@ export const Asthma_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Mental Health & Stress</h5>
+                  <h2> Mental Health & Stress</h2>
                   <p>
                     Stress and anxiety trigger asthma symptoms.
                     Meditation and relaxation therapies
@@ -153,7 +153,7 @@ export const Asthma_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Long-Term Asthma Control</h5>
+                  <h2> Long-Term Asthma Control</h2>
                   <p>
                     With individualized homeopathic treatment,
                     trigger avoidance, dietary discipline,

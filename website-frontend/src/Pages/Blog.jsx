@@ -35,8 +35,35 @@ import imgLeucorrhoeaHero from "../assets/img/blog/leucorrhoea_blog.jpg";
 import imgSciaticaPiriformis from "../assets/img/blog/sciatica_piriformis_relief.jpg";
 import imgSciaticaFlareUps from "../assets/img/blog/sciatica_flareup_prevention.jpg";
 import imgHomeopathySep27 from "../assets/img/blog/homeopathy_care_27_sep.jpg";
+import imgVitiligo from "../assets/img/blog/vitiligo_treatment_blog.jpg";
+import imgInsomnia from "../assets/img/blog/insomnia_sleep_disorders_blog.jpg";
+import imgAutismAdhd from "../assets/img/blog/autism_adhd_children_blog.jpg";
 
 const BLOGS = [
+  {
+    id: 43,
+    title: "Autism & ADHD in Children: Gentle, Supportive & Natural Homeopathic Care",
+    image: imgAutismAdhd,
+    slug: "/news/autism-adhd-children-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Oct 15, 2026",
+  },
+  {
+    id: 42,
+    title: "Insomnia & Sleep Disorders: Restoring Healthy Sleep Naturally with Homeopathy",
+    image: imgInsomnia,
+    slug: "/news/insomnia-sleep-disorders-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Oct 08, 2026",
+  },
+  {
+    id: 41,
+    title: "Vitiligo & Leucoderma: Causes, Repigmentation & Natural Homeopathic Care",
+    image: imgVitiligo,
+    slug: "/news/vitiligo-leucoderma-homeopathic-care",
+    author: "Dr. Kapil Singh",
+    date: "Oct 02, 2026",
+  },
   {
     id: 40,
     title: "Holistic Healing: Natural Homeopathic Care",
@@ -412,6 +439,7 @@ export const Blog = () => {
       />
       <section className="blog mt-5">
         <div className="container">
+          
           <div className="row mb-4">
             {BLOGS.slice(0, visibleCount).map((blog) => (
               <BlogCard key={blog.id} blog={blog} />

@@ -24,7 +24,7 @@ export const SkinDisease_Blog = () => {
             <div class="row d-flex justify-content-center">
               <div class="col-lg-7 text-center">
                 <div class="blog__hero__text">
-                  <h2>Role of Homeopathy in Managing Skin Diseases</h2>
+                  <h1>Role of Homeopathy in Managing Skin Diseases</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Apr 10, 2026</li>
@@ -39,7 +39,7 @@ export const SkinDisease_Blog = () => {
               <div class="blog__details__text">
 
                 <div class="blog__details__text__item">
-                  <h5> What Are Skin Diseases?</h5>
+                  <h2> What Are Skin Diseases?</h2>
                   <p>
                     Skin diseases are conditions that affect the skin’s appearance,
                     texture, or function. They may be acute or chronic
@@ -52,7 +52,7 @@ export const SkinDisease_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Common Causes of Skin Problems</h5>
+                  <h2> Common Causes of Skin Problems</h2>
                   <p>
                     Skin disorders may be caused by allergies,
                     hormonal imbalance, poor immunity,
@@ -64,7 +64,7 @@ export const SkinDisease_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Common Symptoms</h5>
+                  <h2> Common Symptoms</h2>
                   <p>
                     Symptoms may include itching, redness, dryness,
                     scaling, rashes, pimples, pigmentation,
@@ -74,7 +74,7 @@ export const SkinDisease_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Acute vs Chronic Skin Diseases</h5>
+                  <h2> Acute vs Chronic Skin Diseases</h2>
                   <p>
                     Acute skin conditions develop suddenly
                     and may resolve quickly,
@@ -84,7 +84,7 @@ export const SkinDisease_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> How Homeopathy Helps</h5>
+                  <h2> How Homeopathy Helps</h2>
                   <p>
                     Homeopathy treats skin diseases
                     by correcting internal imbalances,
@@ -96,7 +96,7 @@ export const SkinDisease_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Individualized Treatment Approach</h5>
+                  <h2> Individualized Treatment Approach</h2>
                   <p>
                     Homeopathic medicines are prescribed
                     after evaluating physical symptoms,
@@ -111,7 +111,7 @@ export const SkinDisease_Blog = () => {
                 <BlogMidArticleCTA topic="Skin Diseases & Allergies" />
 
                 <div class="blog__details__text__item">
-                  <h5> Common Skin Conditions Treated</h5>
+                  <h2> Common Skin Conditions Treated</h2>
                   <p>
                     Homeopathy effectively manages
                     acne, eczema, pigmentation,
@@ -122,7 +122,7 @@ export const SkinDisease_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Role of Immunity</h5>
+                  <h2> Role of Immunity</h2>
                   <p>
                     Weak immunity leads to frequent flare-ups.
                     Strengthening immunity helps control
@@ -132,7 +132,7 @@ export const SkinDisease_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Diet & Skin Health</h5>
+                  <h2> Diet & Skin Health</h2>
                   <p>
                     A balanced diet, proper hydration,
                     and avoiding junk food
@@ -143,7 +143,7 @@ export const SkinDisease_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Lifestyle & Hygiene</h5>
+                  <h2> Lifestyle & Hygiene</h2>
                   <p>
                     Adequate sleep, stress management,
                     gentle skin care,
@@ -155,7 +155,7 @@ export const SkinDisease_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Stress and Skin Disorders</h5>
+                  <h2> Stress and Skin Disorders</h2>
                   <p>
                     Stress aggravates skin conditions
                     by disturbing hormonal and immune balance.
@@ -165,7 +165,7 @@ export const SkinDisease_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Long-Term Skin Disease Management</h5>
+                  <h2> Long-Term Skin Disease Management</h2>
                   <p>
                     With individualized homeopathic treatment,
                     dietary discipline,

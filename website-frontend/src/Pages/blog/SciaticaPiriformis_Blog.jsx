@@ -49,7 +49,7 @@ export const SciaticaPiriformis_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-8 text-center">
                 <div className="blog__hero__text">
-                  <h2>Sciatica vs Piriformis Syndrome: Key Differences & Natural Relief</h2>
+                  <h1>Sciatica vs Piriformis Syndrome: Key Differences & Natural Relief</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Sep 08, 2026</li>
@@ -63,7 +63,7 @@ export const SciaticaPiriformis_Blog = () => {
             <div className="col-lg-8">
               <div className="blog__details__text">
                 <div className="blog__details__text__item">
-                  <h5>Understanding the Confusion: Sciatica or Piriformis Syndrome?</h5>
+                  <h2>Understanding the Confusion: Sciatica or Piriformis Syndrome?</h2>
                   <p>
                     Persistent shooting pain traveling down your lower back, buttock, and leg is one of the most debilitating sensations one can endure. While most people instinctively refer to this as <b>Sciatica</b>, a substantial percentage of sufferers are actually experiencing <b>Piriformis Syndrome</b> (sometimes called "pseudo-sciatica").
                   </p>
@@ -77,7 +77,7 @@ export const SciaticaPiriformis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Anatomical Differences: Where Does the Pinch Occur?</h5>
+                  <h2>Anatomical Differences: Where Does the Pinch Occur?</h2>
                   <p>
                     The distinction lies in <i>where</i> the sciatic nerve is being compressed:
                   </p>
@@ -96,7 +96,7 @@ export const SciaticaPiriformis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Symptom Comparison: How to Tell Them Apart</h5>
+                  <h2>Symptom Comparison: How to Tell Them Apart</h2>
                   <p>
                     While both conditions produce burning, electrical, or tingling pain down the posterior leg, key differences often distinguish them:
                   </p>
@@ -113,7 +113,7 @@ export const SciaticaPiriformis_Blog = () => {
                 <BlogMidArticleCTA topic="Sciatica & Piriformis Syndrome" />
 
                 <div className="blog__details__text__item">
-                  <h5>Why Conventional Painkillers Fall Short</h5>
+                  <h2>Why Conventional Painkillers Fall Short</h2>
                   <p>
                     Many patients rely heavily on NSAIDs, muscle relaxants, or steroid injections. While these medications may temporarily numb local sensations, they fail to resolve underlying disc degeneration, chronic spasms, or systemic inflammation. Furthermore, long-term analgesic use can cause gastrointestinal irritation and kidney stress.
                   </p>
@@ -123,7 +123,7 @@ export const SciaticaPiriformis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Homeopathic Remedies for Nerve & Muscle Harmony</h5>
+                  <h2>Homeopathic Remedies for Nerve & Muscle Harmony</h2>
                   <p>
                     In homeopathic medicine, remedies are selected based on precise modalities—what makes the pain better or worse, the direction of radiation, and overall constitution:
                   </p>
@@ -141,7 +141,7 @@ export const SciaticaPiriformis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Practical Tips for Daily Relief</h5>
+                  <h2>Practical Tips for Daily Relief</h2>
                   <p>
                     Alongside customized homeopathic remedies, simple lifestyle habits speed up recovery:
                   </p>
@@ -154,7 +154,7 @@ export const SciaticaPiriformis_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Comprehensive Consultation at Kanishk Homeopathy</h5>
+                  <h2>Comprehensive Consultation at Kanishk Homeopathy</h2>
                   <p>
                     Accurate differential diagnosis makes all the difference between temporary symptom masking and lasting recovery. At Kanishk Homeopathy in Greater Noida, <b>Dr. Kapil Singh</b> provides individualized clinical evaluations and tailored treatment protocols to restore natural pain-free mobility.
                   </p>

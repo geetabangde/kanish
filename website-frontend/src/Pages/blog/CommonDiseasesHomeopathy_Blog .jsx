@@ -25,7 +25,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Understanding Common Diseases Treated in Homeopathy</h2>
+                  <h1>Understanding Common Diseases Treated in Homeopathy</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Apr 15, 2026</li>
@@ -40,7 +40,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> What Is Homeopathy?</h5>
+                  <h2> What Is Homeopathy?</h2>
                   <p>
                     Homeopathy is a holistic system of medicine that treats
                     diseases by stimulating the body’s natural healing ability.
@@ -50,7 +50,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Acute and Chronic Diseases</h5>
+                  <h2> Acute and Chronic Diseases</h2>
                   <p>
                     Acute diseases develop suddenly and last for a short period,
                     while chronic diseases progress slowly and tend to recur.
@@ -60,7 +60,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Skin Disorders</h5>
+                  <h2> Skin Disorders</h2>
                   <p>
                     Chronic skin problems such as eczema, urticaria, and acne
                     indicate internal disturbances. Conditions like{" "}
@@ -76,7 +76,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Respiratory Diseases</h5>
+                  <h2> Respiratory Diseases</h2>
                   <p>
                     Allergic and respiratory disorders are commonly treated with
                     homeopathy. Conditions such as{" "}
@@ -92,7 +92,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Digestive Disorders</h5>
+                  <h2> Digestive Disorders</h2>
                   <p>
                     Digestive health plays a major role in overall wellness.
                     Problems like{" "}
@@ -111,7 +111,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
                 <BlogMidArticleCTA topic="Chronic Health Diseases" />
 
                 <div className="blog__details__text__item">
-                  <h5> Joint & Spine Problems</h5>
+                  <h2> Joint & Spine Problems</h2>
                   <p>
                     Chronic pain conditions such as{" "}
                     <Link to="/treatment/joint-pain-arthritis-homeopathy/">
@@ -132,7 +132,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Neurological Conditions</h5>
+                  <h2> Neurological Conditions</h2>
                   <p>
                     Nerve-related disorders such as{" "}
                     <Link to="/treatment/vertigo">
@@ -148,7 +148,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Lifestyle Disorders</h5>
+                  <h2> Lifestyle Disorders</h2>
                   <p>
                     Stress, irregular routines, and unhealthy habits contribute
                     to many chronic conditions. Homeopathy effectively manages{" "}
@@ -160,7 +160,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Child Health Problems</h5>
+                  <h2> Child Health Problems</h2>
                   <p>
                     Recurrent infections, allergies, and developmental concerns
                     in children are gently treated through{" "}
@@ -172,7 +172,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Role of Immunity</h5>
+                  <h2> Role of Immunity</h2>
                   <p>
                     Weak immunity is the root cause of frequent illness.
                     Homeopathic medicines strengthen immune response and help
@@ -181,7 +181,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Disease Management</h5>
+                  <h2> Long-Term Disease Management</h2>
                   <p>
                     With personalized treatment, lifestyle correction, and
                     dietary guidance, homeopathy offers safe and long-lasting

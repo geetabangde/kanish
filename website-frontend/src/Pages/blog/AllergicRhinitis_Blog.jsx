@@ -65,7 +65,7 @@ export const AllergicRhinitis_Blog = () => {
             <div class="row d-flex justify-content-center">
               <div class="col-lg-7 text-center">
                 <div class="blog__hero__text">
-                  <h2>Allergic Rhinitis: Causes, Symptoms & Natural Relief</h2>
+                  <h1>Allergic Rhinitis: Causes, Symptoms & Natural Relief</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Nov 08, 2025</li>
@@ -80,7 +80,7 @@ export const AllergicRhinitis_Blog = () => {
               <div class="blog__details__text">
 
                 <div class="blog__details__text__item">
-                  <h5> What is Allergic Rhinitis?</h5>
+                  <h2> What is Allergic Rhinitis?</h2>
                   <p>
                     Allergic rhinitis is an inflammatory condition of the nasal passages triggered by allergens
                     such as pollen, dust, pet hair, or mold. It is commonly associated with respiratory allergies like{" "}
@@ -91,7 +91,7 @@ export const AllergicRhinitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Main Causes</h5>
+                  <h2> Main Causes</h2>
                   <p>
                     Common triggers include dust mites, pollen, seasonal weather changes, air pollution,
                     strong odors, smoke, and pet dander. Chronic sinus problems such as{" "}
@@ -100,7 +100,7 @@ export const AllergicRhinitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Recognizing Symptoms</h5>
+                  <h2> Recognizing Symptoms</h2>
                   <p>
                     Frequent sneezing, runny or blocked nose, itching in the nose or throat,
                     watery eyes, and fatigue are common symptoms.
@@ -111,7 +111,7 @@ export const AllergicRhinitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Homeopathic Remedies</h5>
+                  <h2> Homeopathic Remedies</h2>
                   <p>
                     Homeopathy works by regulating immune sensitivity and reducing nasal inflammation.
                     Remedies such as <i>Allium Cepa</i>, <i>Arsenicum Album</i>, and <i>Sabadilla</i>
@@ -122,7 +122,7 @@ export const AllergicRhinitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Allergen Avoidance</h5>
+                  <h2> Allergen Avoidance</h2>
                   <p>
                     Keeping the living space clean, washing bedding regularly,
                     using air purifiers, and avoiding smoke exposure
@@ -131,7 +131,7 @@ export const AllergicRhinitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Steam Inhalation</h5>
+                  <h2> Steam Inhalation</h2>
                   <p>
                     Steam inhalation helps open blocked nasal passages and soothes irritation.
                     It is particularly beneficial for individuals dealing with{" "}
@@ -143,7 +143,7 @@ export const AllergicRhinitis_Blog = () => {
                 <BlogMidArticleCTA topic="Allergic Rhinitis" />
 
                 <div class="blog__details__text__item">
-                  <h5> Strengthening Immunity</h5>
+                  <h2> Strengthening Immunity</h2>
                   <p>
                     Improving immune strength reduces hypersensitivity to allergens.
                     A balanced immune system also helps manage digestive sensitivities such as{" "}
@@ -152,7 +152,7 @@ export const AllergicRhinitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Hydration</h5>
+                  <h2> Hydration</h2>
                   <p>
                     Adequate water intake helps thin nasal secretions,
                     keeps nasal passages moist, and reduces dryness caused by allergens.
@@ -160,7 +160,7 @@ export const AllergicRhinitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Healthy Diet</h5>
+                  <h2> Healthy Diet</h2>
                   <p>
                     Consuming anti-inflammatory foods like fruits, vegetables,
                     turmeric, ginger, and nuts supports respiratory health
@@ -169,7 +169,7 @@ export const AllergicRhinitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Avoiding Pollutants</h5>
+                  <h2> Avoiding Pollutants</h2>
                   <p>
                     Vehicle smoke, industrial pollution, and chemical fumes
                     can worsen allergic rhinitis.
@@ -178,7 +178,7 @@ export const AllergicRhinitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Stress Regulation</h5>
+                  <h2> Stress Regulation</h2>
                   <p>
                     Stress weakens immunity and intensifies allergic reactions.
                     Relaxation techniques, meditation, and adequate sleep
@@ -187,7 +187,7 @@ export const AllergicRhinitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Long-Term Relief</h5>
+                  <h2> Long-Term Relief</h2>
                   <p>
                     With consistent homeopathic treatment, lifestyle modifications,
                     allergen avoidance, and immune strengthening,

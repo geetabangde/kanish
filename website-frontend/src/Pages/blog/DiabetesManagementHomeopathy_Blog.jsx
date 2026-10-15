@@ -24,7 +24,7 @@ export const DiabetesManagementHomeopathy_Blog = () => {
                         <div className="row d-flex justify-content-center">
                             <div className="col-lg-7 text-center">
                                 <div className="blog__hero__text">
-                                    <h2>Can Homeopathy Help Manage Diabetes Naturally?</h2>
+                                    <h1>Can Homeopathy Help Manage Diabetes Naturally?</h1>
                                     <ul>
                                         <li>Dr. Kapil Singh</li>
                                         <li>Jul 08, 2026</li>
@@ -40,7 +40,7 @@ export const DiabetesManagementHomeopathy_Blog = () => {
                             <div className="blog__details__text">
 
                                 <div className="blog__details__text__item">
-                                    <h5>The Growing Concern of Diabetes</h5>
+                                    <h2>The Growing Concern of Diabetes</h2>
                                     <p>
                                         Diabetes mellitus has become a global epidemic, deeply intertwined with modern lifestyle changes. It is a chronic condition that occurs either when the pancreas does not produce enough insulin or when the body cannot effectively use the insulin it produces. This results in elevated blood glucose levels, which over time can lead to serious damage to the heart, blood vessels, eyes, kidneys, and nerves.
                                     </p>
@@ -50,7 +50,7 @@ export const DiabetesManagementHomeopathy_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Can Homeopathy Cure Diabetes?</h5>
+                                    <h2>Can Homeopathy Cure Diabetes?</h2>
                                     <p>
                                         It is important to set realistic expectations. Type 1 diabetes, where insulin-producing beta cells in the pancreas are destroyed, requires insulin replacement, and homeopathy can only play a supportive role in managing complications. However, for Type 2 diabetes, which is primarily a lifestyle disorder, homeopathy offers significant benefits.
                                     </p>
@@ -60,7 +60,7 @@ export const DiabetesManagementHomeopathy_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>How Homeopathy Approaches Diabetes Management</h5>
+                                    <h2>How Homeopathy Approaches Diabetes Management</h2>
                                     <p>
                                         Homeopathic remedies act gently to stimulate the body's self-healing mechanism. Some of the ways homeopathy helps in managing diabetes include:
                                     </p>
@@ -76,7 +76,7 @@ export const DiabetesManagementHomeopathy_Blog = () => {
                 <BlogMidArticleCTA topic="Diabetes Management" />
 
                 <div className="blog__details__text__item">
-                                    <h5>Common Homeopathic Remedies for Diabetes Management</h5>
+                                    <h2>Common Homeopathic Remedies for Diabetes Management</h2>
                                     <p>
                                         Some frequently prescribed medicines (which should only be taken under professional guidance) include:
                                     </p>
@@ -89,7 +89,7 @@ export const DiabetesManagementHomeopathy_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>The Role of Diet and Lifestyle</h5>
+                                    <h2>The Role of Diet and Lifestyle</h2>
                                     <p>
                                         No treatment for diabetes can be successful without strict dietary and lifestyle modifications. Homeopathy works best when complemented with a healthy routine.
                                     </p>
@@ -101,7 +101,7 @@ export const DiabetesManagementHomeopathy_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Why Choose Us in Greater Noida?</h5>
+                                    <h2>Why Choose Us in Greater Noida?</h2>
                                     <p>
                                         At Kanishk Homeopathy in Greater Noida, we believe in a comprehensive approach. We analyze your complete health profile, understand your lifestyle triggers, and prescribe constitutional homeopathic medicines tailored for you. We also guide you on the necessary dietary changes to help you manage your diabetes effectively.
                                     </p>
@@ -111,7 +111,7 @@ export const DiabetesManagementHomeopathy_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Conclusion</h5>
+                                    <h2>Conclusion</h2>
                                     <p>
                                         Managing diabetes naturally requires commitment, discipline, and the right medical support. Homeopathy offers a gentle, side-effect-free path to better metabolic health and a reduced risk of long-term complications. If you are seeking reliable <strong>homeopathic treatment for diabetes in Greater Noida</strong>, consult us to begin your journey towards a balanced and healthier life.
                                     </p>

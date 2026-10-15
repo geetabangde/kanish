@@ -23,7 +23,7 @@ export const AllergicBronchitis_Blog = () => {
             <div class="row d-flex justify-content-center">
               <div class="col-lg-7 text-center">
                 <div class="blog__hero__text">
-                  <h2>Allergic Bronchitis: Causes, Symptoms & Natural Management</h2>
+                  <h1>Allergic Bronchitis: Causes, Symptoms & Natural Management</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Dec 12, 2025</li>
@@ -38,7 +38,7 @@ export const AllergicBronchitis_Blog = () => {
               <div class="blog__details__text">
 
                 <div class="blog__details__text__item">
-                  <h5> What is Allergic Bronchitis?</h5>
+                  <h2> What is Allergic Bronchitis?</h2>
                   <p>
                     Allergic bronchitis is a condition in which the bronchial tubes become inflamed due to allergens
                     such as dust, pollen, smoke, or pollution. It is often associated with respiratory allergies like{" "}
@@ -49,7 +49,7 @@ export const AllergicBronchitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Main Causes</h5>
+                  <h2> Main Causes</h2>
                   <p>
                     Common triggers include dust mites, air pollution, cold weather, smoke, pet dander, and chemical fumes.
                     Recurrent sinus issues such as{" "}
@@ -59,7 +59,7 @@ export const AllergicBronchitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Common Symptoms</h5>
+                  <h2> Common Symptoms</h2>
                   <p>
                     Symptoms include persistent dry cough, wheezing, chest tightness, breathlessness, and fatigue.
                     These symptoms often intensify at night, during seasonal changes, or with exposure to allergens.
@@ -67,7 +67,7 @@ export const AllergicBronchitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Difference from Asthma</h5>
+                  <h2> Difference from Asthma</h2>
                   <p>
                     Unlike asthma, allergic bronchitis usually does not cause permanent airway narrowing.
                     However, untreated cases may gradually increase airway sensitivity,
@@ -76,7 +76,7 @@ export const AllergicBronchitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Homeopathic Treatment</h5>
+                  <h2> Homeopathic Treatment</h2>
                   <p>
                     Homeopathy focuses on reducing allergic inflammation and strengthening respiratory immunity.
                     Remedies such as <i>Arsenicum Album</i>, <i>Phosphorus</i>, and <i>Antimonium Tartaricum</i>
@@ -87,7 +87,7 @@ export const AllergicBronchitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Avoiding Triggers</h5>
+                  <h2> Avoiding Triggers</h2>
                   <p>
                     Maintaining a clean, dust-free environment, avoiding smoke exposure,
                     and wearing masks in polluted areas significantly helps reduce bronchial irritation
@@ -99,7 +99,7 @@ export const AllergicBronchitis_Blog = () => {
                 <BlogMidArticleCTA topic="Allergic Bronchitis" />
 
                 <div class="blog__details__text__item">
-                  <h5> Steam & Breathing Exercises</h5>
+                  <h2> Steam & Breathing Exercises</h2>
                   <p>
                     Steam inhalation helps loosen mucus and soothe inflamed airways.
                     Breathing exercises and pranayama improve lung capacity and are also helpful
@@ -109,7 +109,7 @@ export const AllergicBronchitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Role of Immunity</h5>
+                  <h2> Role of Immunity</h2>
                   <p>
                     Weak immunity increases allergic sensitivity.
                     Strengthening immunity through natural therapies helps manage multiple allergic disorders,
@@ -119,7 +119,7 @@ export const AllergicBronchitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Diet & Nutrition</h5>
+                  <h2> Diet & Nutrition</h2>
                   <p>
                     A diet rich in antioxidants, warm fluids, turmeric, ginger, and seasonal fruits
                     supports lung health and reduces chronic inflammation naturally.
@@ -127,7 +127,7 @@ export const AllergicBronchitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Lifestyle Modifications</h5>
+                  <h2> Lifestyle Modifications</h2>
                   <p>
                     Regular physical activity, avoiding cold exposure, stress management,
                     and proper sleep routines help prevent frequent bronchial flare-ups.
@@ -135,7 +135,7 @@ export const AllergicBronchitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Stress & Mental Health</h5>
+                  <h2> Stress & Mental Health</h2>
                   <p>
                     Chronic stress weakens the immune system and worsens allergic reactions.
                     Meditation, mindfulness, and relaxation therapies support faster recovery
@@ -144,7 +144,7 @@ export const AllergicBronchitis_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5> Long-Term Relief</h5>
+                  <h2> Long-Term Relief</h2>
                   <p>
                     With proper homeopathic treatment, allergen control, healthy diet,
                     and immunity strengthening, allergic bronchitis can be effectively managed.

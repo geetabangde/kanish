@@ -19,7 +19,8 @@ const PaymentSuccess = () => {
       <SEO
         title="Payment Successful | Kanishk Homeopathy"
         description="Your payment has been received successfully at Kanishk Homeopathy."
-        canonical="https://www.kanishkhomeopathy.com/payment-success"
+        canonical="https://kanishkhomeopathy.com/payment-success"
+        noindex={true}
       />
 
       <section className="spad" style={{ minHeight: "60vh", display: "flex", alignItems: "center" }}>
@@ -34,7 +35,7 @@ const PaymentSuccess = () => {
                 </svg>
               </div>
 
-              <h2 style={{ color: "#258D78", marginBottom: "15px" }}>Thank You!</h2>
+              <h1 style={{ color: "#258D78", marginBottom: "15px" }}>Payment Successful</h1>
               <p style={{ fontSize: "17px", color: "#555", marginBottom: "10px" }}>
                 We have received your payment.
               </p>

@@ -24,9 +24,9 @@ export const SciaticaYoungAdults_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>
+                  <h1>
                     Sciatica in Young Adults: Why It’s Increasing & How to Prevent It
-                  </h2>
+                  </h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Fab 10, 2026</li>
@@ -41,7 +41,7 @@ export const SciaticaYoungAdults_Blog = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> What is Sciatica?</h5>
+                  <h2> What is Sciatica?</h2>
                   <p>
                     Sciatica is a condition caused by irritation or compression of the sciatic nerve,
                     leading to pain that radiates from the lower back to the hip, thigh, and leg.
@@ -51,7 +51,7 @@ export const SciaticaYoungAdults_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Why Sciatica Is Increasing in Young Adults</h5>
+                  <h2> Why Sciatica Is Increasing in Young Adults</h2>
                   <p>
                     Poor posture, prolonged sitting, excessive mobile and laptop usage,
                     lack of physical activity, and work-from-home lifestyles
@@ -60,7 +60,7 @@ export const SciaticaYoungAdults_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Role of Spine & Posture</h5>
+                  <h2> Role of Spine & Posture</h2>
                   <p>
                     Improper sitting posture and weak spinal muscles put excess pressure
                     on the lower spine. Conditions like{" "}
@@ -72,7 +72,7 @@ export const SciaticaYoungAdults_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Early Warning Symptoms</h5>
+                  <h2> Early Warning Symptoms</h2>
                   <p>
                     Mild lower back pain, tingling in the leg, numbness,
                     pain while sitting, or discomfort during walking
@@ -81,7 +81,7 @@ export const SciaticaYoungAdults_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Sciatica vs Muscle Pain</h5>
+                  <h2> Sciatica vs Muscle Pain</h2>
                   <p>
                     Muscle pain usually remains localized,
                     whereas sciatica pain travels along the nerve path.
@@ -90,7 +90,7 @@ export const SciaticaYoungAdults_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Lifestyle Factors That Trigger Sciatica</h5>
+                  <h2> Lifestyle Factors That Trigger Sciatica</h2>
                   <p>
                     Long sitting hours, improper gym workouts,
                     heavy lifting without posture awareness,
@@ -104,7 +104,7 @@ export const SciaticaYoungAdults_Blog = () => {
                 <BlogMidArticleCTA topic="Sciatica in Young Adults" />
 
                 <div className="blog__details__text__item">
-                  <h5> Homeopathic Management</h5>
+                  <h2> Homeopathic Management</h2>
                   <p>
                     Homeopathy treats sciatica by addressing nerve inflammation,
                     muscle tension, and underlying causes.
@@ -114,7 +114,7 @@ export const SciaticaYoungAdults_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Importance of Physical Activity</h5>
+                  <h2> Importance of Physical Activity</h2>
                   <p>
                     Gentle stretching, walking, yoga, and core strengthening
                     reduce nerve pressure and prevent recurrence.
@@ -124,7 +124,7 @@ export const SciaticaYoungAdults_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Diet & Inflammation Control</h5>
+                  <h2> Diet & Inflammation Control</h2>
                   <p>
                     Anti-inflammatory foods, adequate hydration,
                     and avoiding junk food help control nerve inflammation
@@ -133,7 +133,7 @@ export const SciaticaYoungAdults_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Stress & Mental Health Connection</h5>
+                  <h2> Stress & Mental Health Connection</h2>
                   <p>
                     Chronic stress increases muscle tightness and pain sensitivity.
                     Mindfulness, meditation, and proper sleep play a crucial role
@@ -142,7 +142,7 @@ export const SciaticaYoungAdults_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> How to Prevent Sciatica Early</h5>
+                  <h2> How to Prevent Sciatica Early</h2>
                   <p>
                     Maintaining correct posture, regular movement breaks,
                     strengthening exercises, and early homeopathic intervention
@@ -151,7 +151,7 @@ export const SciaticaYoungAdults_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Relief & Prevention</h5>
+                  <h2> Long-Term Relief & Prevention</h2>
                   <p>
                     With timely care, lifestyle correction,
                     and individualized homeopathic treatment,

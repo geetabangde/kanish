@@ -29,6 +29,7 @@ const AppointmentHeader = () => {
     minHeight: "280px",
   }}
 >
+  <h1 className="visually-hidden">Kanishk Homeopathy Clinic - Expert Homeopathic Treatment in Greater Noida West</h1>
 </section>
 
 

@@ -24,7 +24,7 @@ export const Gastritis_Blog_New = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Gastritis: Finding Natural Relief with Homeopathy</h2>
+                  <h1>Gastritis: Finding Natural Relief with Homeopathy</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Aug 15, 2026</li>
@@ -39,14 +39,14 @@ export const Gastritis_Blog_New = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> What is Gastritis?</h5>
+                  <h2> What is Gastritis?</h2>
                   <p>
                     Gastritis refers to the inflammation, irritation, or erosion of the stomach lining. It can occur suddenly as acute gastritis, or develop slowly over time as chronic gastritis. While often dismissed as simple "acidity" or indigestion, prolonged gastritis can lead to severe complications such as stomach ulcers, bleeding, or an increased risk of stomach cancer if left untreated.
                   </p>
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Primary Causes and Risk Factors</h5>
+                  <h2> Primary Causes and Risk Factors</h2>
                   <p>
                     The stomach lining is protected by a mucosal barrier. When this barrier is weakened, digestive juices can damage and inflame the stomach wall. The most common causes include:
                     <br/><br/>
@@ -61,21 +61,21 @@ export const Gastritis_Blog_New = () => {
                 <BlogMidArticleCTA topic="Gastritis & Acid Reflux" />
 
                 <div className="blog__details__text__item">
-                  <h5> Signs and Symptoms</h5>
+                  <h2> Signs and Symptoms</h2>
                   <p>
                     Common symptoms include a gnawing or burning ache in the upper abdomen (which may worsen or improve with eating), nausea, vomiting, a feeling of abnormal fullness after meals, bloating, and frequent belching. In severe cases, it can cause black, tarry stools or vomiting blood, which requires immediate medical attention.
                   </p>
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Homeopathic Approach to Gastritis</h5>
+                  <h2> Homeopathic Approach to Gastritis</h2>
                   <p>
                     Homeopathy treats gastritis at the root rather than temporarily neutralizing stomach acid with antacids. Medicines like <i>Nux Vomica</i>, <i>Pulsatilla</i>, <i>Arsenicum Album</i>, and <i>Robinia</i> are selected based on whether symptoms are triggered by stress, dietary indiscretions, or specific food types. Homeopathy reduces inflammation naturally, strengthens the mucosal lining, and regulates healthy acid production without causing dependency.
                   </p>
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Dietary and Lifestyle Recommendations</h5>
+                  <h2> Dietary and Lifestyle Recommendations</h2>
                   <p>
                     A critical part of recovery is dietary modification. Eat smaller, more frequent meals rather than heavy portions. Avoid known irritants such as caffeine, alcohol, spicy curries, and processed foods. Incorporating cooling, easily digestible foods like plain yogurt, oatmeal, bananas, and coconut water can soothe an irritated stomach. Managing stress through relaxation techniques also plays a massive role in improving gut health, as the stomach is highly sensitive to emotional anxiety.
                   </p>

@@ -1,5 +1,4 @@
-// App.jsx
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
 import { lazy, Suspense } from "react";
 
 // ─── Eagerly loaded
@@ -70,6 +69,10 @@ const Leucorrhoea_Blog_New = lazy(() => import("./Pages/blog/Leucorrhoea_Blog_Ne
 const SciaticaPiriformis_Blog = lazy(() => import("./Pages/blog/SciaticaPiriformis_Blog.jsx").then(m => ({ default: m.SciaticaPiriformis_Blog })));
 const SciaticaFlareUps_Blog = lazy(() => import("./Pages/blog/SciaticaFlareUps_Blog.jsx").then(m => ({ default: m.SciaticaFlareUps_Blog })));
 const HolisticHealing_Blog = lazy(() => import("./Pages/blog/HolisticHealing_Blog.jsx").then(m => ({ default: m.HolisticHealing_Blog })));
+const Vitiligo_Blog_New = lazy(() => import("./Pages/blog/Vitiligo_Blog_New.jsx").then(m => ({ default: m.Vitiligo_Blog_New })));
+const Insomnia_Blog_New = lazy(() => import("./Pages/blog/Insomnia_Blog_New.jsx").then(m => ({ default: m.Insomnia_Blog_New })));
+const AutismAdhd_Blog_New = lazy(() => import("./Pages/blog/AutismAdhd_Blog_New.jsx").then(m => ({ default: m.AutismAdhd_Blog_New })));
+
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
 const GlutenIntolerancePage = lazy(() => import("./Pages/treatment/GlutenIntolerancePage.jsx").then(m => ({ default: m.GlutenIntolerancePage })));
@@ -143,8 +146,7 @@ function App() {
               <Route path="/news" element={<Blog />} />
               <Route path="/gallery" element={<GalleryPage />} />
               <Route path="/youtube" element={<YoutubePage />} />
-              <Route path="natural-ibs-treatment" element={<Natural_IBS_Treatment />} />
-
+              <Route path="/natural-ibs-treatment" element={<Natural_IBS_Treatment />} />
 
               {/* Blog */}
               <Route path="/news/glutenintolerance" element={<Gluten_Intolerance_Blog />} />
@@ -173,7 +175,7 @@ function App() {
               <Route path="/news/natural-ways-to-dissolve-kidney-stones" element={<KidneyStones_Blog />} />
               <Route path="/news/homeopathy-for-anxiety-stress-relief" element={<Anxiety_Blog />} />
               <Route path="/news/migraine-homeopathic-treatment" element={<Migraine_Blog />} />
-              <Route path="news/natural-healing" element={<Blog2 />} />
+              <Route path="/news/natural-healing" element={<Blog2 />} />
               <Route path="/blog/respiratory-diseases-homeopathy" element={<RespiratoryDiseases_Blog />} />
               <Route path="/blog/womens-health-homeopathy" element={<WomensHealth_Blog />} />
               <Route path="/news/homeopathy-vs-allopathy-kidneystone" element={<HomeopathyVsAllopathyKidneyStones_Blog />} />
@@ -188,68 +190,125 @@ function App() {
               <Route path="/news/sciatica-vs-piriformis-syndrome" element={<SciaticaPiriformis_Blog />} />
               <Route path="/news/sciatica-flare-ups-prevention" element={<SciaticaFlareUps_Blog />} />
               <Route path="/news/holistic-healing-homeopathic-care" element={<HolisticHealing_Blog />} />
+              <Route path="/news/vitiligo-leucoderma-homeopathic-care" element={<Vitiligo_Blog_New />} />
+              <Route path="/news/insomnia-sleep-disorders-homeopathy" element={<Insomnia_Blog_New />} />
+              <Route path="/news/autism-adhd-children-homeopathy" element={<AutismAdhd_Blog_New />} />
 
-              {/* Treatment */}
+              {/* Treatment Pages */}
               <Route path="/treatment/gluten-intolerance" element={<GlutenIntolerancePage />} />
               <Route path="/treatment/allergic-rhinitis-dust-allergy/" element={<AllergicRhinitisPage />} />
+              <Route path="/treatment/allergic-rhinitis-dust-allergy" element={<AllergicRhinitisPage />} />
               <Route path="/treatment/lumbar-spondylosis" element={<LumbarSpondylosisPage />} />
               <Route path="/treatment/chronic-urticaria" element={<ChronicUrticariaPage />} />
               <Route path="/treatment/cervical-spondylosis-neck-pain/" element={<CervicalSpondylosisPage />} />
+              <Route path="/treatment/cervical-spondylosis-neck-pain" element={<CervicalSpondylosisPage />} />
               <Route path="/treatment/vertigo" element={<VertigoPage />} />
               <Route path="/treatment/fistula-in-ano" element={<PilesFistulaPage />} />
               <Route path="/treatment/acne-rosacea" element={<AcneRosaceaPage />} />
               <Route path="/treatment/tarsal-tumour" element={<TarsalTumourPage />} />
               <Route path="/treatment/ibs-irritable-bowel-syndrome-cure/" element={<IBSPage />} />
+              <Route path="/treatment/ibs-irritable-bowel-syndrome-cure" element={<IBSPage />} />
               <Route path="/treatment/intestinal-obstruction" element={<IntestinalObstructionPage />} />
               <Route path="/treatment/allergic-bronchitis" element={<AllergicBronchitisPage />} />
               <Route path="/treatment/pediatric-homeopathy-child-healthcare/" element={<ChildHealthcareProblemsPage />} />
+              <Route path="/treatment/pediatric-homeopathy-child-healthcare" element={<ChildHealthcareProblemsPage />} />
               <Route path="/treatment/lifestyle-disorders-diabetes-hypertension/" element={<LifestyleDisordersPage />} />
+              <Route path="/treatment/lifestyle-disorders-diabetes-hypertension" element={<LifestyleDisordersPage />} />
               <Route path="/treatment/trigeminal-neuralgia-nerve-pain/" element={<TrigeminalNeuralgiaPage />} />
+              <Route path="/treatment/trigeminal-neuralgia-nerve-pain" element={<TrigeminalNeuralgiaPage />} />
               <Route path="/treatment/joint-pain-arthritis-homeopathy/" element={<JointPainsPage />} />
+              <Route path="/treatment/joint-pain-arthritis-homeopathy" element={<JointPainsPage />} />
               <Route path="/treatment/chronic-sinusitis-relief-homeopathy/" element={<SinusitisPage />} />
+              <Route path="/treatment/chronic-sinusitis-relief-homeopathy" element={<SinusitisPage />} />
               <Route path="/treatment/adenoid-hypertrophy-children-homeopathy/" element={<AdenoidHypertrophyPage />} />
+              <Route path="/treatment/adenoid-hypertrophy-children-homeopathy" element={<AdenoidHypertrophyPage />} />
               <Route path="/treatment/slip-disc-recovery-without-surgery/" element={<SlipDiscPage />} />
+              <Route path="/treatment/slip-disc-recovery-without-surgery" element={<SlipDiscPage />} />
               <Route path="/treatment/homeopathy-kidney-stone-removal/" element={<KidneyStonePage />} />
+              <Route path="/treatment/homeopathy-kidney-stone-removal" element={<KidneyStonePage />} />
               <Route path="/treatment/gallbladder-stone-homeopathy/" element={<GallStonePage />} />
+              <Route path="/treatment/gallbladder-stone-homeopathy" element={<GallStonePage />} />
               <Route path="/treatment/asthma-management-homeopathy/" element={<AsthmaPage />} />
+              <Route path="/treatment/asthma-management-homeopathy" element={<AsthmaPage />} />
               <Route path="/treatment/skin-diseases-psoriasis-eczema/" element={<SkinComplaintsPage />} />
+              <Route path="/treatment/skin-diseases-psoriasis-eczema" element={<SkinComplaintsPage />} />
               <Route path="/treatment/sciatica-pain-relief-greater-noida" element={<SciaticaPage />} />
               <Route path="/treatment/pcos-treatment-homeopathy/" element={<PcosPcodTreatmentPage />} />
+              <Route path="/treatment/pcos-treatment-homeopathy" element={<PcosPcodTreatmentPage />} />
               <Route path="/treatment/hair-fall-treatment-homeopathy/" element={<HairFallTreatmentPage />} />
+              <Route path="/treatment/hair-fall-treatment-homeopathy" element={<HairFallTreatmentPage />} />
               <Route path="/treatment/thyroid-disorder-homeopathy/" element={<ThyroidDisorderPage />} />
+              <Route path="/treatment/thyroid-disorder-homeopathy" element={<ThyroidDisorderPage />} />
               <Route path="/treatment/migraine-headache-homeopathy/" element={<MigraineHeadachePage />} />
+              <Route path="/treatment/migraine-headache-homeopathy" element={<MigraineHeadachePage />} />
               <Route path="/treatment/leucorrhoea-homeopathy/" element={<LeucorrhoeaTreatmentPage />} />
+              <Route path="/treatment/leucorrhoea-homeopathy" element={<LeucorrhoeaTreatmentPage />} />
               <Route path="/treatment/eczema-atopic-dermatitis/" element={<EczemaTreatmentPage />} />
+              <Route path="/treatment/eczema-atopic-dermatitis" element={<EczemaTreatmentPage />} />
               <Route path="/treatment/anxiety-depression-homeopathy/" element={<AnxietyDepressionPage />} />
+              <Route path="/treatment/anxiety-depression-homeopathy" element={<AnxietyDepressionPage />} />
               <Route path="/treatment/piles-fistula-homeopathy/" element={<PilesFistulaPage />} />
+              <Route path="/treatment/piles-fistula-homeopathy" element={<PilesFistulaPage />} />
               <Route path="/treatment/obesity-weight-management/" element={<ObesityWeightManagementPage />} />
               <Route path="/treatment/obesity-weight-management" element={<ObesityWeightManagementPage />} />
               <Route path="/treatment/autism-adhd-children-homeopathy/" element={<AutismAdhdChildrenPage />} />
               <Route path="/treatment/autism-adhd-children-homeopathy" element={<AutismAdhdChildrenPage />} />
               <Route path="/treatment/erectile-dysfunction-treatment-homeopathy/" element={<ErectileDysfunctionPage />} />
               <Route path="/treatment/erectile-dysfunction-treatment-homeopathy" element={<ErectileDysfunctionPage />} />
-              <Route path="/treatment/erectile-dysfunction/" element={<ErectileDysfunctionPage />} />
-              <Route path="/treatment/erectile-dysfunction" element={<ErectileDysfunctionPage />} />
               <Route path="/treatment/premature-ejaculation-treatment-homeopathy/" element={<PrematureEjaculationPage />} />
               <Route path="/treatment/premature-ejaculation-treatment-homeopathy" element={<PrematureEjaculationPage />} />
-              <Route path="/treatment/premature-ejaculation/" element={<PrematureEjaculationPage />} />
-              <Route path="/treatment/premature-ejaculation" element={<PrematureEjaculationPage />} />
 
               {/* Vitiligo & Leucoderma */}
               <Route path="/treatment/vitiligo-leucoderma-homeopathy/" element={<VitiligoTreatmentPage />} />
               <Route path="/treatment/vitiligo-leucoderma-homeopathy" element={<VitiligoTreatmentPage />} />
-              <Route path="/treatment/vitiligo-treatment-homeopathy/" element={<VitiligoTreatmentPage />} />
-              <Route path="/treatment/vitiligo-treatment-homeopathy" element={<VitiligoTreatmentPage />} />
-              <Route path="/treatment/vitiligo/" element={<VitiligoTreatmentPage />} />
-              <Route path="/treatment/vitiligo" element={<VitiligoTreatmentPage />} />
 
               {/* Insomnia & Sleep Disorders */}
               <Route path="/treatment/insomnia-sleep-disorders-homeopathy/" element={<InsomniaSleepDisordersPage />} />
               <Route path="/treatment/insomnia-sleep-disorders-homeopathy" element={<InsomniaSleepDisordersPage />} />
-              <Route path="/treatment/insomnia-treatment-homeopathy/" element={<InsomniaSleepDisordersPage />} />
-              <Route path="/treatment/insomnia-treatment-homeopathy" element={<InsomniaSleepDisordersPage />} />
-              <Route path="/treatment/insomnia/" element={<InsomniaSleepDisordersPage />} />
-              <Route path="/treatment/insomnia" element={<InsomniaSleepDisordersPage />} />
+
+              {/* Client-Side Redirects for Legacy / Short Treatment Slugs (Prevent Soft 404s) */}
+              <Route path="/treatment/sciatica" element={<Navigate to="/treatment/sciatica-pain-relief-greater-noida" replace />} />
+              <Route path="/treatment/sinusitis" element={<Navigate to="/treatment/chronic-sinusitis-relief-homeopathy/" replace />} />
+              <Route path="/treatment/ibs" element={<Navigate to="/treatment/ibs-irritable-bowel-syndrome-cure/" replace />} />
+              <Route path="/treatment/asthma" element={<Navigate to="/treatment/asthma-management-homeopathy/" replace />} />
+              <Route path="/treatment/joint-pains" element={<Navigate to="/treatment/joint-pain-arthritis-homeopathy/" replace />} />
+              <Route path="/treatment/skin-complaints" element={<Navigate to="/treatment/skin-diseases-psoriasis-eczema/" replace />} />
+              <Route path="/treatment/kidney-stone" element={<Navigate to="/treatment/homeopathy-kidney-stone-removal/" replace />} />
+              <Route path="/treatment/child-healthcare-problems" element={<Navigate to="/treatment/pediatric-homeopathy-child-healthcare/" replace />} />
+              <Route path="/treatment/slip-disc" element={<Navigate to="/treatment/slip-disc-recovery-without-surgery/" replace />} />
+              <Route path="/treatment/adenoid-hypertrophy" element={<Navigate to="/treatment/adenoid-hypertrophy-children-homeopathy/" replace />} />
+              <Route path="/treatment/gall-stone" element={<Navigate to="/treatment/gallbladder-stone-homeopathy/" replace />} />
+              <Route path="/treatment/pcod" element={<Navigate to="/treatment/pcos-treatment-homeopathy/" replace />} />
+              <Route path="/treatment/erectile-dysfunction" element={<Navigate to="/treatment/erectile-dysfunction-treatment-homeopathy/" replace />} />
+              <Route path="/treatment/erectile-dysfunction/" element={<Navigate to="/treatment/erectile-dysfunction-treatment-homeopathy/" replace />} />
+              <Route path="/treatment/premature-ejaculation" element={<Navigate to="/treatment/premature-ejaculation-treatment-homeopathy/" replace />} />
+              <Route path="/treatment/premature-ejaculation/" element={<Navigate to="/treatment/premature-ejaculation-treatment-homeopathy/" replace />} />
+              <Route path="/treatment/vitiligo" element={<Navigate to="/treatment/vitiligo-leucoderma-homeopathy/" replace />} />
+              <Route path="/treatment/vitiligo/" element={<Navigate to="/treatment/vitiligo-leucoderma-homeopathy/" replace />} />
+              <Route path="/treatment/vitiligo-treatment-homeopathy" element={<Navigate to="/treatment/vitiligo-leucoderma-homeopathy/" replace />} />
+              <Route path="/treatment/vitiligo-treatment-homeopathy/" element={<Navigate to="/treatment/vitiligo-leucoderma-homeopathy/" replace />} />
+              <Route path="/treatment/insomnia" element={<Navigate to="/treatment/insomnia-sleep-disorders-homeopathy/" replace />} />
+              <Route path="/treatment/insomnia/" element={<Navigate to="/treatment/insomnia-sleep-disorders-homeopathy/" replace />} />
+              <Route path="/treatment/insomnia-treatment-homeopathy" element={<Navigate to="/treatment/insomnia-sleep-disorders-homeopathy/" replace />} />
+              <Route path="/treatment/insomnia-treatment-homeopathy/" element={<Navigate to="/treatment/insomnia-sleep-disorders-homeopathy/" replace />} />
+
+              {/* Client-Side Redirects for Blog Aliases */}
+              <Route path="/blog" element={<Navigate to="/news" replace />} />
+              <Route path="/blog/" element={<Navigate to="/news" replace />} />
+              <Route path="/blog/natural-ibs-treatment" element={<Navigate to="/natural-ibs-treatment" replace />} />
+              <Route path="/news/natural-ibs-treatment" element={<Navigate to="/natural-ibs-treatment" replace />} />
+              <Route path="/blog/gluten-intolerance" element={<Navigate to="/news/gluten-intolerance" replace />} />
+              <Route path="/blog/sciatica" element={<Navigate to="/news/sciatica" replace />} />
+              <Route path="/blog/sinusitis" element={<Navigate to="/news/sinusitis" replace />} />
+              <Route path="/blog/fistula-in-ano" element={<Navigate to="/news/fistula-in-ano" replace />} />
+              <Route path="/blog/intestinal-obstruction" element={<Navigate to="/news/intestinal-obstruction" replace />} />
+              <Route path="/blog/lumbar-spondylosis" element={<Navigate to="/news/lumbarSpondylosis" replace />} />
+              <Route path="/blog/trigeminal-neuralgia" element={<Navigate to="/news/trigeminalNeuralgia" replace />} />
+              <Route path="/blog/vertigo-treatment" element={<Navigate to="/news/vertigo" replace />} />
+              <Route path="/blog/vocal-polyps" element={<Navigate to="/news/vocal-polyp" replace />} />
+              <Route path="/blog/allergic-rhinitis" element={<Navigate to="/news/allergic-rhinitis" replace />} />
+              <Route path="/blog/homeopathy-vs-allopathy-kidney-stones" element={<Navigate to="/news/homeopathy-vs-allopathy-kidneystone" replace />} />
+              <Route path="/blog/natural-healing" element={<Navigate to="/news/natural-healing" replace />} />
 
               {/* Misc */}
               <Route path="/kanishqterms-codition" element={<TermsAndConditions />} />

@@ -26,20 +26,35 @@ const SEO = ({
   keywords,
   canonical,
   jsonLd,
+  noindex = false,
 }) => {
   useEffect(() => {
     if (title) document.title = title;
     if (description) setMeta("description", description);
     if (keywords) setMeta("keywords", keywords);
 
+    // Robots index / noindex
+    if (noindex) {
+      setMeta("robots", "noindex, nofollow");
+    } else {
+      setMeta("robots", "index, follow");
+    }
+
     if (canonical) {
+      // Normalize to non-www canonical domain
+      const normalizedCanonical = canonical.replace(
+        "https://www.kanishkhomeopathy.com",
+        "https://kanishkhomeopathy.com"
+      );
+
       let link = document.querySelector('link[rel="canonical"]');
       if (!link) {
         link = document.createElement("link");
         link.rel = "canonical";
         document.head.appendChild(link);
       }
-      link.href = canonical;
+      link.href = normalizedCanonical;
+      setProperty("og:url", normalizedCanonical);
     }
 
     // Open Graph
@@ -53,7 +68,13 @@ const SEO = ({
     oldScripts.forEach((s) => s.remove());
 
     if (jsonLd) {
-      const schemas = Array.isArray(jsonLd) ? jsonLd : [jsonLd];
+      // Deep sanitize any www. references in JSON-LD
+      const jsonString = JSON.stringify(jsonLd).replace(
+        /https:\/\/www\.kanishkhomeopathy\.com/g,
+        "https://kanishkhomeopathy.com"
+      );
+      const cleanedSchemas = JSON.parse(jsonString);
+      const schemas = Array.isArray(cleanedSchemas) ? cleanedSchemas : [cleanedSchemas];
       schemas.forEach((schema) => {
         const script = document.createElement("script");
         script.type = "application/ld+json";
@@ -68,9 +89,10 @@ const SEO = ({
       const scripts = document.querySelectorAll('script[data-seo-jsonld]');
       scripts.forEach((s) => s.remove());
     };
-  }, [title, description, keywords, canonical, jsonLd]);
+  }, [title, description, keywords, canonical, jsonLd, noindex]);
 
   return null;
 };
 
 export default SEO;
+

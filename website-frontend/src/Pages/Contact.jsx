@@ -31,6 +31,10 @@ export const Contact = () => {
       {/* Contact Section Begin */}
       <section className="contact spad" style={{ marginTop: "-4%" }}>
         <div className="container">
+          {/* <div className="section-title text-center mb-4">
+            <h1 className="fw-bold">Contact Kanishk Homeopathy</h1>
+            <p className="text-muted">Book consultations, ask queries, or visit our clinic in Greater Noida West</p>
+          </div> */}
           {/* Top Contact Info Cards */}
           <div className="row mt-mobile-n5">
             <div className="col-lg-6 col-md-4 col-sm-6">
@@ -39,7 +43,7 @@ export const Contact = () => {
                   <FaMapMarkerAlt />
                 </div>
                 <div className="contact__widget__text">
-                  <h5>Address</h5>
+                  <h2 className="h5 fw-bold">Address</h2>
                   <p>
                     Shop no. FF-20, Galleria Market, Gaur City 2, Greater Noida, Ghaziabad, Uttar Pradesh 201009
                   </p>
@@ -63,7 +67,7 @@ export const Contact = () => {
                   <FaPhoneAlt />
                 </div>
                 <div className="contact__widget__text">
-                  <h5>Hotline</h5>
+                  <h2 className="h5 fw-bold">Hotline</h2>
                   <p>+91 9548489614</p>
                   <span className="contact__widget__tap_hint">Tap to Call</span>
                 </div>
@@ -80,7 +84,7 @@ export const Contact = () => {
                   <FaEnvelope />
                 </div>
                 <div className="contact__widget__text">
-                  <h5>Email</h5>
+                  <h2 className="h5 fw-bold">Email</h2>
                   <p>Dr.kapilsingh@yahoo.in</p>
                   <span className="contact__widget__tap_hint">Tap to Email</span>
                 </div>
@@ -157,7 +161,7 @@ export const Contact = () => {
               </div>
               <div className="col-lg-6 col-md-6">
                 <div className="contact__form">
-                  <h3>Get in touch</h3>
+                  <h2 className="h3 fw-bold mb-3">Get in touch</h2>
                   <form onSubmit={handleSubmit}>
                     <input type="text" placeholder="Name" required />
                     <input type="email" placeholder="Email" required />

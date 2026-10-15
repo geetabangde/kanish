@@ -28,7 +28,7 @@ export const Gluten_Intolerance_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Understanding and Managing Gluten Intolerance Naturally</h2>
+                  <h1>Understanding and Managing Gluten Intolerance Naturally</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Aug 24, 2025</li>
@@ -43,7 +43,7 @@ export const Gluten_Intolerance_Blog = () => {
 
               <div className="blog__details__text">
                 <div className="blog__details__text__item">
-                  <h5>What Is Gluten Intolerance?</h5>
+                  <h2>What Is Gluten Intolerance?</h2>
                   <p>
                     Gluten intolerance, also known as non-celiac gluten sensitivity,
                     is a condition where the body reacts negatively to gluten —
@@ -61,7 +61,7 @@ export const Gluten_Intolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Recognizing the Symptoms</h5>
+                  <h2> Recognizing the Symptoms</h2>
                   <p>
                     Common symptoms include bloating, gas, abdominal pain, fatigue,
                     headaches, and irregular digestion. In some cases, gluten
@@ -120,7 +120,7 @@ export const Gluten_Intolerance_Blog = () => {
                 <BlogMidArticleCTA topic="Gluten Intolerance" />
 
                 <div className="blog__details__text__item">
-                  <h5> Homeopathic Support</h5>
+                  <h2> Homeopathic Support</h2>
                   <p>
                     Homeopathy focuses on treating digestive sensitivity at its root.
                     Remedies such as <i>Nux Vomica</i> and <i>Lycopodium</i> help reduce
@@ -130,7 +130,7 @@ export const Gluten_Intolerance_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Gut Healing</h5>
+                  <h2> Long-Term Gut Healing</h2>
                   <p>
                     Long-term recovery involves strengthening digestion through
                     clean eating, stress control, and mindful routines. For further

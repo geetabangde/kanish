@@ -24,7 +24,7 @@ export const VertigoBlog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Understanding and Managing Vertigo Naturally</h2>
+                  <h1>Understanding and Managing Vertigo Naturally</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Dec 26, 2025</li>
@@ -39,7 +39,7 @@ export const VertigoBlog = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> What is Vertigo?</h5>
+                  <h2> What is Vertigo?</h2>
                   <p>
                     Vertigo is a sensation of spinning or dizziness that occurs due to imbalance
                     in the inner ear or nervous system. It often makes a person feel unsteady,
@@ -48,7 +48,7 @@ export const VertigoBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Common Causes</h5>
+                  <h2> Common Causes</h2>
                   <p>
                     Vertigo may result from inner ear infections, poor blood circulation,
                     head injuries, or neck problems such as{" "}
@@ -60,7 +60,7 @@ export const VertigoBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Recognizing Symptoms</h5>
+                  <h2>Recognizing Symptoms</h2>
                   <p>
                     Common symptoms include spinning sensation, nausea, vomiting,
                     imbalance while walking, headaches, and blurred vision.
@@ -69,7 +69,7 @@ export const VertigoBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Homeopathic Remedies</h5>
+                  <h2>Homeopathic Remedies</h2>
                   <p>
                     Homeopathy treats vertigo by addressing the root cause rather than
                     suppressing symptoms. Remedies such as <i>Conium</i>, <i>Bryonia</i>,
@@ -79,7 +79,7 @@ export const VertigoBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Managing Neck & Spine Health</h5>
+                  <h2> Managing Neck & Spine Health</h2>
                   <p>
                     Poor posture and spinal issues can worsen vertigo.
                     Treating associated conditions like{" "}
@@ -89,7 +89,7 @@ export const VertigoBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Hydration & Inner Ear Balance</h5>
+                  <h2> Hydration & Inner Ear Balance</h2>
                   <p>
                     Proper hydration maintains fluid balance in the inner ear.
                     Digestive health also plays a role—conditions such as{" "}
@@ -102,7 +102,7 @@ export const VertigoBlog = () => {
                 <BlogMidArticleCTA topic="Vertigo & Dizziness" />
 
                 <div className="blog__details__text__item">
-                  <h5> Avoid Sudden Movements</h5>
+                  <h2> Avoid Sudden Movements</h2>
                   <p>
                     Sudden head turns, quick posture changes, or bending may
                     trigger vertigo attacks. Slow, controlled movements help
@@ -111,7 +111,7 @@ export const VertigoBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Diet & Lifestyle Adjustments</h5>
+                  <h2> Diet & Lifestyle Adjustments</h2>
                   <p>
                     A balanced diet with reduced salt, caffeine, and processed foods
                     supports inner ear health. Patients with{" "}
@@ -121,7 +121,7 @@ export const VertigoBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Managing Stress & Anxiety</h5>
+                  <h2>Managing Stress & Anxiety</h2>
                   <p>
                     Stress worsens vertigo by affecting nervous system balance.
                     Relaxation practices, breathing exercises, and meditation
@@ -130,7 +130,7 @@ export const VertigoBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Avoiding Triggers</h5>
+                  <h2> Avoiding Triggers</h2>
                   <p>
                     Bright lights, loud noises, smoke, and allergens can worsen symptoms.
                     Respiratory allergies such as{" "}
@@ -140,7 +140,7 @@ export const VertigoBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Regular Monitoring</h5>
+                  <h2> Regular Monitoring</h2>
                   <p>
                     Keeping track of dizziness frequency, duration, and triggers
                     helps assess improvement. Persistent vertigo should be evaluated
@@ -149,7 +149,7 @@ export const VertigoBlog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Long-Term Care</h5>
+                  <h2>Long-Term Care</h2>
                   <p>
                     Long-term relief from vertigo is achievable through consistent
                     homeopathic treatment, lifestyle correction, posture care,

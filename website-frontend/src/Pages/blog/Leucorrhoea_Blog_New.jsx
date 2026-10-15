@@ -24,7 +24,7 @@ export const Leucorrhoea_Blog_New = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Leucorrhoea: Causes, Symptoms & Natural Management</h2>
+                  <h1>Leucorrhoea: Causes, Symptoms & Natural Management</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Sep 04, 2026</li>
@@ -39,14 +39,14 @@ export const Leucorrhoea_Blog_New = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5> What is Leucorrhoea?</h5>
+                  <h2> What is Leucorrhoea?</h2>
                   <p>
                     Leucorrhoea is a medical term for vaginal discharge. While a certain amount of white or clear, odorless discharge is entirely normal and healthy—helping to keep the vaginal tract clean and lubricated—abnormal changes can indicate a problem. When the discharge becomes excessive, foul-smelling, unusually thick, or changes color (such as yellow or green), it is classified as abnormal leucorrhoea and requires medical attention.
                   </p>
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Main Causes and Triggers</h5>
+                  <h2> Main Causes and Triggers</h2>
                   <p>
                     Abnormal leucorrhoea is typically caused by an imbalance in the natural vaginal flora or hormonal fluctuations. Common causes include:
                     <br/><br/>
@@ -59,7 +59,7 @@ export const Leucorrhoea_Blog_New = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Common Symptoms</h5>
+                  <h2> Common Symptoms</h2>
                   <p>
                     Apart from the noticeable change in the amount, consistency, and smell of the discharge, women suffering from abnormal leucorrhoea often experience severe itching, burning sensation during urination, redness in the intimate area, and profound weakness. A very common accompanying symptom is chronic lower backache and a feeling of heaviness in the pelvic region.
                   </p>
@@ -69,28 +69,28 @@ export const Leucorrhoea_Blog_New = () => {
                 <BlogMidArticleCTA topic="Leucorrhoea" />
 
                 <div className="blog__details__text__item">
-                  <h5> The Drawbacks of Conventional Treatment</h5>
+                  <h2> The Drawbacks of Conventional Treatment</h2>
                   <p>
                     Conventional treatments usually rely heavily on strong antibiotics or antifungal suppositories. While these may offer rapid, temporary relief, they often wipe out the beneficial bacteria in the vaginal tract along with the harmful ones. This disruption can lead to recurrent infections, making the problem chronic and deeply frustrating for the patient.
                   </p>
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Homeopathic Treatment Approach</h5>
+                  <h2> Homeopathic Treatment Approach</h2>
                   <p>
                     Homeopathy treats leucorrhoea safely and holistically. The treatment is personalized based on the specific nature of the discharge (e.g., whether it is milky, yellowish, or stringy) and the accompanying symptoms (like backache or irritability). Remedies such as <i>Calcarea Carbonica</i>, <i>Sepia</i>, <i>Kreosotum</i>, and <i>Pulsatilla</i> are frequently prescribed. Homeopathy works by enhancing the body's natural immunity, restoring hormonal balance, and preserving the delicate vaginal flora without any harsh side effects.
                   </p>
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Diet and Lifestyle Tips</h5>
+                  <h2> Diet and Lifestyle Tips</h2>
                   <p>
                     To manage and prevent leucorrhoea, it is crucial to maintain proper intimate hygiene using plain water or a mild, unscented wash. Wearing breathable cotton underwear helps keep the area dry. A diet rich in iron, vitamin C, and probiotics (like yogurt) helps build immunity and maintain healthy bacterial balance. Managing stress through yoga and adequate rest is equally important.
                   </p>
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Care</h5>
+                  <h2> Long-Term Care</h2>
                   <p>
                     Persistent leucorrhoea should not be ignored or masked with temporary fixes. With consistent homeopathic care, women can find permanent relief and regain their health and confidence. If you are experiencing related hormonal or stress-induced conditions, you might also find our <Link to="/treatment/thyroid-disorder-homeopathy/" style={{ color: "#007bff" }}>Thyroid Disorders Treatment</Link> or <Link to="/treatment/migraine-headache-homeopathy/" style={{ color: "#007bff" }}>Migraine Relief</Link> pages helpful. For a confidential and detailed consultation, please visit our clinic in Greater Noida.
                   </p>

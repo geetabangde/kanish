@@ -690,9 +690,9 @@ const Testimonials = () => {
                 style={{ width: "60px", borderColor: "#258D78" }}
               />
 
-              <h1 className="fw-bold text-dark mb-3 abouth1">
+              <h2 className="fw-bold text-dark mb-3 abouth1">
                 About Kanishk Homeopathy
-              </h1>
+              </h2>
               <p className="text-muted mb-4">
                 Kanishk Homeopathy is committed to delivering high-quality,
                 compassionate healthcare. Our team of highly skilled medical
@@ -915,7 +915,7 @@ const Testimonials = () => {
                     Verified
                   </div>
                 </div>
-                <h4 className="condition-name">Sciatica Pain</h4>
+                <h3 className="condition-name">Sciatica Pain</h3>
                 <div className="result-stats">
                   <div className="stat-item">
                     <span className="stat-label">Treatment Duration</span>
@@ -941,7 +941,7 @@ const Testimonials = () => {
                     Verified
                   </div>
                 </div>
-                <h4 className="condition-name">Kidney Stone</h4>
+                <h3 className="condition-name">Kidney Stone</h3>
                 <div className="result-stats">
                   <div className="stat-item">
                     <span className="stat-label">Treatment Duration</span>
@@ -967,7 +967,7 @@ const Testimonials = () => {
                     Verified
                   </div>
                 </div>
-                <h4 className="condition-name">Chronic Sinusitis</h4>
+                <h3 className="condition-name">Chronic Sinusitis</h3>
                 <div className="result-stats">
                   <div className="stat-item">
                     <span className="stat-label">Treatment Duration</span>
@@ -993,7 +993,7 @@ const Testimonials = () => {
                     Verified
                   </div>
                 </div>
-                <h4 className="condition-name">Allergic Rhinitis</h4>
+                <h3 className="condition-name">Allergic Rhinitis</h3>
                 <div className="result-stats">
                   <div className="stat-item">
                     <span className="stat-label">Treatment Duration</span>
@@ -1019,7 +1019,7 @@ const Testimonials = () => {
                     Verified
                   </div>
                 </div>
-                <h4 className="condition-name">IBS (Irritable Bowel Syndrome)</h4>
+                <h3 className="condition-name">IBS (Irritable Bowel Syndrome)</h3>
                 <div className="result-stats">
                   <div className="stat-item">
                     <span className="stat-label">Treatment Duration</span>
@@ -1045,7 +1045,7 @@ const Testimonials = () => {
                     Verified
                   </div>
                 </div>
-                <h4 className="condition-name">Cervical Spondylosis</h4>
+                <h3 className="condition-name">Cervical Spondylosis</h3>
                 <div className="result-stats">
                   <div className="stat-item">
                     <span className="stat-label">Treatment Duration</span>
@@ -1197,7 +1197,7 @@ const Testimonials = () => {
                               <FaQuoteLeft />
                             </div>
                             <div>
-                              <h5 className="mb-0 fw-bold">{t.name}</h5>
+                              <h3 className="mb-0 fw-bold fs-5">{t.name}</h3>
                               <small className="text-muted">{t.role}</small>
                             </div>
                           </div>

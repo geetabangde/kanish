@@ -89,6 +89,40 @@ const youtubeShorts = [
   { id: "Fj_2lbnrh-s", title: "" },
 ];
 
+export function YoutubePage() {
+  const [activeVideo, setActiveVideo] = useState(null);
+
+  const handleSelect = (id) => {
+    setActiveVideo((prev) => (prev === id ? null : id));
+  };
+
+  return (
+    <div style={{ padding: "20px" }}>
+      <div className="section-title text-center my-4">
+        <h1 className="fw-bold" style={{ color: themeColor }}>Health Shorts &amp; Videos</h1>
+        <p className="text-muted">Quick health tips and homeopathic insights by Dr. Kapil Singh</p>
+      </div>
+      <div
+        style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))",
+          gap: "20px",
+        }}
+      >
+        {youtubeShorts.map(({ id, title }, index) => (
+          <YouTubeShortCard
+            key={`${id}-${index}`}
+            id={id}
+            title={title}
+            active={activeVideo === id}
+            onSelect={handleSelect}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
 function YouTubeShortCard({ id, title, active, onSelect }) {
   const [isVisible, setIsVisible] = useState(false);
   const ref = useRef(null);
@@ -209,7 +243,7 @@ function YouTubeShortCard({ id, title, active, onSelect }) {
             background: themeSoftBg,
           }}
         >
-          <p
+          <h2
             style={{
               margin: 0,
               color: themeColor,
@@ -220,39 +254,9 @@ function YouTubeShortCard({ id, title, active, onSelect }) {
             }}
           >
             {title}
-          </p>
+          </h2>
         </div>
       ) : null}
-    </div>
-  );
-}
-
-export function YoutubePage() {
-  const [activeVideo, setActiveVideo] = useState(null);
-
-  const handleSelect = (id) => {
-    setActiveVideo((prev) => (prev === id ? null : id));
-  };
-
-  return (
-    <div style={{ padding: "20px" }}>
-      <div
-        style={{
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))",
-          gap: "20px",
-        }}
-      >
-        {youtubeShorts.map(({ id, title }, index) => (
-          <YouTubeShortCard
-            key={`${id}-${index}`}
-            id={id}
-            title={title}
-            active={activeVideo === id}
-            onSelect={handleSelect}
-          />
-        ))}
-      </div>
     </div>
   );
 }

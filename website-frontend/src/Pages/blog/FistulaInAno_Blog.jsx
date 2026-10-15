@@ -28,7 +28,7 @@ export const FistulaInAno_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Homeopathy for Fistula-in-Ano: Natural & Non-Surgical Care</h2>
+                  <h1>Homeopathy for Fistula-in-Ano: Natural & Non-Surgical Care</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Apr 02, 2026</li>
@@ -43,7 +43,7 @@ export const FistulaInAno_Blog = () => {
 
               <div className="blog__details__text">
                 <div className="blog__details__text__item">
-                  <h5>What Is Fistula-in-Ano?</h5>
+                  <h2>What Is Fistula-in-Ano?</h2>
                   <p>
                     Fistula-in-ano is a chronic condition where an abnormal tunnel
                     forms between the anal canal and the skin around the anus.
@@ -60,7 +60,7 @@ export const FistulaInAno_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Common Causes</h5>
+                  <h2>Common Causes</h2>
                   <p>
                     The most common cause is untreated anal abscess.
                     Digestive disorders such as{" "}
@@ -116,7 +116,7 @@ export const FistulaInAno_Blog = () => {
 
               <div className="blog__details__text">
                 <div className="blog__details__text__item">
-                  <h5> Homeopathic Treatment Approach</h5>
+                  <h2> Homeopathic Treatment Approach</h2>
                   <p>
                     Homeopathy treats fistula-in-ano by addressing infection,
                     inflammation, and weak healing tendency. Remedies such as{" "}
@@ -130,7 +130,7 @@ export const FistulaInAno_Blog = () => {
                 <BlogMidArticleCTA topic="Fistula-in-Ano" />
 
                 <div className="blog__details__text__item">
-                  <h5> Managing Pain & Discomfort</h5>
+                  <h2> Managing Pain & Discomfort</h2>
                   <p>
                     Persistent pain and burning sensation may also be linked
                     with nerve sensitivity. In such cases, approaches similar
@@ -143,7 +143,7 @@ export const FistulaInAno_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Diet & Bowel Regulation</h5>
+                  <h2> Diet & Bowel Regulation</h2>
                   <p>
                     A fiber-rich diet, adequate hydration, and avoiding spicy
                     foods help maintain smooth bowel movements and reduce strain.
@@ -156,7 +156,7 @@ export const FistulaInAno_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Recovery</h5>
+                  <h2> Long-Term Recovery</h2>
                   <p>
                     With individualized homeopathic treatment, proper hygiene,
                     and lifestyle correction, fistula-in-ano can be managed

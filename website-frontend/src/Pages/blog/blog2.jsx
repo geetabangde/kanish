@@ -101,7 +101,7 @@ export const BlogDetails = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Natural Healing for Everyday Health</h2>
+                  <h1>Natural Healing for Everyday Health</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Aug 14, 2025</li>
@@ -117,7 +117,7 @@ export const BlogDetails = () => {
               <div className="blog__details__text">
                 {sections.slice(0, 2).map((sec, i) => (
                   <div className="blog__details__text__item" key={i}>
-                    <h5>{sec.title}</h5>
+                    <h2>{sec.title}</h2>
                     <p>{sec.body}</p>
                   </div>
                 ))}
@@ -153,7 +153,7 @@ export const BlogDetails = () => {
 
                 {sections.slice(2).map((sec, i) => (
                   <div className="blog__details__text__item" key={i}>
-                    <h5>{sec.title}</h5>
+                    <h2>{sec.title}</h2>
                     <p>{sec.body}</p>
                   </div>
                 ))}

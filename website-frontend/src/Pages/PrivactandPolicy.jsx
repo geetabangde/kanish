@@ -28,7 +28,7 @@ const PrivacyPolicy = () => {
           className="img-fluid mb-3 mt-5"
           style={{ maxHeight: '80vh', objectFit: '', width: '100%' }}
          loading="lazy"/> */}
-            <h3 className="fw-bold  mt-5 mb-3" style={{ color: ' #00408e' }}>PRIVACY POLICY</h3>
+            <h1 className="fw-bold mt-5 mb-3" style={{ color: ' #00408e' }}>Privacy Policy</h1>
           </div>
           <Section
             title="Definitions"
@@ -201,7 +201,7 @@ By mail: Delhi India`}
 const Section = ({ title, content }) => (
   <Row className="mb-4">
     <Col md={12}>
-      <h5 className="fw-bold text-uppercase border-bottom pb-2 mb-3 " style={{ color: ' #00408e' }}>{title}</h5>
+      <h2 className="fw-bold text-uppercase border-bottom pb-2 mb-3 fs-5" style={{ color: ' #00408e' }}>{title}</h2>
       {content.split('\n').map((line, idx) => (
         <p key={idx} className="text-secondary" style={{ lineHeight: '1.8' }}>{line}</p>
       ))}

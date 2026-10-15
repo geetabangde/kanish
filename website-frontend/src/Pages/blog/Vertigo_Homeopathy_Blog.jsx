@@ -24,7 +24,7 @@ export const Vertigo_Homeopathy_Blog = () => {
             <div class="row justify-content-center">
               <div class="col-lg-7 text-center">
                 <div class="blog__hero__text">
-                  <h2>Homeopathic Treatment for Vertigo: Natural Balance & Stability</h2>
+                  <h1>Homeopathic Treatment for Vertigo: Natural Balance & Stability</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Jan 26, 2026</li>
@@ -39,7 +39,7 @@ export const Vertigo_Homeopathy_Blog = () => {
               <div class="blog__details__text">
 
                 <div class="blog__details__text__item">
-                  <h5>What is Vertigo?</h5>
+                  <h2>What is Vertigo?</h2>
                   <p>
                     Vertigo is a sensation of spinning or loss of balance,
                     often accompanied by dizziness, nausea, or headache.
@@ -48,7 +48,7 @@ export const Vertigo_Homeopathy_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Common Causes of Vertigo</h5>
+                  <h2>Common Causes of Vertigo</h2>
                   <p>
                     Vertigo may occur due to inner ear infections, cervical spine problems,
                     poor blood circulation, or neurological imbalance.
@@ -61,7 +61,7 @@ export const Vertigo_Homeopathy_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Symptoms That Affect Daily Life</h5>
+                  <h2>Symptoms That Affect Daily Life</h2>
                   <p>
                     Patients often experience spinning sensation,
                     unsteadiness while walking, nausea, vomiting,
@@ -70,7 +70,7 @@ export const Vertigo_Homeopathy_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>How Homeopathy Helps in Vertigo</h5>
+                  <h2>How Homeopathy Helps in Vertigo</h2>
                   <p>
                     Homeopathy treats vertigo by addressing its root cause
                     rather than only suppressing dizziness.
@@ -82,7 +82,7 @@ export const Vertigo_Homeopathy_Blog = () => {
                 <BlogMidArticleCTA topic="Vertigo" />
 
                 <div class="blog__details__text__item">
-                  <h5>Individualized Homeopathic Approach</h5>
+                  <h2>Individualized Homeopathic Approach</h2>
                   <p>
                     Homeopathic treatment is customized based on the type of vertigo,
                     triggers, body constitution, and associated symptoms,
@@ -91,7 +91,7 @@ export const Vertigo_Homeopathy_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Managing Stress & Anxiety</h5>
+                  <h2>Managing Stress & Anxiety</h2>
                   <p>
                     Stress and anxiety can worsen vertigo symptoms.
                     Homeopathy helps calm the nervous system and is beneficial
@@ -101,7 +101,7 @@ export const Vertigo_Homeopathy_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Safe for Chronic Vertigo</h5>
+                  <h2>Safe for Chronic Vertigo</h2>
                   <p>
                     Homeopathic medicines are non-habit forming
                     and safe for long-term use,
@@ -110,7 +110,7 @@ export const Vertigo_Homeopathy_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>Lifestyle & Posture Support</h5>
+                  <h2>Lifestyle & Posture Support</h2>
                   <p>
                     Adequate hydration, correct neck posture,
                     proper sleep, and light physical activity
@@ -119,7 +119,7 @@ export const Vertigo_Homeopathy_Blog = () => {
                 </div>
 
                 <div class="blog__details__text__item">
-                  <h5>When to Consult a Homeopath</h5>
+                  <h2>When to Consult a Homeopath</h2>
                   <p>
                     Frequent dizziness, balance loss, or fear of falling
                     should not be ignored.

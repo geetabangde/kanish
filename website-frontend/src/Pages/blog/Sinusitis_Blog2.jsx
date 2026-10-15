@@ -24,7 +24,7 @@ export const Sinusitis_Blog2 = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Sinusitis: Causes, Symptoms & Natural Relief</h2>
+                  <h1>Sinusitis: Causes, Symptoms & Natural Relief</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>March 15, 2025</li>
@@ -38,7 +38,7 @@ export const Sinusitis_Blog2 = () => {
             <div className="col-lg-8">
               <div className="blog__details__text">
                 <div className="blog__details__text__item">
-                  <h5> What is Sinusitis?</h5>
+                  <h2> What is Sinusitis?</h2>
                   <p>
                     Sinusitis is an inflammatory condition of the sinus cavities
                     caused by blockage, infection, or allergies. When sinuses
@@ -52,7 +52,7 @@ export const Sinusitis_Blog2 = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Main Causes</h5>
+                  <h2> Main Causes</h2>
                   <p>
                     Common causes include viral or bacterial infections, nasal
                     allergies, deviated nasal septum, pollution, and weakened
@@ -65,7 +65,7 @@ export const Sinusitis_Blog2 = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Common Symptoms</h5>
+                  <h2> Common Symptoms</h2>
                   <p>
                     Symptoms include facial pain or pressure, headache, nasal
                     blockage, thick nasal discharge, post-nasal drip, reduced
@@ -77,7 +77,7 @@ export const Sinusitis_Blog2 = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Acute vs Chronic Sinusitis</h5>
+                  <h2> Acute vs Chronic Sinusitis</h2>
                   <p>
                     Acute sinusitis lasts for a short duration and often follows
                     a cold. Chronic sinusitis persists for weeks or months,
@@ -89,7 +89,7 @@ export const Sinusitis_Blog2 = () => {
                 <BlogMidArticleCTA topic="Sinusitis" />
 
                 <div className="blog__details__text__item">
-                  <h5> Homeopathic Treatment</h5>
+                  <h2> Homeopathic Treatment</h2>
                   <p>
                     Homeopathy treats sinusitis by reducing inflammation,
                     improving sinus drainage, and strengthening immunity.
@@ -100,7 +100,7 @@ export const Sinusitis_Blog2 = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Role of Immunity</h5>
+                  <h2> Role of Immunity</h2>
                   <p>
                     Weak immunity increases susceptibility to infections.
                     Strengthening immune response helps prevent recurrent sinus
@@ -110,7 +110,7 @@ export const Sinusitis_Blog2 = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Lifestyle & Environmental Care</h5>
+                  <h2> Lifestyle & Environmental Care</h2>
                   <p>
                     Avoiding dust, smoke, cold exposure, and sudden temperature
                     changes reduces sinus irritation. Maintaining clean indoor
@@ -119,7 +119,7 @@ export const Sinusitis_Blog2 = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Importance of Early Treatment</h5>
+                  <h2> Importance of Early Treatment</h2>
                   <p>
                     Ignoring sinus symptoms may lead to chronic infection,
                     frequent headaches, and facial nerve irritation. Early
@@ -128,7 +128,7 @@ export const Sinusitis_Blog2 = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Long-Term Relief & Prevention</h5>
+                  <h2> Long-Term Relief & Prevention</h2>
                   <p>
                     With individualized homeopathic treatment, immune
                     strengthening, and lifestyle correction, sinusitis can be

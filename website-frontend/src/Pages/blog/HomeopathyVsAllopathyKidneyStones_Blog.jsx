@@ -24,7 +24,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                         <div className="row d-flex justify-content-center">
                             <div className="col-lg-7 text-center">
                                 <div className="blog__hero__text">
-                                    <h2>Homeopathy vs Allopathy for Kidney Stones</h2>
+                                    <h1>Homeopathy vs Allopathy for Kidney Stones</h1>
                                     <ul>
                                         <li>Dr. Kapil Singh</li>
                                         <li>Jun 25, 2026</li>
@@ -40,7 +40,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                             <div className="blog__details__text">
 
                                 <div className="blog__details__text__item">
-                                    <h5>What Are Kidney Stones?</h5>
+                                    <h2>What Are Kidney Stones?</h2>
                                     <p>
                                         Kidney stones are hard mineral deposits that form inside the kidneys
                                         due to dehydration, excess calcium, or metabolic imbalance.
@@ -51,7 +51,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Common Causes of Kidney Stones</h5>
+                                    <h2>Common Causes of Kidney Stones</h2>
                                     <p>
                                         Major causes include low water intake, high salt diet,
                                         recurrent urinary infections, digestive issues like{" "}
@@ -61,7 +61,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Allopathy Treatment for Kidney Stones</h5>
+                                    <h2>Allopathy Treatment for Kidney Stones</h2>
                                     <p>
                                         Allopathic treatment focuses on pain management,
                                         stone dissolution medicines, and surgical procedures like
@@ -72,7 +72,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Limitations of Allopathy</h5>
+                                    <h2>Limitations of Allopathy</h2>
                                     <p>
                                         Long-term medication may cause side effects,
                                         and surgery does not guarantee prevention of future stones.
@@ -83,7 +83,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Homeopathy Treatment for Kidney Stones</h5>
+                                    <h2>Homeopathy Treatment for Kidney Stones</h2>
                                     <p>
                                         Homeopathy treats kidney stones by correcting metabolic imbalance,
                                         improving kidney function, and reducing stone formation naturally.
@@ -96,7 +96,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                 <BlogMidArticleCTA topic="Kidney Stones" />
 
                 <div className="blog__details__text__item">
-                                    <h5>Benefits of Homeopathy</h5>
+                                    <h2>Benefits of Homeopathy</h2>
                                     <p>
                                         Homeopathy offers painless stone expulsion,
                                         no surgical intervention, and reduced recurrence.
@@ -107,7 +107,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Diet & Hydration</h5>
+                                    <h2>Diet & Hydration</h2>
                                     <p>
                                         Adequate water intake, reduced salt consumption,
                                         and balanced diet play a vital role in prevention.
@@ -116,7 +116,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Stress & Lifestyle Impact</h5>
+                                    <h2>Stress & Lifestyle Impact</h2>
                                     <p>
                                         Chronic stress weakens kidney function and digestion.
                                         Lifestyle disorders often contribute to stone formation.
@@ -125,7 +125,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Which Treatment Is Better?</h5>
+                                    <h2>Which Treatment Is Better?</h2>
                                     <p>
                                         Allopathy is useful for emergency pain relief and surgery when required.
                                         Homeopathy is ideal for long-term management,
@@ -135,7 +135,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Conclusion</h5>
+                                    <h2>Conclusion</h2>
                                     <p>
                                         Homeopathy provides a safe, natural, and holistic approach
                                         to kidney stone treatment without surgery.

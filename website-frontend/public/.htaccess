@@ -1,9 +1,50 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Force SSL
+  # Force Canonical HTTPS & Non-WWW (Task 335 & 336 Canonical Cleanup)
+  RewriteCond %{HTTP_HOST} ^www\.kanishkhomeopathy\.com$ [NC]
+  RewriteRule ^(.*)$ https://kanishkhomeopathy.com/$1 [L,R=301]
+
   RewriteCond %{HTTPS} off
-  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  RewriteRule ^(.*)$ https://kanishkhomeopathy.com/$1 [L,R=301]
+
+  # Direct 301 Redirects to Canonical URLs (Task 336 Redirect Chain Cleanup)
+  RewriteRule ^blog/?$ /news [R=301,L]
+
+  # Treatment Short to Canonical
+  RewriteRule ^treatment/sciatica/?$ /treatment/sciatica-pain-relief-greater-noida [R=301,L]
+  RewriteRule ^treatment/sinusitis/?$ /treatment/chronic-sinusitis-relief-homeopathy/ [R=301,L]
+  RewriteRule ^treatment/ibs/?$ /treatment/ibs-irritable-bowel-syndrome-cure/ [R=301,L]
+  RewriteRule ^treatment/asthma/?$ /treatment/asthma-management-homeopathy/ [R=301,L]
+  RewriteRule ^treatment/joint-pains/?$ /treatment/joint-pain-arthritis-homeopathy/ [R=301,L]
+  RewriteRule ^treatment/skin-complaints/?$ /treatment/skin-diseases-psoriasis-eczema/ [R=301,L]
+  RewriteRule ^treatment/kidney-stone/?$ /treatment/homeopathy-kidney-stone-removal/ [R=301,L]
+  RewriteRule ^treatment/child-healthcare-problems/?$ /treatment/pediatric-homeopathy-child-healthcare/ [R=301,L]
+  RewriteRule ^treatment/slip-disc/?$ /treatment/slip-disc-recovery-without-surgery/ [R=301,L]
+  RewriteRule ^treatment/adenoid-hypertrophy/?$ /treatment/adenoid-hypertrophy-children-homeopathy/ [R=301,L]
+  RewriteRule ^treatment/gall-stone/?$ /treatment/gallbladder-stone-homeopathy/ [R=301,L]
+
+  # Treatment Duplicate Variant Cleanups
+  RewriteRule ^treatment/erectile-dysfunction/?$ /treatment/erectile-dysfunction-treatment-homeopathy/ [R=301,L]
+  RewriteRule ^treatment/premature-ejaculation/?$ /treatment/premature-ejaculation-treatment-homeopathy/ [R=301,L]
+  RewriteRule ^treatment/vitiligo/?$ /treatment/vitiligo-leucoderma-homeopathy/ [R=301,L]
+  RewriteRule ^treatment/vitiligo-treatment-homeopathy/?$ /treatment/vitiligo-leucoderma-homeopathy/ [R=301,L]
+  RewriteRule ^treatment/insomnia/?$ /treatment/insomnia-sleep-disorders-homeopathy/ [R=301,L]
+  RewriteRule ^treatment/insomnia-treatment-homeopathy/?$ /treatment/insomnia-sleep-disorders-homeopathy/ [R=301,L]
+  RewriteRule ^treatment/pcod/?$ /treatment/pcos-treatment-homeopathy/ [R=301,L]
+
+  # Blog Aliases Direct 301
+  RewriteRule ^blog/natural-ibs-treatment/?$ /natural-ibs-treatment [R=301,L]
+  RewriteRule ^blog/gluten-intolerance/?$ /news/gluten-intolerance [R=301,L]
+  RewriteRule ^blog/sciatica/?$ /news/sciatica [R=301,L]
+  RewriteRule ^blog/sinusitis/?$ /news/sinusitis [R=301,L]
+  RewriteRule ^blog/fistula-in-ano/?$ /news/fistula-in-ano [R=301,L]
+  RewriteRule ^blog/intestinal-obstruction/?$ /news/intestinal-obstruction [R=301,L]
+  RewriteRule ^blog/lumbar-spondylosis/?$ /news/lumbarSpondylosis [R=301,L]
+  RewriteRule ^blog/trigeminal-neuralgia/?$ /news/trigeminalNeuralgia [R=301,L]
+  RewriteRule ^blog/vertigo-treatment/?$ /news/vertigo [R=301,L]
+  RewriteRule ^blog/vocal-polyps/?$ /news/vocal-polyp [R=301,L]
+  RewriteRule ^blog/allergic-rhinitis/?$ /news/allergic-rhinitis [R=301,L]
 
   # SPA Routing
   RewriteBase /

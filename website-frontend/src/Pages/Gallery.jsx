@@ -134,7 +134,10 @@ export const GalleryPage = () => {
         keywords="Kanishk Homeopathy Gallery, Clinic Photos, Patients Success Stories"
         canonical="https://www.kanishkhomeopathy.com/gallery"
       />
-      {/* <h2 className="text-center mb-4">Gallery</h2> */}
+      <div className="section-title text-center mb-4">
+        <h1 className="fw-bold">Our Clinic Gallery</h1>
+        <p className="text-muted">Explore clinic facilities, treatments, and patient care at Kanishk Homeopathy</p>
+      </div>
       <div className="row g-3">
         {galleryImages.map((img) => (
           <div key={img.id} className="col-md-4">

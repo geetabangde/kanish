@@ -24,7 +24,7 @@ export const CervicalSpondylosisExercisesHomeopathy_Blog = () => {
                         <div className="row d-flex justify-content-center">
                             <div className="col-lg-7 text-center">
                                 <div className="blog__hero__text">
-                                    <h2>Cervical Spondylosis: Combining Exercises and Homeopathy for Relief</h2>
+                                    <h1>Cervical Spondylosis: Combining Exercises and Homeopathy for Relief</h1>
                                     <ul>
                                         <li>Dr. Kapil Singh</li>
                                         <li>Jul 17, 2026</li>
@@ -40,7 +40,7 @@ export const CervicalSpondylosisExercisesHomeopathy_Blog = () => {
                             <div className="blog__details__text">
 
                                 <div className="blog__details__text__item">
-                                    <h5>Understanding Cervical Spondylosis</h5>
+                                    <h2>Understanding Cervical Spondylosis</h2>
                                     <p>
                                         Cervical spondylosis is an age-related condition that affects the joints and discs in your cervical spine (neck). Also known as cervical osteoarthritis or neck arthritis, it develops as the cartilage and bones in the neck undergo wear and tear. While it is highly prevalent in older adults, the modern lifestyle of prolonged sitting and "text neck" from looking down at screens has led to a surge in cases among younger populations.
                                     </p>
@@ -50,7 +50,7 @@ export const CervicalSpondylosisExercisesHomeopathy_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>The Power of Physical Exercises for the Neck</h5>
+                                    <h2>The Power of Physical Exercises for the Neck</h2>
                                     <p>
                                         Physical movement and targeted exercises are crucial for managing cervical spondylosis. Exercises help increase flexibility, strengthen the muscles that support the neck, and improve posture. When the muscles are strong, they take the pressure off the degenerating spinal discs and facet joints.
                                     </p>
@@ -60,7 +60,7 @@ export const CervicalSpondylosisExercisesHomeopathy_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>4 Simple Cervical Spondylosis Exercises</h5>
+                                    <h2>4 Simple Cervical Spondylosis Exercises</h2>
                                     <p>
                                         Here are a few gentle exercises you can incorporate into your daily routine to help relieve neck stiffness:
                                     </p>
@@ -81,7 +81,7 @@ export const CervicalSpondylosisExercisesHomeopathy_Blog = () => {
                                 </div>
 
                                 {/* <div className="blog__details__text__item text-center my-4">
-                                    <h5>Demonstration Video for Neck Exercises</h5>
+                                    <h2>Demonstration Video for Neck Exercises</h2>
                                     <p>
                                         Watch this helpful video to ensure you are performing these stretches safely and correctly.
                                     </p>
@@ -101,7 +101,7 @@ export const CervicalSpondylosisExercisesHomeopathy_Blog = () => {
                 <BlogMidArticleCTA topic="Cervical Spondylosis" />
 
                 <div className="blog__details__text__item">
-                                    <h5>How Homeopathy Complements Exercise</h5>
+                                    <h2>How Homeopathy Complements Exercise</h2>
                                     <p>
                                         While exercises strengthen muscles and improve mobility, they do not halt the underlying degenerative process or address acute inflammation effectively on their own. This is where homeopathy plays a vital role. Homeopathic medicines work internally to reduce inflammation in the joints, soothe compressed nerves, and slow down the degenerative changes in the cervical spine.
                                     </p>
@@ -111,7 +111,7 @@ export const CervicalSpondylosisExercisesHomeopathy_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Key Homeopathic Remedies for Cervical Spondylosis</h5>
+                                    <h2>Key Homeopathic Remedies for Cervical Spondylosis</h2>
                                     <p>
                                         Depending on the specific symptoms, a homeopath may prescribe remedies such as:
                                     </p>
@@ -124,7 +124,7 @@ export const CervicalSpondylosisExercisesHomeopathy_Blog = () => {
                                 </div>
 
                                 <div className="blog__details__text__item">
-                                    <h5>Conclusion</h5>
+                                    <h2>Conclusion</h2>
                                     <p>
                                         Living with cervical spondylosis doesn't mean you have to rely on daily painkillers or eventually undergo surgery. By adopting a proactive routine of gentle neck exercises and seeking constitutional homeopathic treatment, you can significantly reduce your pain, improve your mobility, and enhance your overall quality of life naturally.
                                     </p>

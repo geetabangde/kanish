@@ -34,10 +34,10 @@ for (const file of files) {
 
         const saved = Math.round((sizeBefore - sizeAfter) / 1024);
         const percent = Math.round((1 - sizeAfter / sizeBefore) * 100);
-        console.log(`✅ ${file.padEnd(45)} ${Math.round(sizeBefore / 1024)}KB → ${Math.round(sizeAfter / 1024)}KB  (-${percent}%, saved ${saved}KB)`);
+        console.log(`${file.padEnd(45)} ${Math.round(sizeBefore / 1024)}KB → ${Math.round(sizeAfter / 1024)}KB  (-${percent}%, saved ${saved}KB)`);
     } catch (err) {
         totalAfter += sizeBefore;
-        console.log(`❌ ${file} — error: ${err.message}`);
+        console.log(`${file} — error: ${err.message}`);
     }
 }
 

@@ -27,7 +27,7 @@ export const Vocal_Polyp_Blog = () => {
             <div className="row d-flex justify-content-center">
               <div className="col-lg-7 text-center">
                 <div className="blog__hero__text">
-                  <h2>Understanding and Managing Vocal Polyps Naturally</h2>
+                  <h1>Understanding and Managing Vocal Polyps Naturally</h1>
                   <ul>
                     <li>Dr. Kapil Singh</li>
                     <li>Sep 25, 2025</li>
@@ -42,7 +42,7 @@ export const Vocal_Polyp_Blog = () => {
               <div className="blog__details__text">
 
                 <div className="blog__details__text__item">
-                  <h5>What is a Vocal Polyp?</h5>
+                  <h2>What is a Vocal Polyp?</h2>
                   <p>
                     Vocal polyps are benign growths on the vocal cords that lead to hoarseness,
                     breathy voice, or vocal fatigue. Persistent throat irritation caused by
@@ -53,7 +53,7 @@ export const Vocal_Polyp_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Common Causes</h5>
+                  <h2> Common Causes</h2>
                   <p>
                     Repeated vocal strain, smoking, acid reflux, and chronic coughing are common causes.
                     Respiratory allergies like{" "}
@@ -63,7 +63,7 @@ export const Vocal_Polyp_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Recognizing Symptoms</h5>
+                  <h2> Recognizing Symptoms</h2>
                   <p>
                     Hoarseness, voice breaks, vocal tiredness, and throat discomfort are common symptoms.
                     Neck stiffness due to{" "}
@@ -73,7 +73,7 @@ export const Vocal_Polyp_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Homeopathic Remedies</h5>
+                  <h2> Homeopathic Remedies</h2>
                   <p>
                     Homeopathy focuses on reducing inflammation and strengthening vocal tissues.
                     Remedies like <i>Arnica Montana</i>, <i>Phosphorus</i>, and <i>Causticum</i>
@@ -82,7 +82,7 @@ export const Vocal_Polyp_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Voice Rest</h5>
+                  <h2> Voice Rest</h2>
                   <p>
                     Adequate voice rest is essential for healing.
                     Avoid excessive speaking, shouting, or singing during flare-ups to prevent
@@ -91,7 +91,7 @@ export const Vocal_Polyp_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Proper Hydration</h5>
+                  <h2> Proper Hydration</h2>
                   <p>
                     Proper hydration keeps the vocal cords moist and flexible.
                     Digestive health also plays a role—conditions like{" "}
@@ -104,7 +104,7 @@ export const Vocal_Polyp_Blog = () => {
                 <BlogMidArticleCTA topic="Vocal Cord Polyps" />
 
                 <div className="blog__details__text__item">
-                  <h5>Vocal Exercises</h5>
+                  <h2>Vocal Exercises</h2>
                   <p>
                     Gentle vocal warm-ups, humming, and breathing exercises improve cord strength
                     without strain. Regular practice supports voice clarity and prevents recurrence.
@@ -112,7 +112,7 @@ export const Vocal_Polyp_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Avoiding Irritants</h5>
+                  <h2> Avoiding Irritants</h2>
                   <p>
                     Smoke, pollution, and dry air worsen vocal irritation.
                     Using humidifiers and avoiding allergens help protect the vocal cords naturally.
@@ -120,7 +120,7 @@ export const Vocal_Polyp_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Managing Acid Reflux</h5>
+                  <h2>Managing Acid Reflux</h2>
                   <p>
                     Acid reflux can damage the vocal cords and delay healing.
                     Dietary balance is important, especially for patients with
@@ -130,7 +130,7 @@ export const Vocal_Polyp_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Stress Management</h5>
+                  <h2>Stress Management</h2>
                   <p>
                     Stress increases muscle tension around the throat and neck.
                     Relaxation practices such as meditation and breathing exercises
@@ -139,7 +139,7 @@ export const Vocal_Polyp_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5> Regular Monitoring</h5>
+                  <h2> Regular Monitoring</h2>
                   <p>
                     Regular monitoring ensures that vocal polyps do not progress.
                     Early intervention helps avoid surgical procedures and long-term damage.
@@ -147,7 +147,7 @@ export const Vocal_Polyp_Blog = () => {
                 </div>
 
                 <div className="blog__details__text__item">
-                  <h5>Long-Term Care</h5>
+                  <h2>Long-Term Care</h2>
                   <p>
                     Long-term vocal health depends on consistent care—homeopathic treatment,
                     vocal hygiene, hydration, and lifestyle balance.

@@ -851,7 +851,7 @@ const Home = () => {
           <div class="container">
 
             <div className="p-4 shadow rounded bg-white">
-              <h5>Payment Gateway</h5>
+              <div className="h5 fw-bold mb-3">Payment Gateway</div>
               <CTable align="middle" className="mb-4 border" hover responsive>
                 <CTableHead>
                   <CTableRow>
@@ -904,7 +904,7 @@ const Home = () => {
         return (
           <div class="container">
             <div className="p-4 shadow rounded bg-white">
-              <h5>Preview Details</h5>
+              <div className="h5 fw-bold mb-3">Preview Details</div>
               <p><strong>Name:</strong> {formData.name}</p>
               <p><strong>Email:</strong> {formData.email}</p>
               <p><strong>Contact:</strong> {formData.phone}</p>
