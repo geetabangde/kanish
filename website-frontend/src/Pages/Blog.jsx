@@ -38,8 +38,17 @@ import imgHomeopathySep27 from "../assets/img/blog/homeopathy_care_27_sep.jpg";
 import imgVitiligo from "../assets/img/blog/vitiligo_treatment_blog.jpg";
 import imgInsomnia from "../assets/img/blog/insomnia_sleep_disorders_blog.jpg";
 import imgAutismAdhd from "../assets/img/blog/autism_adhd_children_blog.jpg";
+import imgGallbladderStones from "../assets/img/blog/gallbladder_vs_kidney_stones.jpg";
 
 const BLOGS = [
+  {
+    id: 44,
+    title: "Gallbladder Stones vs. Kidney Stones: Can Homeopathy Dissolve Gallstones?",
+    image: imgGallbladderStones,
+    slug: "/news/gallbladder-stones-vs-kidney-stones",
+    author: "Dr. Kapil Singh",
+    date: "Oct 22, 2026",
+  },
   {
     id: 43,
     title: "Autism & ADHD in Children: Gentle, Supportive & Natural Homeopathic Care",
@@ -379,17 +388,17 @@ export const Blog = () => {
         { "@type": "ListItem", "position": 2, "name": "Health Blog", "item": "https://kanishkhomeopathy.com/news" }
       ]
     },
-  {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    "name": "Kanishk Homeopathy Blog Posts",
-    "itemListElement": BLOGS.map((blog, index) => ({
-      "@type": "ListItem",
-      "position": index + 1,
-      "url": `https://kanishkhomeopathy.com${blog.slug}`,
-      "dateModified": blog.date
-    }))
-  },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Kanishk Homeopathy Blog Posts",
+      "itemListElement": BLOGS.map((blog, index) => ({
+        "@type": "ListItem",
+        "position": index + 1,
+        "url": `https://kanishkhomeopathy.com${blog.slug}`,
+        "dateModified": blog.date
+      }))
+    },
     {
       "@context": "https://schema.org",
       "@type": "Event",
@@ -439,7 +448,7 @@ export const Blog = () => {
       />
       <section className="blog mt-5">
         <div className="container">
-          
+
           <div className="row mb-4">
             {BLOGS.slice(0, visibleCount).map((blog) => (
               <BlogCard key={blog.id} blog={blog} />

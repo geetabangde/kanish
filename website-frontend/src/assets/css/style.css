@@ -2000,12 +2000,14 @@ margin-left: 44%;
 	color: #888888;
 	position: relative;
 	font-weight: 300;
+	line-height: 1.4;
 }
 
 .blog__item__text ul li:after {
 	position: absolute;
-	right: -16px;
-	top: 12px;
+	right: -13px;
+	top: 50%;
+	transform: translateY(-50%);
 	height: 5px;
 	width: 5px;
 	background: #888888;
@@ -2043,6 +2045,7 @@ margin-left: 44%;
 }
 
 @media (max-width: 768px) {
+
 	.blog-details.spad,
 	.blog-details {
 		padding-top: 15px;
@@ -2064,6 +2067,7 @@ margin-left: 44%;
 }
 
 @media (max-width: 768px) {
+
 	.blog__hero__text h1,
 	.blog__hero__text h2 {
 		font-size: 26px;
@@ -2079,12 +2083,14 @@ margin-left: 44%;
 	color: #ffffff;
 	position: relative;
 	font-weight: 300;
+	line-height: 1.4;
 }
 
 .blog__hero__text ul li:after {
 	position: absolute;
-	right: -16px;
-	top: 12px;
+	right: -13px;
+	top: 50%;
+	transform: translateY(-50%);
 	height: 5px;
 	width: 5px;
 	background: #ffffff;
@@ -3661,71 +3667,73 @@ margin-left: 44%;
    ========================================================================== */
 
 html, body {
-  max-width: 100%;
-  overflow-x: hidden !important;
+	max-width: 100%;
+	overflow-x: hidden !important;
 }
 
 /* Prevent unconstrained media from overflowing viewport */
 img, iframe, table, video {
-  max-width: 100%;
+	max-width: 100%;
 }
 
 /* Accessible touch target sizes (min 44x44px) */
 @media only screen and (max-width: 991px) {
-  .canvas__open {
-    min-width: 44px !important;
-    min-height: 44px !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-  }
+	.canvas__open {
+		min-width: 44px !important;
+		min-height: 44px !important;
+		display: flex !important;
+		align-items: center !important;
+		justify-content: center !important;
+	}
 }
 
 @media only screen and (min-width: 992px) {
-  .canvas__open {
-    display: none !important;
-  }
+	.canvas__open {
+		display: none !important;
+	}
 }
 
 .close-btn {
-  min-width: 44px !important;
-  min-height: 44px !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  padding: 8px !important;
+	min-width: 44px !important;
+	min-height: 44px !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	padding: 8px !important;
 }
 
 /* Touch targets for mobile menu links */
 @media (max-width: 991px) {
-  .mobile__menu ul li a {
-    min-height: 44px;
-    display: flex;
-    align-items: center;
-    padding: 8px 0;
-  }
+	.mobile__menu ul li a {
+		min-height: 44px;
+		display: flex;
+		align-items: center;
+		padding: 8px 0;
+	}
 }
 
 /* Prevent overlapping mobile floating CTAs on small viewports */
 @media (max-width: 480px) {
-  .floating-call-btn .btn-content {
-    padding: 10px 16px !important;
-    font-size: 14px !important;
-  }
-  .floating-consult-btn .floating-consult-content {
-    padding: 10px 14px !important;
-    font-size: 14px !important;
-  }
-  .consult-popup-container {
-    bottom: 12px !important;
-    left: 12px !important;
-    right: 12px !important;
-  }
-  .consult-popup-close {
-    min-width: 40px !important;
-    min-height: 40px !important;
-    width: 40px !important;
-    height: 40px !important;
-  }
-}
+	.floating-call-btn .btn-content {
+		padding: 10px 16px !important;
+		font-size: 14px !important;
+	}
 
+	.floating-consult-btn .floating-consult-content {
+		padding: 10px 14px !important;
+		font-size: 14px !important;
+	}
+
+	.consult-popup-container {
+		bottom: 12px !important;
+		left: 12px !important;
+		right: 12px !important;
+	}
+
+	.consult-popup-close {
+		min-width: 40px !important;
+		min-height: 40px !important;
+		width: 40px !important;
+		height: 40px !important;
+	}
+}

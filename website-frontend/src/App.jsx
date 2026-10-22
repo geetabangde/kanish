@@ -72,6 +72,7 @@ const HolisticHealing_Blog = lazy(() => import("./Pages/blog/HolisticHealing_Blo
 const Vitiligo_Blog_New = lazy(() => import("./Pages/blog/Vitiligo_Blog_New.jsx").then(m => ({ default: m.Vitiligo_Blog_New })));
 const Insomnia_Blog_New = lazy(() => import("./Pages/blog/Insomnia_Blog_New.jsx").then(m => ({ default: m.Insomnia_Blog_New })));
 const AutismAdhd_Blog_New = lazy(() => import("./Pages/blog/AutismAdhd_Blog_New.jsx").then(m => ({ default: m.AutismAdhd_Blog_New })));
+const GallbladderVsKidneyStones_Blog = lazy(() => import("./Pages/blog/GallbladderVsKidneyStones_Blog.jsx").then(m => ({ default: m.GallbladderVsKidneyStones_Blog })));
 
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
@@ -193,6 +194,7 @@ function App() {
               <Route path="/news/vitiligo-leucoderma-homeopathic-care" element={<Vitiligo_Blog_New />} />
               <Route path="/news/insomnia-sleep-disorders-homeopathy" element={<Insomnia_Blog_New />} />
               <Route path="/news/autism-adhd-children-homeopathy" element={<AutismAdhd_Blog_New />} />
+              <Route path="/news/gallbladder-stones-vs-kidney-stones" element={<GallbladderVsKidneyStones_Blog />} />
 
               {/* Treatment Pages */}
               <Route path="/treatment/gluten-intolerance" element={<GlutenIntolerancePage />} />
@@ -309,6 +311,7 @@ function App() {
               <Route path="/blog/allergic-rhinitis" element={<Navigate to="/news/allergic-rhinitis" replace />} />
               <Route path="/blog/homeopathy-vs-allopathy-kidney-stones" element={<Navigate to="/news/homeopathy-vs-allopathy-kidneystone" replace />} />
               <Route path="/blog/natural-healing" element={<Navigate to="/news/natural-healing" replace />} />
+              <Route path="/blog/gallbladder-stones-vs-kidney-stones" element={<Navigate to="/news/gallbladder-stones-vs-kidney-stones" replace />} />
 
               {/* Misc */}
               <Route path="/kanishqterms-codition" element={<TermsAndConditions />} />
