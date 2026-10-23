@@ -61,10 +61,10 @@ export function SciaticaPage() {
   return (
     <>
       <SEO
-        title="Sciatica Treatment in Greater Noida | Dr. Kapil Singh"
-        description="Get lasting sciatica pain relief in Greater Noida with personalized homeopathic care. Learn causes, symptoms, FAQs, and why homeopathy may help without surgery."
-        keywords="Sciatica Treatment, Sciatic Nerve Pain, Lower Back Pain, Leg Pain, Chronic Sciatica, Homeopathy for Sciatica"
-        canonical="https://www.kanishkhomeopathy.com/treatment/sciatica-pain-relief-greater-noida"
+        title="Sciatica Treatment in Greater Noida West | Dr. Kapil Singh"
+        description="Effective, non-surgical sciatica pain relief in Greater Noida West. Relieve radiating leg nerve pain and numbness naturally with Dr. Kapil Singh. Consult today."
+        keywords="Sciatica treatment in Greater Noida West, sciatic nerve pain relief homeopathy, radiating leg pain doctor Greater Noida, homeopathy for pinched sciatic nerve"
+        canonical="https://kanishkhomeopathy.com/treatment/sciatica-pain-relief-greater-noida"
         jsonLd={[sciaticaFaqSchema, breadcrumb]}
       />
       <TreatmentStickyBar treatmentName="Sciatica Treatment" />

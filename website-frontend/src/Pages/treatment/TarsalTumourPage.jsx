@@ -20,10 +20,10 @@ export function TarsalTumourPage() {
   return (
     <>
       <SEO
-        title="Tarsal Tumour Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
-        description="Learn about Tarsal Tumours of the eyelid, including causes, symptoms, diagnosis, and safe natural homeopathic treatment options. Expert eye care at Kanishk Homeopathy."
-        keywords="Tarsal Tumour Treatment, Eyelid Tumour Symptoms, Tarsal Plate Lump, Chalazion vs Tarsal Tumour, Homeopathic Eye Treatment, Eyelid Growth Treatment"
-        canonical="https://www.kanishkhomeopathy.com/treatment/tarsal-tumour"
+        title="Tarsal Tumour & Chalazion Natural Treatment | Greater Noida West"
+        description="Non-surgical homeopathic care for tarsal tumours, chalazion, and eyelid cysts in Greater Noida West. Painless, gentle resolution with Dr. Kapil Singh."
+        keywords="Tarsal tumour and chalazion natural treatment, eyelid cyst removal without surgery homeopathy, painless chalazion cure Greater Noida, meibomian cyst homeopathic doctor"
+        canonical="https://kanishkhomeopathy.com/treatment/tarsal-tumour"
         jsonLd={breadcrumb}
       />
 

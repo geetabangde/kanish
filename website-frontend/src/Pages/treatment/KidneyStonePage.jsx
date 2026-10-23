@@ -22,10 +22,10 @@ export function KidneyStonePage() {
   return (
     <>
       <SEO
-        title="Best Kidney Stone Homeopathic Doctor in Greater Noida West"
-        description="Get natural kidney stone care in Greater Noida West with homeopathy. Learn causes, symptoms, FAQs, and how homeopathic treatment may help without surgery."
-        keywords="Kidney Stone Treatment, Renal Calculi, Kidney Pain, Urinary Stones, Homeopathy for Kidney Stones"
-        canonical="https://www.kanishkhomeopathy.com/treatment/homeopathy-kidney-stone-removal/"
+        title="Kidney Stone Removal Without Surgery in Greater Noida West"
+        description="Painless kidney stone removal without surgery in Greater Noida West. Safely dissolve renal calculi and prevent recurrence with Dr. Kapil Singh. Consult today."
+        keywords="Kidney stone removal without surgery homeopathy, best kidney stone homeopathic doctor Greater Noida West, painless urinary stone dissolution, calcium oxalate renal calculi cure"
+        canonical="https://kanishkhomeopathy.com/treatment/homeopathy-kidney-stone-removal/"
         jsonLd={[{
           "@context": "https://schema.org",
           "@type": "FAQPage",

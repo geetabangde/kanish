@@ -70,10 +70,10 @@ export function SlipDiscPage() {
   return (
     <>
       <SEO
-        title="Slip Disc Treatment Without Surgery"
-        description="Get slip disc recovery without surgery in Greater Noida West. Learn causes, symptoms, FAQs, and why homeopathy may help with disc pain."
-        keywords="Slip Disc Treatment, Herniated Disc, Disc Prolapse, Sciatica Pain, Back Pain Treatment, Homeopathy for Slip Disc"
-        canonical="https://www.kanishkhomeopathy.com/treatment/slip-disc-recovery-without-surgery/"
+        title="Slip Disc Treatment Without Surgery in Greater Noida West"
+        description="Non-surgical slip disc and herniated disc recovery in Greater Noida West. Relieve L4-L5 nerve compression naturally with Dr. Kapil Singh. Consult today."
+        keywords="Slip disc treatment without surgery, herniated disc homeopathy Greater Noida, disc bulge recovery without operation, lumbar disc prolapse homeopathic doctor"
+        canonical="https://kanishkhomeopathy.com/treatment/slip-disc-recovery-without-surgery/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

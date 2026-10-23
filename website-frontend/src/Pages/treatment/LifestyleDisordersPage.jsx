@@ -70,10 +70,10 @@ export function LifestyleDisordersPage() {
   return (
     <>
       <SEO
-        title="Diabetes & Hypertension Management"
-        description="Manage lifestyle disorders like diabetes and hypertension naturally in Greater Noida West. Learn causes, symptoms, FAQs, and why homeopathy may help."
-        keywords="Lifestyle Disorders Treatment, Chronic Lifestyle Diseases, Diabetes, Obesity, Hypertension, Stress Disorders, Homeopathy Treatment"
-        canonical="https://www.kanishkhomeopathy.com/treatment/lifestyle-disorders-diabetes-hypertension/"
+        title="Diabetes & Hypertension Holistic Management | Greater Noida West"
+        description="Holistic homeopathic management for diabetes, hypertension, and metabolic syndrome in Greater Noida West. Natural support for long-term health with Dr. Kapil Singh."
+        keywords="Holistic diabetes and hypertension management homeopathy, high blood pressure natural homeopathic care, blood sugar stabilization without side effects, chronic fatigue lifestyle disease doctor"
+        canonical="https://kanishkhomeopathy.com/treatment/lifestyle-disorders-diabetes-hypertension/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

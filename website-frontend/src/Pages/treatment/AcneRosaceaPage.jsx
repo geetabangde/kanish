@@ -21,10 +21,10 @@ export function AcneRosaceaPage() {
   return (
     <>
       <SEO
-        title="Acne Rosacea Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
-        description="Understand Acne Rosacea, its causes, symptoms, and natural homeopathic treatment options. Expert skin care guidance by Dr. Kapil Singh at Kanishk Homeopathy."
-        keywords="Acne Rosacea Treatment, Rosacea Homeopathy, Facial Redness Treatment, Acne Rosacea Symptoms, Chronic Skin Redness, Natural Skin Care, Holistic Skin Treatment"
-        canonical="https://www.kanishkhomeopathy.com/treatment/acne-rosacea"
+        title="Acne Rosacea Treatment in Greater Noida West | Kanishk Homeopathy"
+        description="Gentle homeopathic relief for acne rosacea, facial redness, and broken capillaries in Greater Noida West. Safe, steroid-free skin care with Dr. Kapil Singh."
+        keywords="Acne rosacea treatment homeopathy, facial redness and rosacea cure, adult acne and erythema doctor Greater Noida, sensitive flushed skin natural treatment"
+        canonical="https://kanishkhomeopathy.com/treatment/acne-rosacea"
         jsonLd={breadcrumb}
       />
 

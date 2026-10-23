@@ -30,7 +30,6 @@ const ThankYou = lazy(() => import("./Pages/ThankYou"));
 const Natural_IBS_Treatment = lazy(() => import("./Pages/blog/Natural_IBS_Treatment").then(m => ({ default: m.Natural_IBS_Treatment })));
 const HomeopathyForDigestiveHealth_Blog = lazy(() => import("./Pages/blog/HomeopathyForDigestiveHealth_Blog.jsx").then(m => ({ default: m.HomeopathyForDigestiveHealth_Blog })));
 const Blog2 = lazy(() => import("./Pages/Blog/blog2.jsx"));
-const Gluten_Intolerance_Blog = lazy(() => import("./Pages/blog/glutenintolerance").then(m => ({ default: m.Gluten_Intolerance_Blog })));
 const Sciatica_Blog = lazy(() => import("./Pages/blog/sciatica").then(m => ({ default: m.Sciatica_Blog })));
 const Intestinal_Obstruction_Blog = lazy(() => import("./Pages/blog/intestinal_obstruction").then(m => ({ default: m.Intestinal_Obstruction_Blog })));
 const Vocal_Polyp_Blog = lazy(() => import("./Pages/blog/vocal_polyp.jsx").then(m => ({ default: m.Vocal_Polyp_Blog })));
@@ -150,7 +149,7 @@ function App() {
               <Route path="/natural-ibs-treatment" element={<Natural_IBS_Treatment />} />
 
               {/* Blog */}
-              <Route path="/news/glutenintolerance" element={<Gluten_Intolerance_Blog />} />
+              <Route path="/news/glutenintolerance" element={<Navigate to="/news/gluten-intolerance" replace />} />
               <Route path="/news/sciatica" element={<Sciatica_Blog />} />
               <Route path="/news/intestinal-obstruction" element={<Intestinal_Obstruction_Blog />} />
               <Route path="/news/vocal-polyp" element={<Vocal_Polyp_Blog />} />

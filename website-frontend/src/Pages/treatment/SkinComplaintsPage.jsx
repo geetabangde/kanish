@@ -54,10 +54,10 @@ export function SkinComplaintsPage() {
   return (
     <>
       <SEO
-        title="Psoriasis & Eczema Treatment in Greater Noida West"
-        description="Natural treatment for skin complaints, eczema, psoriasis, itching, and recurring rashes with personalized homeopathic care and trigger control."
-        keywords="Skin Complaints Treatment, Skin Disorders, Skin Allergy, Eczema, Psoriasis, Acne Treatment, Homeopathy for Skin Problems"
-        canonical="https://www.kanishkhomeopathy.com/treatment/skin-diseases-psoriasis-eczema/"
+        title="Psoriasis Treatment in Greater Noida West | Kanishk Homeopathy"
+        description="Specialized homeopathic treatment for plaque & scalp psoriasis in Greater Noida West. Safe, long-term remission without steroids with Dr. Kapil Singh."
+        keywords="Psoriasis treatment in Greater Noida West, scalp psoriasis homeopathy, natural psoriasis cure without steroids, chronic skin disease doctor Greater Noida West"
+        canonical="https://kanishkhomeopathy.com/treatment/skin-diseases-psoriasis-eczema/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

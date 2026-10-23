@@ -9,7 +9,7 @@ export const Sciatica_Blog_One = () => {
     <>
       <SEO
         title="Sciatica Pain Causes, Symptoms & Homeopathic Treatment"
-        description="Learn about sciatica nerve pain, its causes, symptoms, and safe homeopathic treatment for long-term relief."
+        description="Understand sciatica nerve pain, sharp radiating leg cramps, root causes, and safe homeopathic treatment for lasting pain relief with Dr. Kapil Singh."
         keywords="Sciatica Treatment, Sciatica, Sciatica pain, Sciatica treatment, sciatica pain treatment, Sciatica symptoms, Sciatic Nerve Pain, Homeopathy for Sciatica, Back Pain Treatment"
         canonical="https://www.kanishkhomeopathy.com/news/sciatica"
       />

@@ -77,10 +77,10 @@ export function JointPainsPage() {
   return (
     <>
       <SEO
-        title="Joint Pain & Arthritis Relief"
-        description="Get lasting joint pain and arthritis relief in Greater Noida West with homeopathy. Learn causes, symptoms, FAQs, and why personalized care may help."
-        keywords="Joint Pain Treatment, Arthritis Joint Pain, Knee Pain, Shoulder Pain, Chronic Joint Pain, Homeopathy for Joint Pain, Arthritis Treatment Greater Noida West"
-        canonical="https://www.kanishkhomeopathy.com/treatment/joint-pain-arthritis-homeopathy/"
+        title="Arthritis & Joint Pain Treatment in Greater Noida West"
+        description="Natural homeopathic relief for knee arthritis, osteoarthritis, and chronic joint pain in Greater Noida West. Reduce stiffness and inflammation with Dr. Kapil Singh."
+        keywords="Arthritis and joint pain homeopathy Greater Noida, knee osteoarthritis treatment homeopathy, rheumatoid joint stiffness natural relief, uric acid joint pain cure"
+        canonical="https://kanishkhomeopathy.com/treatment/joint-pain-arthritis-homeopathy/"
         jsonLd={[faqJsonLd, breadcrumb]}
       />
 

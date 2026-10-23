@@ -20,10 +20,10 @@ export function IntestinalObstructionPage() {
   return (
     <>
       <SEO
-        title="Intestinal Obstruction Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
-        description="Learn about intestinal obstruction, its causes, symptoms, diagnosis, and natural homeopathic treatment options. Expert digestive care by Dr. Kapil Singh at Kanishk Homeopathy."
-        keywords="Intestinal Obstruction Treatment, Bowel Obstruction Homeopathy, Intestinal Blockage Symptoms, Digestive Obstruction Treatment, Natural Bowel Care, Gastrointestinal Disorders"
-        canonical="https://www.kanishkhomeopathy.com/treatment/intestinal-obstruction"
+        title="Intestinal Obstruction Homeopathic Care | Greater Noida West"
+        description="Supportive homeopathic care for chronic sluggish bowel, partial motility issues, and abdominal discomfort in Greater Noida West with Dr. Kapil Singh."
+        keywords="Intestinal obstruction homeopathic care, subacute partial bowel obstruction homeopathy, chronic sluggish bowel motility treatment, non-surgical fecal impaction management"
+        canonical="https://kanishkhomeopathy.com/treatment/intestinal-obstruction"
         jsonLd={breadcrumb}
       />
 

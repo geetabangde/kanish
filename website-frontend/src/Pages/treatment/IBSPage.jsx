@@ -53,10 +53,10 @@ export function IBSPage() {
   return (
     <>
       <SEO
-        title="Irritable Bowel Syndrome (IBS) Relief"
-        description="Natural IBS care for bloating, abdominal pain, irregular bowel habits, and stress-related digestive flare-ups with personalized homeopathic treatment."
-        keywords="IBS Treatment, Irritable Bowel Syndrome Homeopathy, Digestive Disorder Treatment, IBS Symptoms Causes, Natural IBS Care, Gut Health Homeopathy"
-        canonical="https://www.kanishkhomeopathy.com/treatment/ibs-irritable-bowel-syndrome-cure/"
+        title="IBS Treatment in Greater Noida West | Irritable Bowel Syndrome Cure"
+        description="Holistic homeopathic cure for Irritable Bowel Syndrome (IBS) in Greater Noida West. Overcome alternating diarrhea, constipation, gas, and bloating naturally."
+        keywords="IBS treatment in Greater Noida West, irritable bowel syndrome homeopathic cure, alternating constipation diarrhea relief, stress-induced spastic colon homeopathy"
+        canonical="https://kanishkhomeopathy.com/treatment/ibs-irritable-bowel-syndrome-cure/"
         jsonLd={breadcrumb}
       />
 

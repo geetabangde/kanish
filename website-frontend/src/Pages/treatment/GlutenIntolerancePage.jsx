@@ -20,10 +20,10 @@ export function GlutenIntolerancePage() {
   return (
     <>
       <SEO
-        title="Gluten Intolerance Symptoms, Causes & Treatment | Kanishk Homeopathy"
-        description="Learn about gluten intolerance including symptoms, causes, diagnosis, and management. Kanishk Homeopathy offers natural and personalised care for digestive health in Greater Noida West."
-        keywords="Gluten Intolerance, Gluten Sensitivity Symptoms, Non Celiac Gluten Sensitivity, Digestive Problems Gluten, Gluten Intolerance Treatment, Natural Treatment for Gluten Intolerance, Homeopathy for Gluten Sensitivity, Kanishk Homeopathy"
-        canonical="https://www.kanishkhomeopathy.com/treatment/gluten-intolerance"
+        title="Gluten Intolerance & Wheat Allergy Treatment | Greater Noida West"
+        description="Natural homeopathic treatment for gluten sensitivity and wheat allergy in Greater Noida West. Heal gut lining, reduce bloating, and improve digestion safely."
+        keywords="Gluten intolerance and wheat allergy homeopathy, non-celiac gluten sensitivity natural treatment, wheat allergy bloating cure Greater Noida, malabsorption gut lining recovery homeopathy"
+        canonical="https://kanishkhomeopathy.com/treatment/gluten-intolerance"
         jsonLd={breadcrumb}
       />
 

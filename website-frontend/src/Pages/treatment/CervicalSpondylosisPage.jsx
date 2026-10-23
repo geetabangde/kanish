@@ -70,10 +70,10 @@ export function CervicalSpondylosisPage() {
   return (
     <>
       <SEO
-        title="Cervical Spondylosis Relief"
-        description="Relieve cervical spondylosis and neck pain naturally with homeopathy. Learn causes, symptoms, FAQs, and why personalized treatment may help."
-        keywords="Cervical Spondylosis Treatment, Neck Pain Homeopathy, Cervical Spine Degeneration, Cervical Spondylosis Symptoms, Natural Neck Pain Treatment, Spine Health Homeopathy"
-        canonical="https://www.kanishkhomeopathy.com/treatment/cervical-spondylosis-neck-pain/"
+        title="Cervical Spondylosis & Neck Pain Treatment | Greater Noida West"
+        description="Non-surgical cervical spondylosis and neck pain treatment in Greater Noida West. Relieve neck stiffness, radiating arm numbness, and disc strain with Dr. Kapil Singh."
+        keywords="Cervical spondylosis neck pain treatment, neck pain and stiffness homeopathy, cervical spine pain doctor Greater Noida, non-surgical cervical spondylitis relief"
+        canonical="https://kanishkhomeopathy.com/treatment/cervical-spondylosis-neck-pain/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

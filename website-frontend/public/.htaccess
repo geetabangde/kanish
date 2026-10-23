@@ -36,6 +36,7 @@
   # Blog Aliases Direct 301
   RewriteRule ^blog/natural-ibs-treatment/?$ /natural-ibs-treatment [R=301,L]
   RewriteRule ^blog/gluten-intolerance/?$ /news/gluten-intolerance [R=301,L]
+  RewriteRule ^news/glutenintolerance/?$ /news/gluten-intolerance [R=301,L]
   RewriteRule ^blog/sciatica/?$ /news/sciatica [R=301,L]
   RewriteRule ^blog/sinusitis/?$ /news/sinusitis [R=301,L]
   RewriteRule ^blog/fistula-in-ano/?$ /news/fistula-in-ano [R=301,L]
@@ -82,3 +83,25 @@
   AddOutputFilterByType DEFLATE application/javascript
   AddOutputFilterByType DEFLATE application/x-javascript
 </IfModule>
+
+# Security Headers Implementation
+<IfModule mod_headers.c>
+  # 1. HSTS (Enforce HTTPS for 1 year, including subdomains)
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+
+  # 2. Prevent MIME-Type Sniffing
+  Header always set X-Content-Type-Options "nosniff"
+
+  # 3. Clickjacking Protection
+  Header always set X-Frame-Options "SAMEORIGIN"
+
+  # 4. Referrer Policy
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+  # 5. Disable unused browser permissions
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
+  # 6. Content Security Policy (allows GTM, Analytics, Fonts, YouTube, Maps, Cashfree, & API)
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://sdk.cashfree.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https: blob:; media-src 'self' data: https: blob:; connect-src 'self' https://login.kanishkhomeopathy.com https://api.cashfree.com https://sandbox.cashfree.com https://payments.cashfree.com https://www.google-analytics.com https://*.google-analytics.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://maps.google.com https://www.google.com https://sdk.cashfree.com https://payments.cashfree.com; object-src 'none'; base-uri 'self';"
+</IfModule>
+

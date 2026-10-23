@@ -53,10 +53,10 @@ export function LumbarSpondylosisPage() {
   return (
     <>
       <SEO
-        title="Lumbar Spondylosis Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
-        description="Natural lumbar spondylosis treatment for lower back pain, stiffness, posture strain, and recurring discomfort with personalized homeopathic care."
-        keywords="Lumbar Spondylosis Treatment, Lower Back Pain, Spine Degeneration, Spondylosis Homeopathy, Chronic Back Pain, Natural Spine Care"
-        canonical="https://www.kanishkhomeopathy.com/treatment/lumbar-spondylosis"
+        title="Lumbar Spondylosis Treatment in Greater Noida West | Kanishk Homeopathy"
+        description="Specialized homeopathic treatment for lumbar spondylosis and lower spine stiffness in Greater Noida West. Relieve degenerative back pain naturally with Dr. Kapil Singh."
+        keywords="Lumbar spondylosis homeopathic treatment, lower back degenerative spine care, lumbar spine stiffness homeopathy, chronic lumbago treatment Greater Noida"
+        canonical="https://kanishkhomeopathy.com/treatment/lumbar-spondylosis"
         jsonLd={breadcrumb}
       />
 

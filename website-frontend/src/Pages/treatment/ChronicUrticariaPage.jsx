@@ -21,10 +21,10 @@ export function ChronicUrticariaPage() {
   return (
     <>
       <SEO
-        title="Chronic Urticaria Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
-        description="Understand chronic urticaria (chronic hives), its causes, symptoms, triggers, and natural homeopathic treatment for long-term relief. Expert care by Dr. Kapil Singh."
-        keywords="Chronic Urticaria Treatment, Chronic Hives Homeopathy, Urticaria Symptoms, Skin Allergy Treatment, Itchy Hives Treatment, Natural Allergy Care"
-        canonical="https://www.kanishkhomeopathy.com/treatment/chronic-urticaria"
+        title="Chronic Urticaria & Hives Treatment in Greater Noida West"
+        description="Steroid-free homeopathic treatment for chronic urticaria, hives, and allergic skin wheals in Greater Noida West. Calm histamine flares naturally with Dr. Kapil Singh."
+        keywords="Chronic urticaria and hives treatment homeopathy, skin allergy hives natural relief, red itchy wheals homeopathic doctor, histamine allergy relief without antihistamines"
+        canonical="https://kanishkhomeopathy.com/treatment/chronic-urticaria"
         jsonLd={breadcrumb}
       />
 

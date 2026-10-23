@@ -70,10 +70,10 @@ export function AdenoidHypertrophyPage() {
   return (
     <>
       <SEO
-        title="Adenoids Treatment for Children"
-        description="Get natural adenoid hypertrophy care for children in Greater Noida West. Learn causes, symptoms, FAQs, and why homeopathy may help avoid surgery."
-        keywords="Adenoid Hypertrophy Treatment, Enlarged Adenoids, Mouth Breathing in Children, Snoring Child, Homeopathy for Adenoids"
-        canonical="https://www.kanishkhomeopathy.com/treatment/adenoid-hypertrophy-children-homeopathy/"
+        title="Adenoid Hypertrophy Treatment for Kids Without Surgery | Greater Noida"
+        description="Safe pediatric homeopathy for enlarged adenoids in Greater Noida West. Help children overcome mouth breathing, snoring, and recurring infections without surgery."
+        keywords="Adenoid hypertrophy treatment for kids without surgery, child enlarged adenoids homeopathy Greater Noida, kids mouth breathing snoring cure, adenoiditis non-surgical pediatric treatment"
+        canonical="https://kanishkhomeopathy.com/treatment/adenoid-hypertrophy-children-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

@@ -54,10 +54,10 @@ export function GallStonePage() {
   return (
     <>
       <SEO
-        title="Gall Stone Treatment without Surgery in Greater Noida West"
-        description="Natural gallstone care with personalized homeopathic treatment, diet support, symptom relief, and guidance for recurring gallbladder pain."
-        keywords="Gall Stone Treatment, Gall Bladder Stone, Cholelithiasis, Gall Stone Pain, Homeopathy for Gall Stones"
-        canonical="https://www.kanishkhomeopathy.com/treatment/gallbladder-stone-homeopathy/"
+        title="Gallbladder Stone Treatment Without Surgery in Greater Noida West"
+        description="Non-surgical gallbladder stone and biliary sludge treatment with advanced homeopathy in Greater Noida West. Avoid cholecystectomy surgery safely with Dr. Kapil Singh."
+        keywords="Gallbladder stone treatment without surgery homeopathy, gallstone dissolution natural treatment Greater Noida, biliary sludge relief without cholecystectomy, avoid gallbladder removal surgery homeopathy"
+        canonical="https://kanishkhomeopathy.com/treatment/gallbladder-stone-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

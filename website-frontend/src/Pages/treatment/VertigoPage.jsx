@@ -18,10 +18,10 @@ export function VertigoPage() {
   return (
     <>
         <SEO
-          title="Vertigo Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
-          description="Learn about Vertigo, its causes, symptoms, diagnosis, and safe natural homeopathic treatment options. Expert balance care at Kanishk Homeopathy."
+          title="Vertigo Treatment in Greater Noida West | Kanishk Homeopathy"
+          description="Specialized vertigo & dizziness treatment in Greater Noida West. Address BPPV, inner ear disorders, and balance issues safely with Dr. Kapil Singh. Book now."
           keywords="Vertigo Treatment, Dizziness Symptoms, Inner Ear Treatment, BPPV Homeopathy, Balance Disorder Treatment"
-          canonical="https://www.kanishkhomeopathy.com/treatment/vertigo"
+          canonical="https://kanishkhomeopathy.com/treatment/vertigo"
           jsonLd={breadcrumb}
         />
     

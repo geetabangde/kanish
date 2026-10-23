@@ -120,7 +120,7 @@ export function ErectileDysfunctionPage() {
     <>
       <SEO
         title="Erectile Dysfunction Treatment in Greater Noida | Homeopathy Doctor"
-        description="Effective, confidential, and natural homeopathic treatment for Erectile Dysfunction (ED) in Greater Noida West. Address poor circulation, diabetes, and performance anxiety safely."
+        description="Confidential and natural homeopathic treatment for Erectile Dysfunction in Greater Noida West. Safe, non-invasive recovery with Dr. Kapil Singh. Book today."
         keywords="Erectile Dysfunction Treatment, ED Homeopathy Greater Noida, Impotence Cure, Natural Treatment for ED, Performance Anxiety Homeopathy, Men Health Doctor Greater Noida"
         canonical="https://www.kanishkhomeopathy.com/treatment/erectile-dysfunction-treatment-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}

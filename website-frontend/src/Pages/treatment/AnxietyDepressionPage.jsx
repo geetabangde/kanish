@@ -90,7 +90,7 @@ export function AnxietyDepressionPage() {
     <>
       <SEO
         title="Natural Anxiety & Depression Relief No Side Effects | Kanishk Homeopathy"
-        description="Overcome anxiety, panic attacks, chronic stress, and depression naturally with safe, non-habit forming homeopathic care in Greater Noida West. Expert care by Dr. Kapil Singh."
+        description="Overcome anxiety, panic attacks, and stress naturally with safe, non-habit-forming homeopathy in Greater Noida West. Consult Dr. Kapil Singh today."
         keywords="Anxiety and depression homeopathy, natural anxiety relief no side effects, panic attack treatment homeopathy, depression relief greater noida, stress management homeopathy"
         canonical="https://www.kanishkhomeopathy.com/treatment/anxiety-depression-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}

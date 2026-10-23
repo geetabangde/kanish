@@ -29,8 +29,16 @@ const AppointmentHeader = () => {
     minHeight: "280px",
   }}
 >
-  <h1 className="visually-hidden">Kanishk Homeopathy Clinic - Expert Homeopathic Treatment in Greater Noida West</h1>
-</section>
+      <div className="visually-hidden">
+        <h1>Trusted Homeopathic Doctor & Clinic in Greater Noida West - Dr. Kapil Singh</h1>
+        <p>
+          Led by Dr. Kapil Singh with 18+ years of clinical experience and over 4.5 lakh patients treated, Kanishk Homeopathy provides personalized, root-cause healing without side effects. Conveniently located at Gaur City 2, Greater Noida West, offering safe, non-surgical homeopathic care for chronic pain, sciatica, kidney stones, skin disorders, and allergies.
+        </p>
+        <button type="button" onClick={scrollToForm}>
+          Book Consultation at Kanishk Homeopathy, Gaur City 2, Greater Noida West
+        </button>
+      </div>
+    </section>
 
 
   

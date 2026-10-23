@@ -120,7 +120,7 @@ export function ObesityWeightManagementPage() {
     <>
       <SEO
         title="Homeopathy for Weight Loss | Obesity & Weight Management Greater Noida"
-        description="Treat the root cause of obesity with personalized homeopathy in Greater Noida West. Safe, natural weight management addressing sluggish metabolism, thyroid, and PCOS with BMI evaluation."
+        description="Holistic weight loss with personalized homeopathy in Greater Noida West. Correct sluggish metabolism, thyroid, and PCOS naturally with Dr. Kapil Singh."
         keywords="Obesity and Weight Management, Homeopathy for Weight Loss, Natural Weight Loss Greater Noida, Treat Root Cause of Obesity, BMI Weight Loss Clinic, Homeopathic Medicine for Obesity"
         canonical="https://www.kanishkhomeopathy.com/treatment/obesity-weight-management/"
         jsonLd={[faqSchema, breadcrumb]}

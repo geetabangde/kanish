@@ -69,10 +69,10 @@ export function AsthmaPage() {
   return (
     <>
       <SEO
-        title="Asthma Treatment in Greater Noida West"
-        description="Get natural asthma management in Greater Noida West with homeopathy. Learn causes, symptoms, FAQs, and why personalized care may reduce flare-ups."
-        keywords="Asthma Treatment, Bronchial Asthma, Breathing Problem, Wheezing, Homeopathy for Asthma"
-        canonical="https://www.kanishkhomeopathy.com/treatment/asthma-management-homeopathy/"
+        title="Asthma Treatment in Greater Noida West | Kanishk Homeopathy"
+        description="Natural bronchial asthma treatment for children and adults in Greater Noida West. Reduce inhaler dependency and wheezing flare-ups safely with Dr. Kapil Singh."
+        keywords="Asthma treatment in Greater Noida West, bronchial asthma homeopathy for adults kids, inhaler dependence reduction homeopathy, chest wheezing breathlessness doctor"
+        canonical="https://kanishkhomeopathy.com/treatment/asthma-management-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

@@ -8,10 +8,10 @@ export const Vertigo_Homeopathy_Blog = () => {
   return (
     <>
       <SEO
-        title="Homeopathic Treatment for Vertigo"
-        description="Learn how homeopathy helps in treating vertigo naturally by improving balance, reducing dizziness, and strengthening the nervous system."
+        title="Homeopathic Remedies for Vertigo & Dizziness | Dr. Kapil Singh"
+        description="Discover effective homeopathic remedies for vertigo and dizziness. Improve inner-ear balance and calm head spinning naturally with Dr. Kapil Singh."
         keywords="Vertigo Homeopathy Treatment, Dizziness Homeopathic Medicine, Natural Vertigo Relief"
-        canonical="https://www.kanishkhomeopathy.com/news/vertigo-homeopathy"
+        canonical="https://kanishkhomeopathy.com/news/Vertigo-treatment"
       />
 
       <section class="blog-details spad">

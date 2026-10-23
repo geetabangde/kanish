@@ -120,7 +120,7 @@ export function PrematureEjaculationPage() {
     <>
       <SEO
         title="Premature Ejaculation Treatment in Greater Noida | Homeopathy Doctor"
-        description="Confidential, gentle, and effective homeopathic treatment for Premature Ejaculation (PE) in Greater Noida West. Overcome early climax and performance anxiety naturally."
+        description="Confidential homeopathic care for premature ejaculation in Greater Noida West. Overcome early climax and performance anxiety naturally with Dr. Kapil Singh."
         keywords="Premature Ejaculation Treatment, PE Homeopathy Greater Noida, Early Ejaculation Cure, Stop Early Climax Naturally, Male Sexual Health Doctor Greater Noida"
         canonical="https://www.kanishkhomeopathy.com/treatment/premature-ejaculation-treatment-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}

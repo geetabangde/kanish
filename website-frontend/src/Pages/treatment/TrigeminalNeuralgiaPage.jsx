@@ -78,10 +78,10 @@ export function TrigeminalNeuralgiaPage() {
   return (
     <>
       <SEO
-        title="Trigeminal Neuralgia Treatment"
-        description="Get trigeminal neuralgia relief in Greater Noida West with homeopathy. Learn causes, symptoms, FAQs, and why personalized care may help facial nerve pain."
-        keywords="Trigeminal Neuralgia Treatment, Facial Nerve Pain, Trigeminal Nerve Disorder, Homeopathy for Neuralgia, Chronic Facial Pain"
-        canonical="https://www.kanishkhomeopathy.com/treatment/trigeminal-neuralgia-nerve-pain/"
+        title="Trigeminal Neuralgia Treatment in Greater Noida West | Nerve Pain Relief"
+        description="Specialized homeopathic relief for trigeminal neuralgia and severe electric facial nerve pain in Greater Noida West. Safe, non-surgical care with Dr. Kapil Singh."
+        keywords="Trigeminal neuralgia treatment homeopathy, facial electric shock nerve pain relief, 5th cranial nerve pain doctor Greater Noida, tic douloureux natural cure without surgery"
+        canonical="https://kanishkhomeopathy.com/treatment/trigeminal-neuralgia-nerve-pain/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

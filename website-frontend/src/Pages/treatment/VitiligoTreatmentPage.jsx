@@ -121,7 +121,7 @@ export function VitiligoTreatmentPage() {
     <>
       <SEO
         title="Vitiligo & Leucoderma Treatment in Greater Noida West | Kanishk Homeopathy"
-        description="Safe, natural, and permanent homeopathic treatment for vitiligo and leucoderma (white patches). Halt patch progression and stimulate natural melanocyte repigmentation with Dr. Kapil Singh."
+        description="Safe, natural vitiligo & leucoderma treatment in Greater Noida West. Halt patch spread and stimulate natural repigmentation with Dr. Kapil Singh. Consult today."
         keywords="Vitiligo treatment homeopathy, Leucoderma treatment Greater Noida West, safed daag homeopathy doctor, white patches natural cure, best homeopathy clinic for vitiligo"
         canonical="https://www.kanishkhomeopathy.com/treatment/vitiligo-leucoderma-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}

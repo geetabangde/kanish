@@ -70,10 +70,10 @@ export function AllergicRhinitisPage() {
   return (
     <>
       <SEO
-        title="Allergic Rhinitis Relief"
-        description="Find lasting allergic rhinitis and dust allergy relief with homeopathy. Learn causes, symptoms, FAQs, and why personalized treatment may help."
-        keywords="Allergic Rhinitis Treatment, Hay Fever Homeopathy, Nasal Allergy Treatment, Sneezing Allergy, Allergic Rhinitis Symptoms, Natural Allergy Care"
-        canonical="https://www.kanishkhomeopathy.com/treatment/allergic-rhinitis-dust-allergy/"
+        title="Allergic Rhinitis & Dust Allergy Treatment in Greater Noida West"
+        description="Permanent relief from allergic rhinitis, morning sneezing, and dust allergies with personalized homeopathy in Greater Noida West. Safe care by Dr. Kapil Singh."
+        keywords="Allergic rhinitis and dust allergy treatment homeopathy, pollen and dust sneezing cure Greater Noida, morning sneezing allergy homeopathic doctor, seasonal hay fever homeopathy"
+        canonical="https://kanishkhomeopathy.com/treatment/allergic-rhinitis-dust-allergy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
       <TreatmentStickyBar treatmentName="Allergic Rhinitis Treatment" />

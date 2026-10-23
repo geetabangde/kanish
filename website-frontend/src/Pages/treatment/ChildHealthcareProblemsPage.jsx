@@ -78,10 +78,10 @@ export function ChildHealthcareProblemsPage() {
   return (
     <>
       <SEO
-        title="Best Child Homeopathic Doctor in Greater Noida West"
-        description="Gentle homeopathic care for child health problems, frequent infections, low immunity, poor appetite, and healthy growth with personalized treatment."
-        keywords="Child Healthcare Problems, Pediatric Health Issues, Child Immunity Problems, Homeopathy for Children, Child Growth Issues, Natural Child Treatment"
-        canonical="https://www.kanishkhomeopathy.com/treatment/pediatric-homeopathy-child-healthcare/"
+        title="Best Child Homeopathic Doctor in Greater Noida West | Pediatric Care"
+        description="Trusted pediatric homeopathy in Greater Noida West for child immunity, frequent colds, tonsillitis, poor appetite, and healthy growth with Dr. Kapil Singh."
+        keywords="Best child homeopathic doctor in Greater Noida West, pediatric immunity booster homeopathy, frequent child colds coughs natural clinic, safe baby homeopathic doctor Gaur City"
+        canonical="https://kanishkhomeopathy.com/treatment/pediatric-homeopathy-child-healthcare/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

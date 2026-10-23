@@ -9,7 +9,7 @@ export const WomensHealth_Blog = () => {
     <>
       <SEO
         title="Women's Health: PCOD, Leucorrhoea, Menstrual Disorders & Fibroids Homeopathy Treatment"
-        description="Effective homeopathic treatment for women's health issues including PCOD without side effects in Greater Noida, Leucorrhoea, Menstrual Disorders, and Fibroids."
+        description="Gentle homeopathic care for women's health issues: PCOD, leucorrhoea, irregular periods, and fibroids. Natural hormonal balance with Dr. Kapil Singh."
         keywords="PCOD treatment without side effects Greater Noida, Leucorrhoea Homeopathy, Menstrual Disorders Treatment, Fibroid Treatment Homeopathy, Women's Health"
         canonical="https://www.kanishkhomeopathy.com/blog/womens-health-homeopathy/"
       />

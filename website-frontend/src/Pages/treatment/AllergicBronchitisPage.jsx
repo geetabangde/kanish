@@ -21,10 +21,10 @@ export function AllergicBronchitisPage() {
   return (
     <>
       <SEO
-        title="Allergic Bronchitis Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
-        description="Learn about allergic bronchitis, its causes, symptoms, diagnosis, and natural homeopathic treatment. Expert respiratory care by Dr. Kapil Singh at Kanishk Homeopathy."
-        keywords="Allergic Bronchitis Treatment, Allergic Bronchitis Homeopathy, Chronic Cough Allergy, Bronchial Inflammation, Respiratory Allergy Treatment, Natural Bronchitis Care"
-        canonical="https://www.kanishkhomeopathy.com/treatment/allergic-bronchitis"
+        title="Allergic Bronchitis & Chronic Cough Treatment | Greater Noida West"
+        description="Effective homeopathic relief for allergic bronchitis and chronic chest cough in Greater Noida West. Soothe inflamed airways naturally with Dr. Kapil Singh."
+        keywords="Allergic bronchitis homeopathic treatment, persistent dry allergic cough cure, chronic bronchial inflammation homeopathy, post-viral reactive cough doctor Greater Noida"
+        canonical="https://kanishkhomeopathy.com/treatment/allergic-bronchitis"
         jsonLd={breadcrumb}
       />
 

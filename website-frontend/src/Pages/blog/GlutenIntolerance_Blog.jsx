@@ -10,10 +10,10 @@ export const GlutenIntolerance_Blog = () => {
 
     <>
       <SEO
-        title="Gluten Intolerance: Symptoms & Natural Management | Kanishk Homeopathy Blog"
-        description="Learn about gluten intolerance, its symptoms, causes, and effective natural homeopathic management options for better digestive health and overall wellness."
+        title="Gluten Intolerance: Symptoms & Natural Relief | Kanishk Homeopathy"
+        description="Learn about gluten intolerance symptoms, causes, and natural homeopathic options to ease digestion and soothe gut inflammation with Dr. Kapil Singh."
         keywords="Gluten Intolerance, Celiac Disease, Digestive Health, Homeopathic Treatment Gluten Intolerance, Wheat Allergy, Natural Gut Health, Holistic Health Tips"
-        canonical="https://www.kanishkhomeopathy.com/blog/gluten-intolerance"
+        canonical="https://kanishkhomeopathy.com/news/gluten-intolerance"
       />
 
       <section className="blog-details spad">

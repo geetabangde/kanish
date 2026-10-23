@@ -69,10 +69,10 @@ export function SinusitisPage() {
   return (
     <>
       <SEO
-        title="Chronic Sinusitis Relief"
-        description="Get lasting chronic sinusitis relief in Greater Noida West with personalized homeopathic care. Learn causes, symptoms, FAQs, and why homeopathy may help."
-        keywords="Sinusitis Treatment, Sinus Infection, Chronic Sinusitis, Nasal Congestion, Sinus Headache, Homeopathy for Sinusitis"
-        canonical="https://www.kanishkhomeopathy.com/treatment/chronic-sinusitis-relief-homeopathy/"
+        title="Chronic Sinusitis Treatment Without Surgery | Greater Noida West"
+        description="Non-surgical chronic sinusitis and sinus headache relief in Greater Noida West. Reduce nasal congestion, polyps, and post-nasal drip naturally with Dr. Kapil Singh."
+        keywords="Chronic sinusitis treatment without surgery, sinus headache and congestion homeopathy, maxillary and frontal sinus relief Greater Noida, nasal polyp shrinkage with homeopathy"
+        canonical="https://kanishkhomeopathy.com/treatment/chronic-sinusitis-relief-homeopathy/"
         jsonLd={[faqJsonLd, breadcrumb]}
       />
 

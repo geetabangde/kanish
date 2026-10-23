@@ -21,7 +21,7 @@ export function FistulaInAno() {
     <>
       <SEO
         title="Fistula in Ano Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
-        description="Learn about Fistula in Ano, its causes, symptoms, diagnosis, and effective long-term natural homeopathic treatment. Expert guidance by Dr. Kapil Singh at Kanishk Homeopathy."
+        description="Non-surgical homeopathic treatment for Fistula in Ano in Greater Noida West. Gentle, long-term healing and recurrence prevention with Dr. Kapil Singh."
         keywords="Fistula in Ano Treatment, Anal Fistula Homeopathy, Fistula Symptoms Causes, Chronic Anal Fistula Treatment, Natural Fistula Care, Non-Surgical Fistula Treatment"
         canonical="https://www.kanishkhomeopathy.com/treatment/fistula-in-ano"
         jsonLd={breadcrumb}

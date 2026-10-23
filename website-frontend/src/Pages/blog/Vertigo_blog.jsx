@@ -9,10 +9,10 @@ export const VertigoBlog = () => {
     <>
 
       <SEO
-        title="Vertigo Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
-        description="Learn about vertigo, its causes, symptoms, and natural homeopathic treatment options. Expert guidance by Dr. Kapil Singh at Kanishk Homeopathy for long-term relief."
+        title="Understanding Vertigo: Symptoms, Causes & Natural Relief | Blog"
+        description="Explore vertigo causes, spinning sensations, triggers, and natural homeopathic remedies for lasting inner ear balance. Expert guide by Dr. Kapil Singh."
         keywords="Vertigo Treatment, Vertigo Homeopathy, Dizziness Causes, Vertigo Symptoms, Natural Treatment for Vertigo, Inner Ear Balance, Holistic Vertigo Care"
-        canonical="https://www.kanishkhomeopathy.com/blog/vertigo-treatment"
+        canonical="https://kanishkhomeopathy.com/news/vertigo"
       />
 
       <section className="blog-details spad">

@@ -120,7 +120,7 @@ export function AutismAdhdChildrenPage() {
     <>
       <SEO
         title="Homeopathic Support for Children with Autism & ADHD | Greater Noida"
-        description="Compassionate homeopathic support for children with Autism and ADHD in Greater Noida West. Gentle, non-sedative care to ease sensory overload, hyperactivity, sleep, and gut distress."
+        description="Gentle, non-sedative homeopathic care for children with Autism & ADHD in Greater Noida West. Ease sensory overload and calm hyperactivity with Dr. Kapil Singh."
         keywords="Autism and ADHD in Children, Homeopathic Support for Autism, Homeopathy for ADHD Children, Pediatric Homeopathy Greater Noida, Child Neurodevelopmental Support, Sensory Overload Homeopathy"
         canonical="https://www.kanishkhomeopathy.com/treatment/autism-adhd-children-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}

@@ -121,7 +121,7 @@ export function InsomniaSleepDisordersPage() {
     <>
       <SEO
         title="Natural Insomnia & Sleep Disorders Treatment | Kanishk Homeopathy"
-        description="Overcome chronic insomnia, sleeplessness, and sleep disorders naturally without sleeping pills or addiction. Experience deep, restful sleep with Dr. Kapil Singh in Greater Noida West."
+        description="Overcome chronic insomnia naturally without sleeping pills or addiction. Restore deep, restful sleep with Dr. Kapil Singh in Greater Noida West. Book today."
         keywords="Insomnia treatment homeopathy, Sleep disorders treatment Greater Noida West, cure sleeplessness naturally, non addictive sleeping remedies, chronic insomnia specialist doctor"
         canonical="https://www.kanishkhomeopathy.com/treatment/insomnia-sleep-disorders-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}

@@ -175,8 +175,8 @@ const Testimonials = () => {
   return (
     <>
       <SEO
-        title="Kanishk Homeopathy Clinic | Best Homeopathic Doctor in Greater Noida West | sciatica pain,sciatica treatment"
-        description="Kanishk Homeopathy is a trusted homeopathy clinic in Greater Noida West offering safe, natural, and personalized treatment for sinusitis, allergic rhinitis,sciatica pain,sciatica treatment, vertigo, and chronic conditions."
+        title="Best Homeopathic Doctor in Greater Noida West | Kanishk Homeopathy"
+        description="Trusted homeopathy clinic in Greater Noida West. Dr. Kapil Singh offers safe, personalized care for chronic pain, skin, and allergies. Book your consultation."
         keywords="Kanishk Homeopathy, government homeo hospital near me,homeopathic medicine near me,homeo doctor,allergic rhinitis and fever,sinus problems,allergic rhinitis,sinusitis treatment,Sciatica treatment,sinusitis,Sciatica pain,homeopathy,vertigo,Sciatica,homeopathic medicine,homeo medicine"
         canonical="https://kanishkhomeopathy.com/"
         jsonLd={[

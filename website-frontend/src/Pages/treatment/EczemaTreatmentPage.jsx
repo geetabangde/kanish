@@ -57,10 +57,10 @@ export function EczemaTreatmentPage() {
   return (
     <>
       <SEO
-        title="Best Eczema Homeopathic Doctor in Greater Noida | Atopic Dermatitis Cure"
-        description="Get permanent relief from Eczema and Atopic Dermatitis without steroids. Consult the best eczema homeopathic doctor in Greater Noida for safe, natural skin healing."
-        keywords="Eczema homeopathic doctor Greater Noida, Atopic Dermatitis treatment, homeopathy for eczema, natural cure for dry itchy skin"
-        canonical="https://www.kanishkhomeopathy.com/treatment/eczema-atopic-dermatitis/"
+        title="Eczema & Atopic Dermatitis Treatment | Greater Noida West"
+        description="Relieve eczema and atopic dermatitis naturally without steroids. Consult Dr. Kapil Singh in Greater Noida West for safe, root-cause skin healing."
+        keywords="Eczema and atopic dermatitis homeopathic treatment, best eczema homeopathic doctor Greater Noida, natural cure for weeping itchy eczema, dry skin eczema relief without steroids"
+        canonical="https://kanishkhomeopathy.com/treatment/eczema-atopic-dermatitis/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 
