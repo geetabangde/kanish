@@ -1,13 +1,37 @@
 import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from 'react-router-dom';
-import SEO from '../../Component/SEO.jsx'
+import SEO from '../../Component/SEO.jsx';
+import { FAQWithSearch } from "../../Component/FAQWithSearch";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import { FaCheckCircle } from "react-icons/fa";
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 
 export function AllergicBronchitisPage() {
+  const bronchitisFaqs = [
+    {
+      q: "How does homeopathy treat allergic bronchitis and persistent chronic cough?",
+      a: "Homeopathy desensitizes the hyper-reactive bronchial airways and calms chronic inflammation naturally. By stimulating respiratory mucosal immunity, it eliminates coughing spells without sedating cough syrups."
+    },
+    {
+      q: "How quickly can I expect relief from coughing fits and chest tightness?",
+      a: "Acute coughing spasms, throat tickling, and nocturnal coughing fits typically show meaningful improvement within 7 to 14 days. Deep constitutional healing to prevent seasonal bronchitis takes 2 to 4 months."
+    },
+    {
+      q: "Can homeopathic remedies help reduce my reliance on inhalers or cough syrups?",
+      a: "Yes. As bronchial inflammation subsides and airway hyper-responsiveness normalizes, patients find their requirement for bronchodilators and suppressive syrups steadily decreases under medical guidance."
+    },
+    {
+      q: "Can children with seasonal bronchitis safely take homeopathic medicines?",
+      a: "Yes. Homeopathic remedies are gentle, sweet-tasting, non-toxic, and free from side effects, making them the preferred treatment for infants and young children prone to recurrent chest colds."
+    },
+    {
+      q: "What environmental precautions should I take during allergic bronchitis treatment?",
+      a: "Avoid exposure to cold night air, tobacco smoke, harsh chemical fumes, and construction dust. Using an air purifier in NCR cities and drinking warm water throughout the day accelerates recovery."
+    }
+  ];
+
   const breadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -139,6 +163,23 @@ export function AllergicBronchitisPage() {
 
           </div>
         </section>
+
+        
+        {/* DR. KAPIL SINGH HOMEOPATHIC APPROACH */}
+        <section className="py-5 bg-white border-top border-bottom">
+          <div className="container">
+            <h2 className="fw-bold mb-3">Dr. Kapil Singh’s Homeopathic Approach to Allergic Bronchitis</h2>
+            <p className="fs-5 text-muted">
+              Allergic bronchitis involves persistent inflammation and hypersensitivity of the bronchial airways, often resulting in lingering dry coughs, chest tightness, and reactive wheezing. At Kanishk Homeopathy in Greater Noida West, Dr. Kapil Singh approaches allergic bronchitis by targeting the underlying hyper-responsive respiratory immune system rather than relying indefinitely on cough suppressants or steroid inhalers. Remedies such as Blatta Orientalis, Drosera Rotundifolia, Ipecacuanha, and Arsenicum Album are tailored to the patient’s specific cough modalities, environmental dust sensitivity, and weather triggers.
+            </p>
+            <p className="fs-5 text-muted">
+              Homeopathic medicines soothe inflamed bronchial mucosa, liquefy tenacious mucus, and reduce hypersensitivity to air pollution, cold drafts, and seasonal pollen. This targeted immune strengthening prevents acute attacks from turning into chronic bronchial remodeling, allowing patients to breathe comfortably, sleep through the night without coughing spells, and achieve lasting pulmonary vitality.
+            </p>
+          </div>
+        </section>
+
+        {/* FAQ ACCORDION WITH SEARCH & SCHEMA */}
+        <FAQWithSearch faqData={bronchitisFaqs} />
 
         {/* MANAGEMENT */}
         <section className="py-5">

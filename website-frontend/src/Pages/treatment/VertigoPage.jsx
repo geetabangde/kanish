@@ -2,9 +2,34 @@ import React from "react";
 import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from 'react-router-dom';
-import SEO from '../../Component/SEO.jsx'
+import SEO from '../../Component/SEO.jsx';
+import { FAQWithSearch } from "../../Component/FAQWithSearch";
+import { FaCheckCircle } from "react-icons/fa";
 
 export function VertigoPage() {
+  const vertigoFaqs = [
+    {
+      q: "How long does it take to see noticeable improvement in vertigo with homeopathy?",
+      a: "Most patients experience a noticeable reduction in spinning intensity, nausea, and balance instability within 2 to 4 weeks. Chronic or recurrent vestibular conditions like Meniere's disease or severe positional vertigo typically require 2 to 4 months of constitutional therapy for complete long-term stabilization."
+    },
+    {
+      q: "Can homeopathy cure vertigo permanently and prevent recurring attacks?",
+      a: "Yes. By addressing the root cause—such as inner ear fluid congestion, cervical nerve irritation, or vascular microcirculation—homeopathy strengthens vestibular nerve resilience, significantly minimizing or eliminating recurring episodes."
+    },
+    {
+      q: "Can I take homeopathic medicines alongside my conventional dizziness pills?",
+      a: "Yes. Homeopathic remedies can be taken safely alongside conventional allopathic medicines. We recommend maintaining a 30-minute gap between doses. As balance and inner ear function steadily improve, conventional sedatives can often be tapered under medical advice."
+    },
+    {
+      q: "Are there any dietary or lifestyle changes recommended during vertigo treatment?",
+      a: "Staying well-hydrated, avoiding abrupt head movements, reducing excess caffeine, alcohol, and high-sodium foods, and practicing gentle vestibular rehabilitation exercises help accelerate balance recovery."
+    },
+    {
+      q: "Is homeopathic treatment safe for elderly patients suffering from vertigo?",
+      a: "Yes. Homeopathic medicines are non-sedative, non-habit forming, and free from drug interactions, making them exceptionally safe for senior citizens and individuals managing co-existing hypertension or diabetes."
+    }
+  ];
+
   const breadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -136,7 +161,24 @@ export function VertigoPage() {
         </div>
       </section>
 
-      {/* MANAGEMENT */}
+      
+        {/* DR. KAPIL SINGH HOMEOPATHIC APPROACH */}
+        <section className="py-5 bg-white border-top border-bottom">
+          <div className="container">
+            <h2 className="fw-bold mb-3">Dr. Kapil Singh’s Homeopathic Approach to Vertigo</h2>
+            <p className="fs-5 text-muted">
+              At Kanishk Homeopathy in Greater Noida West, Dr. Kapil Singh adopts a constitutional, root-cause approach to vertigo and vestibular balance disorders. Rather than temporarily dulling sensations with sedatives, treatment begins with a comprehensive evaluation of inner ear inflammation, cervical spine tension, cerebral circulation, and specific triggers such as positional changes, emotional stress, or visual fatigue. Individualized remedies—including Conium Maculatum, Gelsemium, Bryonia, and Cocculus Indicus—are prescribed strictly based on the patient's holistic symptom picture.
+            </p>
+            <p className="fs-5 text-muted">
+              Homeopathic remedies work by reducing labyrinthine congestion, soothing hypersensitive vestibular nerves, and promoting healthy inner ear fluid dynamics. This constitutional strengthening addresses the body's underlying vulnerability, helping patients overcome Benign Paroxysmal Positional Vertigo (BPPV), Meniere's disease, and labyrinthitis. By restoring natural equilibrium, patients achieve sustainable balance stability and freedom from recurring dizziness without drowsiness, drug dependency, or side effects.
+            </p>
+          </div>
+        </section>
+
+        {/* FAQ ACCORDION WITH SEARCH & SCHEMA */}
+        <FAQWithSearch faqData={vertigoFaqs} />
+
+        {/* MANAGEMENT */}
       <section className="py-5">
         <div className="container">
           <h2 className="fw-bold mb-3">Management & Treatment</h2>

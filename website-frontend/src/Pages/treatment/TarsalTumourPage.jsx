@@ -1,12 +1,36 @@
 import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from 'react-router-dom';
-import SEO from '../../Component/SEO.jsx'
+import SEO from '../../Component/SEO.jsx';
+import { FAQWithSearch } from "../../Component/FAQWithSearch";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 
 export function TarsalTumourPage() {
+  const tarsalFaqs = [
+    {
+      q: "Can a tarsal tumour or chalazion be dissolved without surgery or eyelid incisions?",
+      a: "Yes. Homeopathy offers an effective non-surgical treatment that dissolves hardened meibomian cyst contents naturally, allowing the eyelid lump to resolve without painful surgical curettage or scarring."
+    },
+    {
+      q: "How long does it take for an eyelid cyst or chalazion to completely disappear with homeopathy?",
+      a: "Smaller and recent chalazia typically begin shrinking within 2 to 3 weeks. Chronic, hardened tarsal cysts that have been present for months usually resolve completely within 6 to 10 weeks of constitutional treatment."
+    },
+    {
+      q: "Is homeopathic treatment for chalazion painful or does it affect vision?",
+      a: "Not at all. Homeopathic medicines are taken orally in sweet, gentle globules. There are no painful eyelid injections, cutting, or eye drops that cause blurred vision or irritation."
+    },
+    {
+      q: "Why do chalazia keep recurring after surgical removal, and how does homeopathy stop it?",
+      a: "Surgery only removes the lump in one gland but does not treat the chronic blepharitis or thick meibum secretions that caused it. Homeopathy corrects glandular metabolism and liquefies secretions, preventing new lumps from forming."
+    },
+    {
+      q: "Can children with eyelid lumps safely take homeopathic remedies?",
+      a: "Yes. Children frequently develop chalazia due to uncorrected eye strain or frequent eye rubbing. Homeopathy is completely safe, gentle, and child-friendly, sparing young kids the trauma of surgical procedures under anesthesia."
+    }
+  ];
+
   const breadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -134,6 +158,23 @@ export function TarsalTumourPage() {
 
           </div>
         </section>
+
+        
+        {/* DR. KAPIL SINGH HOMEOPATHIC APPROACH */}
+        <section className="py-5 bg-white border-top border-bottom">
+          <div className="container">
+            <h2 className="fw-bold mb-3">Dr. Kapil Singh’s Homeopathic Approach to Tarsal Tumour & Chalazion</h2>
+            <p className="fs-5 text-muted">
+              A tarsal tumour—commonly presenting as a chronic chalazion or meibomian cyst—is a non-infectious inflammatory lump on the eyelid caused by a blocked oil gland. Conventional treatment frequently involves painful surgical incision and curettage, which often leaves eyelid scars and fails to prevent recurrence in adjacent glands. At Kanishk Homeopathy in Greater Noida West, Dr. Kapil Singh offers a painless, non-surgical alternative. Remedies such as Staphysagria, Thuja Occidentalis, Silicea, and Conium Maculatum are prescribed based on the duration, hardness, and constitutional tendency of the patient to form glandular cysts.
+            </p>
+            <p className="fs-5 text-muted">
+              Homeopathic medicine works by liquefying hardened meibomian secretions, promoting natural lymphatic drainage, and resolving chronic eyelid inflammation without any cutting or invasive instrumentation. This gentle approach preserves delicate eyelid tissue, eliminates the lump completely, and corrects the underlying glandular dysfunction to permanently prevent new chalazia from developing.
+            </p>
+          </div>
+        </section>
+
+        {/* FAQ ACCORDION WITH SEARCH & SCHEMA */}
+        <FAQWithSearch faqData={tarsalFaqs} />
 
         {/* MANAGEMENT */}
         <section className="py-5">

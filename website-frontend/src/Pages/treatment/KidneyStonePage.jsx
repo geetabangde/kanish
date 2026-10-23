@@ -2,6 +2,7 @@ import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
+import { FAQWithSearch } from "../../Component/FAQWithSearch";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
@@ -9,6 +10,29 @@ import { FaCheckCircle } from "react-icons/fa";
 
 
 export function KidneyStonePage() {
+  const kidneyFaqs = [
+  {
+    "q": "Can kidney stones be dissolved without surgery?",
+    "a": "Yes, homeopathy offers effective non-surgical treatment to help dissolve and pass kidney stones naturally. Remedies like Berberis Vulgaris, Lycopodium, and Cantharis work by correcting metabolic imbalance, reducing stone formation, and relieving urinary pain without the need for invasive procedures or surgery."
+  },
+  {
+    "q": "What are the early warning signs of kidney stones?",
+    "a": "Early signs include severe pain in the back or side below the ribs, pain radiating to the lower abdomen and groin, burning sensation during urination, frequent urge to urinate, cloudy or foul-smelling urine, nausea, and blood in urine. Recognising these symptoms early helps in timely and effective treatment."
+  },
+  {
+    "q": "What foods should I avoid if I have kidney stones?",
+    "a": "If you have kidney stones, avoid high-oxalate foods like spinach, beets, and nuts. Reduce intake of table salt, animal proteins, and sugary drinks. Limit vitamin C supplements in excess. A diet rich in fruits, vegetables, and adequate water helps prevent stone formation and supports homeopathic treatment."
+  },
+  {
+    "q": "How much water should I drink to prevent kidney stones?",
+    "a": "You should drink at least 8 to 10 glasses of water daily to prevent kidney stones. Adequate hydration dilutes urine, reduces mineral concentration, and helps flush out small stones naturally. Lemon water and barley water are also beneficial as they contain natural compounds that inhibit stone formation."
+  },
+  {
+    "q": "Can kidney stones come back after treatment?",
+    "a": "Yes, kidney stones can recur if underlying causes like dehydration, poor diet, or metabolic disorders are not addressed. Homeopathic treatment helps reduce recurrence by correcting the root metabolic imbalance. Combined with dietary changes, adequate hydration, and regular follow-ups, the risk of kidney stone recurrence can be significantly reduced."
+  }
+];
+
   const breadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -226,6 +250,11 @@ export function KidneyStonePage() {
             </p>
           </div>
         </section>
+        
+        {/* FREQUENTLY ASKED QUESTIONS */}
+        <FAQWithSearch faqData={kidneyFaqs} />
+
+
                 {/* HEALING JOURNEY TIMELINE (CRO 319) */}
         <HealingJourneyTimeline disease="kidney-stone" />
 

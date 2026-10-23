@@ -3,6 +3,7 @@ import { FaCheckCircle } from "react-icons/fa";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
+import { FAQWithSearch } from "../../Component/FAQWithSearch";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx";
 import RelatedTreatmentsWidget from "../../Component/RelatedTreatmentsWidget.jsx";
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
@@ -384,6 +385,11 @@ export function VitiligoTreatmentPage() {
           </div>
         </section>
         */}
+        
+        {/* FREQUENTLY ASKED QUESTIONS */}
+        <FAQWithSearch faqData={patientFaqs} />
+
+
                 {/* HEALING JOURNEY TIMELINE (CRO 319) */}
         <HealingJourneyTimeline disease="vitiligo" />
 

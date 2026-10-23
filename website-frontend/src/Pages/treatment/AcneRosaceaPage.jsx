@@ -1,13 +1,37 @@
 import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from 'react-router-dom';
-import SEO from '../../Component/SEO.jsx'
+import SEO from '../../Component/SEO.jsx';
+import { FAQWithSearch } from "../../Component/FAQWithSearch";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import { FaCheckCircle } from "react-icons/fa";
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 
 export function AcneRosaceaPage() {
+  const rosaceaFaqs = [
+    {
+      q: "Can homeopathy cure facial redness and bumps caused by acne rosacea?",
+      a: "Yes. Homeopathy strengthens fragile facial blood vessels and reduces vascular inflammation from within, providing lasting relief from facial redness, flushing, and acne-like bumps without steroids or harsh antibiotics."
+    },
+    {
+      q: "How is homeopathic rosacea treatment different from conventional antibiotics or steroid creams?",
+      a: "Conventional antibiotic gels or cortisone creams offer short-term suppression and can thin the skin or cause severe rebound redness. Homeopathy works on your internal constitution, balancing neurovascular sensitivity and eliminating root triggers."
+    },
+    {
+      q: "How soon can I expect visible reduction in facial flushing and redness?",
+      a: "Most patients notice a reduction in burning, heat sensation, and flare intensity within 3 to 6 weeks. Gradual fading of persistent redness and capillary clearance continues over 3 to 6 months of tailored care."
+    },
+    {
+      q: "Does diet and gut health play a role in rosacea recovery with homeopathy?",
+      a: "Yes. Spicy foods, alcohol, caffeine, and hot beverages can cause vasodilation and trigger immediate flares. Dr. Kapil Singh integrates dietary guidance and gut-balancing remedies to support lasting skin clarity."
+    },
+    {
+      q: "Are homeopathic medicines safe for highly sensitive and easily irritated facial skin?",
+      a: "Absolutely. Homeopathic medicines are taken orally in gentle, natural micro-doses. They work internally without applying harsh chemicals, making them 100% safe for even the most sensitive, allergy-prone skin types."
+    }
+  ];
+
   const breadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -134,6 +158,23 @@ export function AcneRosaceaPage() {
 
           </div>
         </section>
+
+        
+        {/* DR. KAPIL SINGH HOMEOPATHIC APPROACH */}
+        <section className="py-5 bg-white border-top border-bottom">
+          <div className="container">
+            <h2 className="fw-bold mb-3">Dr. Kapil Singh’s Homeopathic Approach to Acne Rosacea</h2>
+            <p className="fs-5 text-muted">
+              At Kanishk Homeopathy in Greater Noida West, Dr. Kapil Singh provides gentle, steroid-free care for acne rosacea and facial erythema. Rosacea is fundamentally driven by abnormal neurovascular reactivity and chronic dermal inflammation, which cannot be cured through abrasive topical washes or long-term antibiotics. Dr. Singh evaluates each patient's individual vascular sensitivity, emotional stress levels, gastrointestinal health, and environmental triggers like heat, sun exposure, and dietary irritants. Tailored remedies such as Agaricus Muscarius, Carbo Animalis, Causticum, and Pulsatilla are prescribed to soothe hyperactive facial capillaries.
+            </p>
+            <p className="fs-5 text-muted">
+              The homeopathic approach strengthens fragile blood vessels, calms persistent facial flushing, and clears inflammatory papules from within. Over time, patients observe a natural restoration of their skin tone, reduced burning sensations, and improved skin barrier resilience. This holistic treatment delivers clear, calm skin without skin thinning, photosensitivity, or systemic side effects.
+            </p>
+          </div>
+        </section>
+
+        {/* FAQ ACCORDION WITH SEARCH & SCHEMA */}
+        <FAQWithSearch faqData={rosaceaFaqs} />
 
         {/* MANAGEMENT */}
         <section className="py-5">

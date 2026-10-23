@@ -1,12 +1,36 @@
 import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from 'react-router-dom';
-import SEO from '../../Component/SEO.jsx'
+import SEO from '../../Component/SEO.jsx';
+import { FAQWithSearch } from "../../Component/FAQWithSearch";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 
 export function GlutenIntolerancePage() {
+  const glutenFaqs = [
+    {
+      q: "Can homeopathy cure gluten intolerance and wheat allergy?",
+      a: "Yes. Homeopathy heals the damaged intestinal lining (leaky gut) and calms hyperactive gut-associated lymphoid tissue (GALT), significantly restoring digestive tolerance and digestive enzyme secretion."
+    },
+    {
+      q: "What is the difference between Celiac Disease and Non-Celiac Gluten Sensitivity in homeopathy?",
+      a: "Celiac disease is an autoimmune condition causing villous atrophy, requiring complete lifelong gluten avoidance alongside supportive care. Non-celiac gluten sensitivity involves functional gut inflammation and enzyme deficiency, which homeopathy can often completely reverse."
+    },
+    {
+      q: "How long does it take to repair the gut lining and stop bloating after eating?",
+      a: "Most patients experience a marked reduction in abdominal cramping, gas, and irregular stools within 3 to 6 weeks. Complete gut barrier restoration typically takes 3 to 6 months of constitutional treatment."
+    },
+    {
+      q: "Will I ever be able to reintroduce moderate amounts of wheat into my diet?",
+      a: "Many patients with non-celiac gluten sensitivity who undergo full constitutional homeopathic treatment report being able to reintroduce moderate amounts of wheat without experiencing bloating, fatigue, or diarrhea."
+    },
+    {
+      q: "Are there any side effects with homeopathic medicines for digestive disorders?",
+      a: "None. Homeopathic medicines are completely natural, non-toxic, and non-habit forming. They promote natural digestive healing without causing dependency or interfering with nutrient absorption."
+    }
+  ];
+
   const breadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -141,6 +165,24 @@ export function GlutenIntolerancePage() {
             </ul>
           </div>
         </section>
+        
+        {/* DR. KAPIL SINGH HOMEOPATHIC APPROACH */}
+        <section className="py-5 bg-white border-top border-bottom">
+          <div className="container">
+            <h2 className="fw-bold mb-3">Dr. Kapil Singh’s Homeopathic Approach to Gluten Intolerance</h2>
+            <p className="fs-5 text-muted">
+              Non-celiac gluten sensitivity and wheat intolerance stem from compromised intestinal permeability ("leaky gut") and chronic mucosal inflammation that causes bloating, abdominal cramping, brain fog, and chronic fatigue. At Kanishk Homeopathy, Dr. Kapil Singh provides restorative gut therapy designed to heal the digestive lining rather than merely prescribing lifelong dietary deprivation. Comprehensive constitutional case-taking identifies digestive enzyme insufficiencies, microbiome imbalance, and underlying metabolic weaknesses. Remedies like Lycopodium Clavatum, Carbo Vegetabilis, Nux Vomica, and Alumina are selected based on the patient's individual gastric response.
+            </p>
+            <p className="fs-5 text-muted">
+              By calming immune reactivity in the gut-associated lymphoid tissue (GALT) and stimulating healthy digestive secretions, homeopathy strengthens intestinal barrier function. Over the course of treatment, patients experience substantial relief from painful bloating, gas, irregular bowel movements, and chronic fatigue, gradually restoring their digestive resilience and nutritional absorption naturally.
+            </p>
+          </div>
+        </section>
+
+        {/* FREQUENTLY ASKED QUESTIONS */}
+        <FAQWithSearch faqData={glutenFaqs} />
+
+
                 {/* HEALING JOURNEY TIMELINE (CRO 319) */}
         <HealingJourneyTimeline disease="gluten-intolerance" />
 

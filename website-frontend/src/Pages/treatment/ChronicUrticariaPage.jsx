@@ -1,13 +1,37 @@
 import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from 'react-router-dom';
-import SEO from '../../Component/SEO.jsx'
+import SEO from '../../Component/SEO.jsx';
+import { FAQWithSearch } from "../../Component/FAQWithSearch";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import { FaCheckCircle } from "react-icons/fa";
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 
 export function ChronicUrticariaPage() {
+  const urticariaFaqs = [
+    {
+      q: "Can homeopathy permanently cure chronic urticaria and hives?",
+      a: "Yes. Homeopathy treats chronic urticaria at the root by desensitizing an overactive immune system and stabilizing mast cells. Unlike antihistamines that merely suppress symptoms temporarily, constitutional homeopathy delivers deep, lasting remission."
+    },
+    {
+      q: "How long does it take to reduce intense itching and wheal formation?",
+      a: "Most patients experience noticeable reduction in itching intensity and flare duration within 2 to 4 weeks. Full constitutional stabilization for long-standing chronic hives generally takes 3 to 6 months."
+    },
+    {
+      q: "Will my hives flare up initially when starting homeopathic treatment?",
+      a: "In some patients who have relied heavily on steroid creams or daily high-dose antihistamines, a temporary mild adjustment period can occur as synthetic chemicals leave the system. Dr. Kapil Singh carefully balances dosage to ensure gentle, comfortable healing."
+    },
+    {
+      q: "Can I taper off daily antihistamines while on homeopathic medication?",
+      a: "Yes. Homeopathic medicines can be taken alongside conventional antihistamines initially. As the frequency and severity of hives reduce, antihistamines can be gradually and safely tapered under medical supervision."
+    },
+    {
+      q: "What common food and lifestyle triggers should I avoid during urticaria treatment?",
+      a: "Common triggers include artificial food preservatives, excessive heat or hot showers, fermented foods, sudden stress, tight synthetic clothing, and certain non-steroidal anti-inflammatory painkillers (NSAIDs)."
+    }
+  ];
+
   const breadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -139,6 +163,23 @@ export function ChronicUrticariaPage() {
 
           </div>
         </section>
+
+        
+        {/* DR. KAPIL SINGH HOMEOPATHIC APPROACH */}
+        <section className="py-5 bg-white border-top border-bottom">
+          <div className="container">
+            <h2 className="fw-bold mb-3">Dr. Kapil Singh’s Homeopathic Approach to Chronic Urticaria</h2>
+            <p className="fs-5 text-muted">
+              At Kanishk Homeopathy in Greater Noida West, Dr. Kapil Singh treats chronic urticaria as an internal immune dysregulation rather than a mere topical skin rash. Daily antihistamines and oral corticosteroids only temporarily suppress histamine release, often causing rebound flares once discontinued. Dr. Singh’s protocol focuses on uncovering the deeper constitutional triggers—such as temperature sensitivity, food preservatives, emotional stress, gut flora imbalances, or autoimmune predispositions. Personalized remedies such as Apis Mellifica, Urtica Urens, Natrum Muriaticum, and Sulphur are prescribed based on the patient's exact modalities.
+            </p>
+            <p className="fs-5 text-muted">
+              By modulating the body's mast cell reactivity and regulating the hypersensitive immune pathway, homeopathy progressively reduces the frequency, severity, and duration of hives. Patients experience clear, comfortable skin and long-term remission, breaking free from chronic antihistamine dependency without drowsiness, dry mouth, or rebound attacks.
+            </p>
+          </div>
+        </section>
+
+        {/* FAQ ACCORDION WITH SEARCH & SCHEMA */}
+        <FAQWithSearch faqData={urticariaFaqs} />
 
         {/* MANAGEMENT */}
         <section className="py-5">
