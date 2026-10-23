@@ -1,4 +1,5 @@
 import React from "react";
+import { FaCheckCircle } from "react-icons/fa";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from 'react-router-dom';
 import SEO from '../../Component/SEO.jsx';
@@ -56,9 +57,9 @@ export function TarsalTumourPage() {
         {/* HERO SECTION */}
         <section className="py-5 bg-white border-bottom">
           <div className="container text-center">
-            <h1 className="display-5 fw-bold mb-3">Tarsal Tumour</h1>
+            <h1 className="display-5 fw-bold mb-3">Chalazion & Eyelid Cyst (Tarsal Tumour)</h1>
             <p className="fs-5 text-muted">
-              Learn about the symptoms, causes, diagnosis, and treatment options for Tarsal Tumours — lumps or growths occurring in the eyelid's tarsal plate.
+              Painless, non-surgical homeopathic treatment for chalazia, eyelid lumps, and benign tarsal cysts without surgical incisions or scarring.
             </p>
           </div>
         </section>
@@ -66,11 +67,9 @@ export function TarsalTumourPage() {
         {/* WHAT IS SECTION */}
         <section className="py-5">
           <div className="container">
-            <h2 className="fw-bold mb-3">What is a Tarsal Tumour?</h2>
+            <h2 className="fw-bold mb-3">What is a Chalazion / Tarsal Tumour?</h2>
             <p className="fs-5 text-muted">
-              A Tarsal Tumour is an abnormal growth or lump that develops in the tarsal plate of the eyelid.
-              These growths can be benign (non-cancerous) or malignant (cancerous).
-              Commonly, they appear as small, painless bumps but may cause irritation, eyelid deformity, or vision issues if they grow larger.
+              A Tarsal Tumour or Tarsal Cyst most commonly refers to a Chalazion — a harmless, benign inflammatory lump in the eyelid's meibomian oil glands. While the medical term "tumour" simply means a localized swelling, the vast majority are completely non-cancerous cysts that respond effectively to gentle homeopathic dissolution without requiring surgical curettage.
             </p>
           </div>
         </section>
