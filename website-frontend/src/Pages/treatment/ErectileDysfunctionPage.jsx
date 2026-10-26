@@ -41,7 +41,7 @@ export function ErectileDysfunctionPage() {
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Can erectile dysfunction be cured naturally with homeopathy?",
+        "name": "Can erectile dysfunction be treated effectively with homeopathy?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Yes, homeopathy offers safe, natural, and long-lasting relief for erectile dysfunction by addressing the root cause. Whether the issue is caused by restricted penile blood circulation, diabetes, hypertension, performance anxiety, or chronic stress, individualized constitutional remedies help restore natural vascular tone and nerve responsiveness without chemical dependency."
@@ -52,7 +52,7 @@ export function ErectileDysfunctionPage() {
         "name": "How is homeopathic treatment for ED different from conventional pills?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Conventional ED medications typically act as temporary vasodilators that must be taken shortly before intimacy. They can cause side effects like headaches, facial flushing, heart palpitations, and dependency. In contrast, homeopathy works gradually to rejuvenate natural blood flow, strengthen penile nerves, and resolve psychological anxiety, providing permanent, self-sustaining improvement."
+          "text": "Conventional ED medications typically act as temporary vasodilators that must be taken shortly before intimacy. They can cause side effects like headaches, facial flushing, heart palpitations, and dependency. In contrast, homeopathy works gradually to rejuvenate natural blood flow, strengthen penile nerves, and resolve psychological anxiety, providing lasting, self-sustaining improvement."
         }
       },
       {
@@ -76,7 +76,7 @@ export function ErectileDysfunctionPage() {
         "name": "Are homeopathic medicines for ED safe for older men?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Homeopathic remedies are non-toxic, gentle, and free from adverse interactions with blood pressure or heart medications. They are completely safe for middle-aged and elderly men when prescribed by an experienced practitioner after a comprehensive case review."
+          "text": "Homeopathic remedies are non-toxic, gentle, and free from adverse interactions with blood pressure or heart medications. They are gentle, safe, and well-tolerated for middle-aged and elderly men when prescribed by an experienced practitioner after a comprehensive case review."
         }
       },
       {
@@ -92,12 +92,12 @@ export function ErectileDysfunctionPage() {
 
   const patientFaqs = [
     {
-      q: "Can erectile dysfunction be cured naturally with homeopathy?",
+      q: "Can erectile dysfunction be treated effectively with homeopathy?",
       a: "Yes, homeopathy offers safe, natural, and long-lasting relief for erectile dysfunction by addressing the root cause. Whether the issue is caused by restricted penile blood circulation, diabetes, hypertension, performance anxiety, or chronic stress, individualized constitutional remedies help restore natural vascular tone and nerve responsiveness without chemical dependency."
     },
     {
       q: "How is homeopathic treatment for ED different from conventional pills?",
-      a: "Conventional ED medications typically act as temporary vasodilators that must be taken shortly before intimacy. They can cause side effects like headaches, facial flushing, heart palpitations, and dependency. In contrast, homeopathy works gradually to rejuvenate natural blood flow, strengthen penile nerves, and resolve psychological anxiety, providing permanent, self-sustaining improvement."
+      a: "Conventional ED medications typically act as temporary vasodilators that must be taken shortly before intimacy. They can cause side effects like headaches, facial flushing, heart palpitations, and dependency. In contrast, homeopathy works gradually to rejuvenate natural blood flow, strengthen penile nerves, and resolve psychological anxiety, providing lasting, self-sustaining improvement."
     },
     {
       q: "Does performance anxiety cause erectile dysfunction?",
@@ -109,7 +109,7 @@ export function ErectileDysfunctionPage() {
     },
     {
       q: "Are homeopathic medicines for ED safe for older men?",
-      a: "Homeopathic remedies are non-toxic, gentle, and free from adverse interactions with blood pressure or heart medications. They are completely safe for middle-aged and elderly men when prescribed by an experienced practitioner after a comprehensive case review."
+      a: "Homeopathic remedies are non-toxic, gentle, and free from adverse interactions with blood pressure or heart medications. They are gentle, safe, and well-tolerated for middle-aged and elderly men when prescribed by an experienced practitioner after a comprehensive case review."
     },
     {
       q: "How long does it take to see results with homeopathic ED treatment?",

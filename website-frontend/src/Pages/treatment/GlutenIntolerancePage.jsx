@@ -11,12 +11,12 @@ import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 export function GlutenIntolerancePage() {
   const glutenFaqs = [
     {
-      q: "Can homeopathy cure gluten intolerance and wheat allergy?",
-      a: "Yes. Homeopathy heals the damaged intestinal lining (leaky gut) and calms hyperactive gut-associated lymphoid tissue (GALT), significantly restoring digestive tolerance and digestive enzyme secretion."
+      q: "Can homeopathy help treat gluten intolerance and digestive sensitivities?",
+      a: "Yes. Homeopathy supports gut lining repair, calms digestive inflammation, and helps modulate immune reactivity, significantly improving digestive comfort, reducing bloating, and supporting natural nutrient absorption."
     },
     {
       q: "What is the difference between Celiac Disease and Non-Celiac Gluten Sensitivity in homeopathy?",
-      a: "Celiac disease is an autoimmune condition causing villous atrophy, requiring complete lifelong gluten avoidance alongside supportive care. Non-celiac gluten sensitivity involves functional gut inflammation and enzyme deficiency, which homeopathy can often completely reverse."
+      a: "Celiac disease is an autoimmune condition causing villous atrophy, requiring lifelong gluten avoidance alongside supportive care. Non-celiac gluten sensitivity involves functional gut inflammation and digestive sensitivity, which homeopathy can significantly help manage and improve over time."
     },
     {
       q: "How long does it take to repair the gut lining and stop bloating after eating?",

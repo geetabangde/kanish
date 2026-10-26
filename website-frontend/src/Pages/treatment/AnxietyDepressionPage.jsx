@@ -70,8 +70,8 @@ export function AnxietyDepressionPage() {
 
   const patientFaqs = [
     {
-      q: "Can homeopathy cure anxiety and panic disorders permanently?",
-      a: "Homeopathy works at the root cause by strengthening emotional resilience and nervous system regulation. With tailored constitutional care and healthy lifestyle habits, most patients achieve lasting freedom from recurring panic attacks and chronic generalized anxiety."
+      q: "Can homeopathy provide long-term relief from anxiety and panic disorders?",
+      a: "Homeopathy works at the root cause by strengthening emotional resilience and nervous system regulation. With tailored constitutional care and healthy lifestyle habits, most patients achieve lasting stability and significant relief from recurring panic attacks and generalized anxiety."
     },
     {
       q: "Will homeopathic medicines make me drowsy or affect my work performance?",

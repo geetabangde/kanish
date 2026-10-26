@@ -24,7 +24,7 @@ export function ThyroidDisorderPage() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Can hypothyroidism be cured completely with homeopathy?", "acceptedAnswer": { "@type": "Answer", "text": "Homeopathy aims to stimulate the thyroid gland to produce adequate hormones naturally. In many cases, patients experience a significant reduction in their dependency on synthetic hormones and achieve long-term balance." } },
+      { "@type": "Question", "name": "Can hypothyroidism be managed effectively with homeopathy?", "acceptedAnswer": { "@type": "Answer", "text": "Homeopathy aims to stimulate the thyroid gland to produce adequate hormones naturally. In many cases, patients experience a significant reduction in their dependency on synthetic hormones and achieve long-term balance." } },
       { "@type": "Question", "name": "Is homeopathic treatment effective for hyperthyroidism?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, homeopathic medicines can effectively calm an overactive thyroid. It helps manage symptoms like rapid heartbeat, anxiety, and weight loss by correcting the underlying autoimmune triggers." } },
       { "@type": "Question", "name": "Do I need to stop my allopathic thyroid medicine immediately?", "acceptedAnswer": { "@type": "Answer", "text": "No, you should never stop your conventional thyroid medication abruptly. Homeopathic treatment runs parallel initially, and your allopathic dosage is gradually tapered off under strict medical supervision as your thyroid function improves." } },
       { "@type": "Question", "name": "How long does thyroid treatment naturally without surgery take?", "acceptedAnswer": { "@type": "Answer", "text": "The duration of treatment varies depending on the chronicity of the disease and thyroid hormone levels. Noticeable improvement in symptoms usually occurs within 3 to 6 months, but complete stabilization may take longer." } },
@@ -34,7 +34,7 @@ export function ThyroidDisorderPage() {
 
   const patientFaqs = [
     {
-      q: "Can hypothyroidism be cured completely with homeopathy?",
+      q: "Can hypothyroidism be managed effectively with homeopathy?",
       a: "Homeopathy aims to stimulate the thyroid gland to produce adequate hormones naturally. In many cases, patients experience a significant reduction in their dependency on synthetic hormones and achieve long-term balance."
     },
     {

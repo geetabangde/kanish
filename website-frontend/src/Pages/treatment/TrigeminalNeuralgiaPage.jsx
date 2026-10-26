@@ -62,7 +62,7 @@ export function TrigeminalNeuralgiaPage() {
         "name": "Is homeopathic treatment for nerve pain safe?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, homeopathic treatment is completely safe, natural, and free from harmful side effects when properly prescribed. Unlike some conventional pain medicines, it does not usually cause drowsiness or dependency. Many patients prefer it as a gentle long-term option. Because nerve pain can have serious causes, it should still be evaluated carefully so the treatment plan is appropriate and well monitored."
+          "text": "Yes, homeopathic treatment is gentle, natural, and well-tolerated when properly prescribed by an experienced practitioner. Unlike some conventional pain medicines, it does not cause drowsiness or dependency. Many patients prefer it as a supportive long-term option. Because severe nerve pain can have complex causes, it should always be evaluated carefully so the treatment plan is appropriate and well monitored."
         }
       },
       {

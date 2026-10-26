@@ -28,7 +28,7 @@ export function TarsalTumourPage() {
     },
     {
       q: "Can children with eyelid lumps safely take homeopathic remedies?",
-      a: "Yes. Children frequently develop chalazia due to uncorrected eye strain or frequent eye rubbing. Homeopathy is completely safe, gentle, and child-friendly, sparing young kids the trauma of surgical procedures under anesthesia."
+      a: "Yes. Children frequently develop chalazia due to uncorrected eye strain or frequent eye rubbing. Homeopathy is gentle, well-tolerated, and child-friendly, offering an effective non-invasive option without surgical procedures under anesthesia."
     }
   ];
 

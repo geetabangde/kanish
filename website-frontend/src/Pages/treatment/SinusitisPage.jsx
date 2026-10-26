@@ -26,7 +26,7 @@ export function SinusitisPage() {
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Can sinusitis be cured without surgery in Greater Noida West?",
+        "name": "Can chronic sinusitis be treated effectively without surgery in Greater Noida West?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Yes, homeopathy offers highly effective, non-surgical treatment for chronic sinusitis in Greater Noida West. It helps reduce sinus inflammation, clear nasal blockages, and prevent recurring infections naturally. Individualized remedies strengthen the immune system and address the root cause, whether allergies or nasal polyps, providing long-lasting relief without surgery or antibiotics."
@@ -45,7 +45,7 @@ export function SinusitisPage() {
         "name": "Is homeopathy safe for long-term sinus problems?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, homeopathic medicines for sinusitis are completely safe, non-habit-forming, and gentle enough for long-term use. They provide lasting relief from sinus headaches, post-nasal drip, nasal blockage, and facial pressure without the risk of antibiotic resistance or steroid side effects, making them ideal for patients with chronic or recurrent sinusitis."
+          "text": "Yes, homeopathic medicines for sinusitis are gentle, non-habit-forming, and well-tolerated for long-term use. They provide lasting relief from sinus headaches, post-nasal drip, nasal blockage, and facial pressure without the risk of antibiotic resistance or steroid side effects, making them ideal for patients with chronic or recurrent sinusitis."
         }
       },
       {

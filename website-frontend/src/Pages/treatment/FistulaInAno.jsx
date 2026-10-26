@@ -3,11 +3,30 @@ import { FaCheckCircle } from "react-icons/fa";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from 'react-router-dom';
 import SEO from '../../Component/SEO.jsx'
+import { FAQWithSearch } from "../../Component/FAQWithSearch";
 import Appoinmentform from "../../Component/tretmentAppoimentfoms.jsx"
 import DosAndDonts from "../../Component/DosAndDonts.jsx";
 import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 
 export function FistulaInAno() {
+  const fistulaFaqs = [
+    {
+      q: "Can Fistula in Ano heal without surgery or Ksharsutra?",
+      a: "In many uncomplicated cases, individualized homeopathic treatment can reduce perianal inflammation, clear persistent pus discharge, and support natural fibrotic closure of the tract without invasive surgery. Complex, high, or branching fistulas are carefully assessed to determine whether medical management or collaborative surgical care is best."
+    },
+    {
+      q: "What causes an anal fistula to form in the first place?",
+      a: "Most anal fistulas develop from an infected anal crypt gland that forms an abscess (perianal abscess). When the abscess drains or bursts through the skin near the anus, it leaves behind an abnormal epithelialized tunnel connecting the anal canal to the outer skin."
+    },
+    {
+      q: "How long does homeopathic treatment take for anal fistula?",
+      a: "Noticeable reduction in pain, swelling, and foul-smelling discharge typically begins within 3 to 6 weeks. Complete closure of simple fistulous tracts and prevention of recurrent abscesses generally requires 3 to 6 months of disciplined constitutional therapy."
+    },
+    {
+      q: "What dietary and self-care steps prevent fistula flare-ups?",
+      a: "Preventing hard stools and straining is essential. A high-fiber diet, drinking 8-10 glasses of water daily, regular warm water sitz baths for 10-15 minutes after bowel movements, and maintaining gentle perianal hygiene significantly accelerate recovery."
+    }
+  ];
   const breadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -154,7 +173,10 @@ export function FistulaInAno() {
             </ul>
           </div>
         </section>
-                {/* HEALING JOURNEY TIMELINE (CRO 319) */}
+        {/* FAQ ACCORDION WITH SEARCH & SCHEMA */}
+        <FAQWithSearch faqData={fistulaFaqs} />
+
+        {/* HEALING JOURNEY TIMELINE (CRO 319) */}
         <HealingJourneyTimeline disease="fistula-in-ano" />
 
         <DosAndDonts disease="fistula-in-ano" />

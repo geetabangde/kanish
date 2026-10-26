@@ -42,10 +42,10 @@ export function VitiligoTreatmentPage() {
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Can vitiligo (safed daag) be cured permanently with homeopathy?",
+        "name": "Can vitiligo (safed daag) be treated effectively with homeopathy?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, homeopathy offers safe, natural, and long-term results for vitiligo (leucoderma). By addressing the autoimmune malfunction at its root, constitutional homeopathic treatment stops the progressive destruction of melanocytes (pigment-producing cells) and stimulates natural repigmentation without steroids or UV burns."
+          "text": "Yes, homeopathy offers safe, natural, and sustained clinical results for vitiligo (leucoderma). By addressing the autoimmune malfunction from within, constitutional homeopathic treatment aims to halt the progressive destruction of melanocytes (pigment-producing cells) and stimulate natural repigmentation without steroids or UV burns."
         }
       },
       {
@@ -61,7 +61,7 @@ export function VitiligoTreatmentPage() {
         "name": "Are there any side effects or risks of skin thinning with homeopathic treatment?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Unlike conventional topical corticosteroids or immunosuppressive tacrolimus creams that cause skin atrophy, dryness, burning, and hormonal absorption, homeopathic remedies are completely non-toxic, non-steroidal, and have zero adverse side effects."
+          "text": "Unlike conventional topical corticosteroids or immunosuppressive tacrolimus creams that cause skin atrophy, dryness, burning, and hormonal absorption, homeopathic remedies are non-steroidal, gentle, and well-tolerated without risk of skin thinning or steroid rebound."
         }
       },
       {
@@ -93,8 +93,8 @@ export function VitiligoTreatmentPage() {
 
   const patientFaqs = [
     {
-      q: "Can vitiligo (safed daag) be cured permanently with homeopathy?",
-      a: "Yes, homeopathy offers safe, natural, and long-term results for vitiligo (leucoderma). By addressing the autoimmune malfunction at its root, constitutional homeopathic treatment stops the progressive destruction of melanocytes (pigment-producing cells) and stimulates natural repigmentation without steroids or UV burns."
+      q: "Can vitiligo (safed daag) be treated effectively with homeopathy?",
+      a: "Yes, homeopathy offers safe, natural, and sustained clinical results for vitiligo (leucoderma). By addressing the autoimmune malfunction from within, constitutional homeopathic treatment aims to halt the progressive destruction of melanocytes (pigment-producing cells) and stimulate natural repigmentation without steroids or UV burns."
     },
     {
       q: "How does homeopathy stimulate repigmentation in white patches?",
@@ -102,7 +102,7 @@ export function VitiligoTreatmentPage() {
     },
     {
       q: "Are there any side effects or risks of skin thinning with homeopathic treatment?",
-      a: "Unlike conventional topical corticosteroids or immunosuppressive tacrolimus creams that cause skin atrophy, dryness, burning, and hormonal absorption, homeopathic remedies are completely non-toxic, non-steroidal, and have zero adverse side effects."
+      a: "Unlike conventional topical corticosteroids or immunosuppressive tacrolimus creams that cause skin atrophy, dryness, burning, and hormonal absorption, homeopathic remedies are non-steroidal, gentle, and well-tolerated without risk of skin thinning or steroid rebound."
     },
     {
       q: "How long does it take to see re-pigmentation in vitiligo patches?",

@@ -11,8 +11,8 @@ import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 export function ChronicUrticariaPage() {
   const urticariaFaqs = [
     {
-      q: "Can homeopathy permanently cure chronic urticaria and hives?",
-      a: "Yes. Homeopathy treats chronic urticaria at the root by desensitizing an overactive immune system and stabilizing mast cells. Unlike antihistamines that merely suppress symptoms temporarily, constitutional homeopathy delivers deep, lasting remission."
+      q: "Can homeopathy provide lasting relief for chronic urticaria and hives?",
+      a: "Yes. Homeopathy treats chronic urticaria by addressing immune hypersensitivity and stabilizing mast cells from within. Unlike antihistamines that merely suppress symptoms temporarily, constitutional homeopathy aims for deep, sustained remission and significantly reduced flare frequency."
     },
     {
       q: "How long does it take to reduce intense itching and wheal formation?",

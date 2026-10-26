@@ -42,7 +42,7 @@ export function InsomniaSleepDisordersPage() {
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Can chronic insomnia be cured permanently with homeopathy without addiction?",
+        "name": "Can chronic insomnia be treated effectively with homeopathy without addiction?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Yes. Homeopathy addresses the underlying nervous system hypersensitivity, emotional stress, and circadian rhythm dysregulation that cause insomnia. Unlike chemical sleeping pills, homeopathic remedies do not act as artificial tranquilizers. They gently restore your body's natural sleep-wake mechanism, providing lasting, restorative sleep without chemical dependency or habit formation."
@@ -93,7 +93,7 @@ export function InsomniaSleepDisordersPage() {
 
   const patientFaqs = [
     {
-      q: "Can chronic insomnia be cured permanently with homeopathy without addiction?",
+      q: "Can chronic insomnia be treated effectively with homeopathy without addiction?",
       a: "Yes. Homeopathy addresses the underlying nervous system hypersensitivity, emotional stress, and circadian rhythm dysregulation that cause insomnia. Unlike chemical sleeping pills, homeopathic remedies do not act as artificial tranquilizers. They gently restore your body's natural sleep-wake mechanism, providing lasting, restorative sleep without chemical dependency or habit formation."
     },
     {

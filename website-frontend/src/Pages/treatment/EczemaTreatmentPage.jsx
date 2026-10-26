@@ -24,8 +24,8 @@ export function EczemaTreatmentPage() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Can homeopathy cure eczema permanently?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, homeopathy offers a permanent cure for eczema by treating the underlying immune system overactivity rather than just suppressing the skin symptoms with topical steroids." } },
-      { "@type": "Question", "name": "Is homeopathic treatment effective for childhood atopic dermatitis?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Homeopathy is highly effective and completely safe for infants and children suffering from atopic dermatitis, providing long-lasting relief without the harsh side effects of chemical creams." } },
+      { "@type": "Question", "name": "Can homeopathy provide lasting relief for eczema?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, homeopathy offers long-term relief and sustained remission for eczema by addressing underlying immune system hypersensitivity rather than just suppressing skin symptoms with topical steroids." } },
+      { "@type": "Question", "name": "Is homeopathic treatment effective for childhood atopic dermatitis?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Homeopathy is gentle, well-tolerated, and safe for infants and children suffering from atopic dermatitis, providing long-lasting relief without the harsh side effects of chemical creams." } },
       { "@type": "Question", "name": "Will my eczema get worse before it gets better with homeopathy?", "acceptedAnswer": { "@type": "Answer", "text": "In some chronic cases, especially if you have been heavily using steroid creams, there might be a temporary 'flare-up' as the body detoxifies. However, our careful prescribing aims to minimize this and promote gentle healing." } },
       { "@type": "Question", "name": "How long does eczema take to heal with homeopathic medicines?", "acceptedAnswer": { "@type": "Answer", "text": "The healing time varies depending on how long you've had the condition and its severity. Mild to moderate cases show significant improvement within a few weeks, while chronic cases may take several months for complete resolution." } },
       { "@type": "Question", "name": "Are there any dietary restrictions during eczema treatment?", "acceptedAnswer": { "@type": "Answer", "text": "Since eczema is often linked to food allergies or intolerances, we may suggest identifying and temporarily avoiding certain trigger foods (like dairy or gluten) to accelerate the healing process along with the medication." } }
@@ -34,12 +34,12 @@ export function EczemaTreatmentPage() {
 
   const patientFaqs = [
     {
-      q: "Can homeopathy cure eczema permanently?",
-      a: "Yes, homeopathy offers a permanent cure for eczema by treating the underlying immune system overactivity rather than just suppressing the skin symptoms with topical steroids."
+      q: "Can homeopathy provide lasting relief for eczema?",
+      a: "Yes, homeopathy offers long-term relief and sustained remission for eczema by addressing underlying immune system hypersensitivity rather than just suppressing skin symptoms with topical steroids."
     },
     {
       q: "Is homeopathic treatment effective for childhood atopic dermatitis?",
-      a: "Absolutely. Homeopathy is highly effective and completely safe for infants and children suffering from atopic dermatitis, providing long-lasting relief without the harsh side effects of chemical creams."
+      a: "Absolutely. Homeopathy is gentle, well-tolerated, and safe for infants and children suffering from atopic dermatitis, providing long-lasting relief without the harsh side effects of chemical creams."
     },
     {
       q: "Will my eczema get worse before it gets better with homeopathy?",

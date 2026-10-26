@@ -24,7 +24,7 @@ export function PcosPcodTreatmentPage() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Can homeopathy cure PCOS permanently without hormonal pills?", "acceptedAnswer": { "@type": "Answer", "text": "Homeopathy offers a natural approach to manage PCOS by addressing the root hormonal imbalance rather than artificially inducing periods. With consistent treatment, many women experience regular cycles and a reduction in cysts without needing oral contraceptives." } },
+      { "@type": "Question", "name": "Can homeopathy help manage and reverse PCOS symptoms without hormonal pills?", "acceptedAnswer": { "@type": "Answer", "text": "Homeopathy offers a natural approach to manage PCOS by addressing the root hormonal imbalance rather than artificially inducing periods. With consistent treatment, many women experience regular cycles and a reduction in cysts without needing oral contraceptives." } },
       { "@type": "Question", "name": "How long does it take to see results in PCOS with homeopathy?", "acceptedAnswer": { "@type": "Answer", "text": "Improvement in symptoms like irregular periods, acne, and hair fall can usually be noticed within 3 to 6 months of starting the treatment. The exact duration depends on the severity of the cysts and the patient's individual response to the medication." } },
       { "@type": "Question", "name": "Will homeopathic medicine help in reducing facial hair and acne caused by PCOD?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, homeopathic remedies work to balance androgen levels (male hormones) in the body. As the hormonal harmony is restored, symptoms like hirsutism (unwanted facial hair) and cystic acne naturally begin to fade." } },
       { "@type": "Question", "name": "Does homeopathy aid in weight loss for women with PCOS?", "acceptedAnswer": { "@type": "Answer", "text": "Weight gain in PCOS is often linked to insulin resistance and hormonal imbalances. Homeopathy corrects these underlying metabolic issues, which in turn makes it easier for women to lose weight when combined with a healthy diet and lifestyle." } },
@@ -34,7 +34,7 @@ export function PcosPcodTreatmentPage() {
 
   const patientFaqs = [
     {
-      q: "Can homeopathy cure PCOS permanently without hormonal pills?",
+      q: "Can homeopathy help manage and reverse PCOS symptoms without hormonal pills?",
       a: "Homeopathy offers a natural approach to manage PCOS by addressing the root hormonal imbalance rather than artificially inducing periods. With consistent treatment, many women experience regular cycles and a reduction in cysts without needing oral contraceptives."
     },
     {

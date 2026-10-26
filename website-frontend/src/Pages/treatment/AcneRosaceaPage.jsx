@@ -11,12 +11,12 @@ import HealingJourneyTimeline from "../../Component/HealingJourneyTimeline.jsx";
 export function AcneRosaceaPage() {
   const rosaceaFaqs = [
     {
-      q: "Can homeopathy cure facial redness and bumps caused by acne rosacea?",
+      q: "Can homeopathy help treat and manage facial redness and bumps caused by acne rosacea?",
       a: "Yes. Homeopathy strengthens fragile facial blood vessels and reduces vascular inflammation from within, providing lasting relief from facial redness, flushing, and acne-like bumps without steroids or harsh antibiotics."
     },
     {
       q: "How is homeopathic rosacea treatment different from conventional antibiotics or steroid creams?",
-      a: "Conventional antibiotic gels or cortisone creams offer short-term suppression and can thin the skin or cause severe rebound redness. Homeopathy works on your internal constitution, balancing neurovascular sensitivity and eliminating root triggers."
+      a: "Conventional antibiotic gels or cortisone creams offer short-term suppression and can thin the skin or cause severe rebound redness. Homeopathy works on your internal constitution, balancing neurovascular sensitivity and addressing root triggers."
     },
     {
       q: "How soon can I expect visible reduction in facial flushing and redness?",
@@ -28,7 +28,7 @@ export function AcneRosaceaPage() {
     },
     {
       q: "Are homeopathic medicines safe for highly sensitive and easily irritated facial skin?",
-      a: "Absolutely. Homeopathic medicines are taken orally in gentle, natural micro-doses. They work internally without applying harsh chemicals, making them 100% safe for even the most sensitive, allergy-prone skin types."
+      a: "Absolutely. Homeopathic medicines are taken orally in gentle, natural micro-doses. They work internally without applying harsh chemicals, making them gentle, safe, and well-tolerated even for the most sensitive, allergy-prone skin types."
     }
   ];
 

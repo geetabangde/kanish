@@ -24,8 +24,8 @@ export function LeucorrhoeaTreatmentPage() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Is homeopathy safe for treating leucorrhoea?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, homeopathy is completely safe, gentle, and natural. It treats leucorrhoea without disrupting the delicate vaginal flora or causing any side effects, making it ideal for women of all ages." } },
-      { "@type": "Question", "name": "How long does it take to cure white discharge with homeopathy?", "acceptedAnswer": { "@type": "Answer", "text": "Improvement is often seen within a few weeks of starting treatment. A complete cure depends on whether the discharge is due to an infection, hormonal imbalance, or stress, usually taking 2 to 4 months." } },
+      { "@type": "Question", "name": "Is homeopathy safe for treating leucorrhoea?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, homeopathy is gentle, natural, and safe. It treats leucorrhoea without disrupting the delicate vaginal flora or causing adverse side effects, making it well-suited for women of all ages." } },
+      { "@type": "Question", "name": "How long does it take to treat white discharge with homeopathy?", "acceptedAnswer": { "@type": "Answer", "text": "Improvement is often seen within a few weeks of starting treatment. Full resolution depends on whether the discharge is due to an infection, hormonal imbalance, or stress, usually taking 2 to 4 months." } },
       { "@type": "Question", "name": "Can leucorrhoea cause backache and weakness?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, chronic or severe leucorrhoea is frequently accompanied by lower back pain, pelvic heaviness, and extreme weakness or fatigue. Our homeopathic remedies address these associated symptoms as well." } },
       { "@type": "Question", "name": "Do I need to undergo internal examinations for this treatment?", "acceptedAnswer": { "@type": "Answer", "text": "Homeopathic prescriptions are based primarily on your detailed symptom history, the nature of the discharge, and your overall emotional and physical state. Routine physical examinations are usually not necessary for prescribing." } },
       { "@type": "Question", "name": "Can stress and diet affect vaginal discharge?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Emotional stress, poor nutrition, and lack of hygiene can lower immunity and disrupt hormonal balance, leading to or worsening leucorrhoea. We provide holistic guidance alongside medication." } }
@@ -35,11 +35,11 @@ export function LeucorrhoeaTreatmentPage() {
   const patientFaqs = [
     {
       q: "Is homeopathy safe for treating leucorrhoea?",
-      a: "Yes, homeopathy is completely safe, gentle, and natural. It treats leucorrhoea without disrupting the delicate vaginal flora or causing any side effects, making it ideal for women of all ages."
+      a: "Yes, homeopathy is gentle, natural, and safe. It treats leucorrhoea without disrupting the delicate vaginal flora or causing adverse side effects, making it well-suited for women of all ages."
     },
     {
-      q: "How long does it take to cure white discharge with homeopathy?",
-      a: "Improvement is often seen within a few weeks of starting treatment. A complete cure depends on whether the discharge is due to an infection, hormonal imbalance, or stress, usually taking 2 to 4 months."
+      q: "How long does it take to treat white discharge with homeopathy?",
+      a: "Improvement is often seen within a few weeks of starting treatment. Full resolution depends on whether the discharge is due to an infection, hormonal imbalance, or stress, usually taking 2 to 4 months."
     },
     {
       q: "Can leucorrhoea cause backache and weakness?",

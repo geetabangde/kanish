@@ -24,18 +24,18 @@ export function MigraineHeadachePage() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Can homeopathy cure migraines permanently?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, homeopathy offers permanent migraine relief by identifying and treating the root cause—be it stress, hormonal imbalance, or gastric issues—rather than just dulling the pain with painkillers." } },
+      { "@type": "Question", "name": "Can homeopathy provide lasting relief from migraines?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, homeopathy offers long-term migraine relief by identifying and treating individual root causes—such as stress, hormonal fluctuations, or gastric triggers—rather than just temporarily dulling pain with painkillers." } },
       { "@type": "Question", "name": "How quickly does homeopathic medicine work during a migraine attack?", "acceptedAnswer": { "@type": "Answer", "text": "Certain acute homeopathic remedies can provide rapid relief during an active attack. However, the primary goal of our treatment is to reduce the frequency and intensity of attacks over time through constitutional medicine." } },
       { "@type": "Question", "name": "Are there any side effects of taking homeopathic medicine for daily headaches?", "acceptedAnswer": { "@type": "Answer", "text": "No. Unlike conventional painkillers which can cause rebound headaches or acidity when taken daily, homeopathic medicines are completely natural, non-habit forming, and safe for long-term use." } },
       { "@type": "Question", "name": "Can gastric issues or acidity cause migraines?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. A large percentage of migraines are triggered by acidity, indigestion, or constipation (gastric migraines). Homeopathy effectively treats the digestive system alongside the headache to prevent recurrence." } },
-      { "@type": "Question", "name": "Why should I consult a migraine specialist in Greater Noida?", "acceptedAnswer": { "@type": "Answer", "text": "Consulting a specialist ensures you receive a personalized treatment plan based on your unique triggers, symptoms, and medical history, ensuring a higher success rate in completely curing the chronic headaches." } }
+      { "@type": "Question", "name": "Why should I consult a migraine specialist in Greater Noida?", "acceptedAnswer": { "@type": "Answer", "text": "Consulting a specialist ensures you receive a personalized treatment plan based on your unique triggers, symptoms, and medical history, ensuring a higher success rate in resolving chronic headaches and preventing future attacks." } }
     ]
   };
 
   const patientFaqs = [
     {
-      q: "Can homeopathy cure migraines permanently?",
-      a: "Yes, homeopathy offers permanent migraine relief by identifying and treating the root cause—be it stress, hormonal imbalance, or gastric issues—rather than just dulling the pain with painkillers."
+      q: "Can homeopathy provide lasting relief from migraines?",
+      a: "Yes, homeopathy offers long-term migraine relief by identifying and treating individual root causes—such as stress, hormonal fluctuations, or gastric triggers—rather than just temporarily dulling pain with painkillers."
     },
     {
       q: "How quickly does homeopathic medicine work during a migraine attack?",
@@ -51,7 +51,7 @@ export function MigraineHeadachePage() {
     },
     {
       q: "Why should I consult a migraine specialist in Greater Noida?",
-      a: "Consulting a specialist ensures you receive a personalized treatment plan based on your unique triggers, symptoms, and medical history, ensuring a higher success rate in completely curing the chronic headaches."
+      a: "Consulting a specialist ensures you receive a personalized treatment plan based on your unique triggers, symptoms, and medical history, ensuring a higher success rate in resolving chronic headaches and preventing future attacks."
     }
   ];
 

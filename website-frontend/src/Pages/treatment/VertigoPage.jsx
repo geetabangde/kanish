@@ -13,7 +13,7 @@ export function VertigoPage() {
       a: "Most patients experience a noticeable reduction in spinning intensity, nausea, and balance instability within 2 to 4 weeks. Chronic or recurrent vestibular conditions like Meniere's disease or severe positional vertigo typically require 2 to 4 months of constitutional therapy for complete long-term stabilization."
     },
     {
-      q: "Can homeopathy cure vertigo permanently and prevent recurring attacks?",
+      q: "Can homeopathy provide lasting relief from vertigo and prevent recurring attacks?",
       a: "Yes. By addressing the root cause—such as inner ear fluid congestion, cervical nerve irritation, or vascular microcirculation—homeopathy strengthens vestibular nerve resilience, significantly minimizing or eliminating recurring episodes."
     },
     {

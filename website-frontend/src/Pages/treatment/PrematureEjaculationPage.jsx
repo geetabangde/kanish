@@ -41,10 +41,10 @@ export function PrematureEjaculationPage() {
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Can premature ejaculation be cured permanently with homeopathy?",
+        "name": "Can premature ejaculation be treated effectively with homeopathy?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, homeopathy offers safe, natural, and permanent treatment for premature ejaculation by resolving the underlying root causes. Whether triggered by penile nerve hypersensitivity, performance anxiety, neurochemical imbalances, or pelvic muscle weakness, constitutional remedies help calm the nervous reflex and build voluntary ejaculatory control naturally without chemical dependency."
+          "text": "Yes, homeopathy offers safe, natural, and lasting treatment for premature ejaculation by resolving the underlying root causes. Whether triggered by penile nerve hypersensitivity, performance anxiety, neurochemical imbalances, or pelvic muscle weakness, constitutional remedies help calm the nervous reflex and build voluntary ejaculatory control naturally without chemical dependency."
         }
       },
       {
@@ -92,8 +92,8 @@ export function PrematureEjaculationPage() {
 
   const patientFaqs = [
     {
-      q: "Can premature ejaculation be cured permanently with homeopathy?",
-      a: "Yes, homeopathy offers safe, natural, and permanent treatment for premature ejaculation by resolving the underlying root causes. Whether triggered by penile nerve hypersensitivity, performance anxiety, neurochemical imbalances, or pelvic muscle weakness, constitutional remedies help calm the nervous reflex and build voluntary ejaculatory control naturally without chemical dependency."
+      q: "Can premature ejaculation be treated effectively with homeopathy?",
+      a: "Yes, homeopathy offers safe, natural, and lasting treatment for premature ejaculation by resolving the underlying root causes. Whether triggered by penile nerve hypersensitivity, performance anxiety, neurochemical imbalances, or pelvic muscle weakness, constitutional remedies help calm the nervous reflex and build voluntary ejaculatory control naturally without chemical dependency."
     },
     {
       q: "What is the difference between primary and secondary premature ejaculation?",
