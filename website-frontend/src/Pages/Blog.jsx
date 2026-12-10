@@ -39,8 +39,60 @@ import imgVitiligo from "../assets/img/blog/vitiligo_treatment_blog.jpg";
 import imgInsomnia from "../assets/img/blog/insomnia_sleep_disorders_blog.jpg";
 import imgAutismAdhd from "../assets/img/blog/autism_adhd_children_blog.jpg";
 import imgGallbladderStones from "../assets/img/blog/gallbladder_vs_kidney_stones.jpg";
+import imgWinterJointPain from "../assets/img/blog/Lumbar-Spondylosis.webp";
+import imgUrticaria from "../assets/img/blog/Skin-diseases.webp";
+import imgSlipDisc from "../assets/img/slip_disc_recovery.webp";
+import imgWeightManagement from "../assets/img/blog/diabetes_management.webp";
 
 const BLOGS = [
+  {
+    id: 50,
+    title: "Winter & Festive Weight Gain: A Sustainable Approach to Weight Management with Homeopathic Support",
+    image: imgWeightManagement,
+    slug: "/news/weight-management-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Dec 10, 2026",
+  },
+  {
+    id: 49,
+    title: "Winter Blues & Low Mood: When It's More Than Just the Season and How Homeopathy Can Support You",
+    image: "/images/stress_anxiety.webp",
+    slug: "/news/winter-blues-depression-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Dec 03, 2026",
+  },
+  {
+    id: 48,
+    title: "Slip Disc (Herniated Disc): Symptoms, Recovery Without Surgery & Homeopathic Support",
+    image: imgSlipDisc,
+    slug: "/news/slip-disc-without-surgery-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Nov 26, 2026",
+  },
+  {
+    id: 47,
+    title: "Chronic Hives (Urticaria): Why Itchy Welts Flare Up and How Homeopathy Can Help",
+    image: imgUrticaria,
+    slug: "/news/chronic-urticaria-hives-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Nov 19, 2026",
+  },
+  {
+    id: 46,
+    title: "Recurrent Cold, Cough & Tonsillitis in Children: Winter Care with Homeopathy",
+    image: "/images/child_healthcare.webp",
+    slug: "/news/childrens-winter-cold-cough-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Nov 12, 2026",
+  },
+  {
+    id: 45,
+    title: "Why Joint Pain Gets Worse in Winter: Arthritis, Stiffness & Homeopathic Care",
+    image: imgWinterJointPain,
+    slug: "/news/winter-joint-pain-arthritis-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Nov 05, 2026",
+  },
   {
     id: 44,
     title: "Gallbladder Stones vs. Kidney Stones: Can Homeopathy Dissolve Gallstones?",

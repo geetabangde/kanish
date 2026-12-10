@@ -72,6 +72,12 @@ const Vitiligo_Blog_New = lazy(() => import("./Pages/blog/Vitiligo_Blog_New.jsx"
 const Insomnia_Blog_New = lazy(() => import("./Pages/blog/Insomnia_Blog_New.jsx").then(m => ({ default: m.Insomnia_Blog_New })));
 const AutismAdhd_Blog_New = lazy(() => import("./Pages/blog/AutismAdhd_Blog_New.jsx").then(m => ({ default: m.AutismAdhd_Blog_New })));
 const GallbladderVsKidneyStones_Blog = lazy(() => import("./Pages/blog/GallbladderVsKidneyStones_Blog.jsx").then(m => ({ default: m.GallbladderVsKidneyStones_Blog })));
+const WinterJointPain_Blog = lazy(() => import("./Pages/blog/WinterJointPain_Blog.jsx").then(m => ({ default: m.WinterJointPain_Blog })));
+const ChildrenWinterCough_Blog = lazy(() => import("./Pages/blog/ChildrenWinterCough_Blog.jsx").then(m => ({ default: m.ChildrenWinterCough_Blog })));
+const ChronicUrticaria_Blog = lazy(() => import("./Pages/blog/ChronicUrticaria_Blog.jsx").then(m => ({ default: m.ChronicUrticaria_Blog })));
+const SlipDisc_Blog = lazy(() => import("./Pages/blog/SlipDisc_Blog.jsx").then(m => ({ default: m.SlipDisc_Blog })));
+const WinterBlues_Blog = lazy(() => import("./Pages/blog/WinterBlues_Blog.jsx").then(m => ({ default: m.WinterBlues_Blog })));
+const WeightManagement_Blog = lazy(() => import("./Pages/blog/WeightManagement_Blog.jsx").then(m => ({ default: m.WeightManagement_Blog })));
 
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
@@ -194,6 +200,12 @@ function App() {
               <Route path="/news/insomnia-sleep-disorders-homeopathy" element={<Insomnia_Blog_New />} />
               <Route path="/news/autism-adhd-children-homeopathy" element={<AutismAdhd_Blog_New />} />
               <Route path="/news/gallbladder-stones-vs-kidney-stones" element={<GallbladderVsKidneyStones_Blog />} />
+              <Route path="/news/winter-joint-pain-arthritis-homeopathy" element={<WinterJointPain_Blog />} />
+              <Route path="/news/childrens-winter-cold-cough-homeopathy" element={<ChildrenWinterCough_Blog />} />
+              <Route path="/news/chronic-urticaria-hives-homeopathy" element={<ChronicUrticaria_Blog />} />
+              <Route path="/news/slip-disc-without-surgery-homeopathy" element={<SlipDisc_Blog />} />
+              <Route path="/news/winter-blues-depression-homeopathy" element={<WinterBlues_Blog />} />
+              <Route path="/news/weight-management-homeopathy" element={<WeightManagement_Blog />} />
 
               {/* Treatment Pages */}
               <Route path="/treatment/gluten-intolerance" element={<GlutenIntolerancePage />} />
