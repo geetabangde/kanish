@@ -1,9 +1,37 @@
 import React from "react";
-import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaWhatsapp } from "react-icons/fa";
+import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaWhatsapp, FaDirections } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
 import SEO from "../Component/SEO.jsx";
 import { trackClickToCall, trackClickToWhatsApp } from "../utils/analytics.js";
 import "./Contact.css";
+
+// Clinic locations shown as map cards. To add another clinic, add one more entry here.
+//  - mapQuery: address text or "lat,lng" used for the embedded map and the directions link
+//  - placeUrl (optional): link to the clinic's own Google Maps listing
+const CLINIC_LOCATIONS = [
+  {
+    id: "gaur-city-galleria",
+    name: "Galleria Market, Gaur City 2",
+    address: "Shop no. FF-20, Galleria Market, Gaur City 2, Greater Noida, Ghaziabad, Uttar Pradesh 201009",
+    // Coordinates of the clinic's Google Business listing (same listing the footer links to)
+    mapQuery: "28.6191355,77.4236895",
+    placeUrl:
+      "https://www.google.com/maps/place/KANISHK+HOMEOPATHY/@28.619122,77.4234468,21z/data=!4m9!1m2!2m1!1sShop+no.+FF-20,+Galleria+Market,+Gaur+City+2,+Greater+Noida,+Ghaziabad,+Uttar+Pradesh+201009!3m5!1s0x390cefd1d4fd849b:0x5fc787beb79b5299!8m2!3d28.6191355!4d77.4236895!16s%2Fg%2F11f8nr0hk1",
+  },
+  {
+    id: "palm-street",
+    name: "Palm Street Shopping Complex",
+    address: "Shop 37, 1st Floor, Palm Street Shopping Complex, Greater Noida West, U.P - 201009",
+    mapQuery: "Shop 37, 1st Floor, Palm Street Shopping Complex, Greater Noida West, Uttar Pradesh 201009",
+  },
+];
+
+const mapEmbedUrl = (query) =>
+  `https://www.google.com/maps?q=${encodeURIComponent(query)}&z=16&output=embed`;
+const mapDirectionsUrl = (query) =>
+  `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(query)}`;
+const mapSearchUrl = (query) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 
 export const Contact = () => {
   const navigate = useNavigate();
@@ -142,24 +170,64 @@ export const Contact = () => {
             </div>
           </div>
 
-          {/* Map and Contact Form Section */}
-          <div className="contact__content">
+          {/* Clinic Location Map Cards */}
+          <section className="clinic-locations" aria-labelledby="clinic-locations-title">
+            <h2 className="clinic-locations__title" id="clinic-locations-title">
+              Our Clinic Locations
+            </h2>
+            <p className="clinic-locations__subtitle">
+              Visit us at any of our clinics in Greater Noida West
+            </p>
             <div className="row">
-              <div className="col-lg-6 col-md-6">
-                <div className="contact__pic">
-                  <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14012.25096404627!2d77.4235!3d28.6074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ceffc2e7b8b7d%3A0x1ad8718ad37a42f0!2sGaur%20City%20Galleria%2C%20Gaur%20City%202%2C%20Sector%204%2C%20Greater%20Noida%2C%20Uttar%20Pradesh%20201009!5e0!3m2!1sen!2sin!4v1727102170000!5m2!1sen!2sin"
-                    width="100%"
-                    height="450"
-                    style={{ border: 0 }}
-                    allowFullScreen=""
-                    loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
-                    title="Gaur City Galleria Location"
-                  ></iframe>
+              {CLINIC_LOCATIONS.map((location) => (
+                <div
+                  className={CLINIC_LOCATIONS.length >= 3 ? "col-lg-4 col-md-6" : "col-md-6"}
+                  key={location.id}
+                >
+                  <div className="clinic-map-card">
+                    <div className="clinic-map-card__map">
+                      <iframe
+                        src={mapEmbedUrl(location.mapQuery)}
+                        title={`Map: Kanishk Homeopathy, ${location.name}`}
+                        loading="lazy"
+                        allowFullScreen
+                        referrerPolicy="no-referrer-when-downgrade"
+                      ></iframe>
+                    </div>
+                    <div className="clinic-map-card__body">
+                      <h3 className="clinic-map-card__name">
+                        <FaMapMarkerAlt aria-hidden="true" /> {location.name}
+                      </h3>
+                      <p className="clinic-map-card__address">{location.address}</p>
+                      <div className="clinic-map-card__actions">
+                        <a
+                          href={mapDirectionsUrl(location.mapQuery)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="clinic-map-btn clinic-map-btn--primary"
+                        >
+                          <FaDirections aria-hidden="true" /> Get Directions
+                        </a>
+                        <a
+                          href={location.placeUrl || mapSearchUrl(location.mapQuery)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="clinic-map-btn"
+                        >
+                          <FaMapMarkerAlt aria-hidden="true" /> View on Google Maps
+                        </a>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-              </div>
-              <div className="col-lg-6 col-md-6">
+              ))}
+            </div>
+          </section>
+
+          {/* Contact Form Section */}
+          <div className="contact__content">
+            <div className="row justify-content-center">
+              <div className="col-lg-8 col-md-10">
                 <div className="contact__form">
                   <h2 className="h3 fw-bold mb-3">Get in touch</h2>
                   <form onSubmit={handleSubmit}>
