@@ -46,6 +46,14 @@ import imgWeightManagement from "../assets/img/blog/diabetes_management.webp";
 
 const BLOGS = [
   {
+    id: 51,
+    title: "Thyroid Disorders: Hypothyroidism & Hyperthyroidism Symptoms, Tests and Homeopathic Support",
+    image: imgHomeopathySep27,
+    slug: "/news/thyroid-disorders-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Dec 18, 2026",
+  },
+  {
     id: 50,
     title: "Winter & Festive Weight Gain: A Sustainable Approach to Weight Management with Homeopathic Support",
     image: imgWeightManagement,
