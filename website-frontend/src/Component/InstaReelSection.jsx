@@ -209,7 +209,7 @@ const VideoCarousel = () => {
                   loop
                   autoPlay={index < 4}
                   playsInline
-                  preload={index < 4 ? "auto" : "metadata"}
+                  preload="metadata"
                   aria-label={item.title}
                   onLoadedData={(event) => {
                     if (index < 4) {

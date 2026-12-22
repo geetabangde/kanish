@@ -40,7 +40,7 @@ export default function AboutSection() {
               <video
                 ref={videoRef}
                 src={aboutVideo}
-                preload="auto"
+                preload="metadata"
                 playsInline
                 aria-label="About Kanishk Homeopathy clinic video"
                 style={{
