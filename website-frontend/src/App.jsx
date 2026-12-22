@@ -30,7 +30,7 @@ const ThankYou = lazy(() => import("./Pages/ThankYou"));
 // ─── Blog Pages ───────────────────────────────────────────────────────────────
 const Natural_IBS_Treatment = lazy(() => import("./Pages/blog/Natural_IBS_Treatment").then(m => ({ default: m.Natural_IBS_Treatment })));
 const HomeopathyForDigestiveHealth_Blog = lazy(() => import("./Pages/blog/HomeopathyForDigestiveHealth_Blog.jsx").then(m => ({ default: m.HomeopathyForDigestiveHealth_Blog })));
-const Blog2 = lazy(() => import("./Pages/Blog/blog2.jsx"));
+const Blog2 = lazy(() => import("./Pages/blog/blog2.jsx"));
 const Sciatica_Blog = lazy(() => import("./Pages/blog/sciatica").then(m => ({ default: m.Sciatica_Blog })));
 const Intestinal_Obstruction_Blog = lazy(() => import("./Pages/blog/intestinal_obstruction").then(m => ({ default: m.Intestinal_Obstruction_Blog })));
 const Vocal_Polyp_Blog = lazy(() => import("./Pages/blog/vocal_polyp.jsx").then(m => ({ default: m.Vocal_Polyp_Blog })));
@@ -46,14 +46,14 @@ const Migraine_Blog = lazy(() => import("./Pages/blog/Migraine_Blog.jsx").then(m
 const AllergicBronchitis_Blog = lazy(() => import("./Pages/blog/AllergicBronchitis_Blog.jsx").then(m => ({ default: m.AllergicBronchitis_Blog })));
 const VertigoBlog = lazy(() => import("./Pages/blog/Vertigo_blog.jsx").then(m => ({ default: m.VertigoBlog })));
 const PCOD_Blog = lazy(() => import("./Pages/blog/PCOD_Blog.jsx").then(m => ({ default: m.PCOD_Blog })));
-const SciaticaYoungAdults_Blog = lazy(() => import("./Pages/blog/SciaticaYoungAdults_Blog .jsx").then(m => ({ default: m.SciaticaYoungAdults_Blog })));
+const SciaticaYoungAdults_Blog = lazy(() => import("./Pages/blog/SciaticaYoungAdults_Blog.jsx").then(m => ({ default: m.SciaticaYoungAdults_Blog })));
 const Sinusitis_Blog2 = lazy(() => import("./Pages/blog/Sinusitis_Blog2.jsx").then(m => ({ default: m.Sinusitis_Blog2 })));
 const LumbarSpondylosis_Blog = lazy(() => import("./Pages/blog/LumbarSpondylosis_Blog.jsx").then(m => ({ default: m.LumbarSpondylosis_Blog })));
 const TrigeminalNeuralgia_Blog = lazy(() => import("./Pages/blog/TrigeminalNeuralgia_Blog.jsx").then(m => ({ default: m.TrigeminalNeuralgia_Blog })));
 const Asthma_Blog = lazy(() => import("./Pages/blog/Asthma_Blog.jsx").then(m => ({ default: m.Asthma_Blog })));
 const FistulaInAno_Blog = lazy(() => import("./Pages/blog/FistulaInAno_Blog.jsx").then(m => ({ default: m.FistulaInAno_Blog })));
 const SkinDisease_Blog = lazy(() => import("./Pages/blog/SkinDisease_Blog.jsx").then(m => ({ default: m.SkinDisease_Blog })));
-const CommonDiseasesHomeopathy_Blog = lazy(() => import("./Pages/blog/CommonDiseasesHomeopathy_Blog .jsx").then(m => ({ default: m.CommonDiseasesHomeopathy_Blog })));
+const CommonDiseasesHomeopathy_Blog = lazy(() => import("./Pages/blog/CommonDiseasesHomeopathy_Blog.jsx").then(m => ({ default: m.CommonDiseasesHomeopathy_Blog })));
 const SciaticaHomeopathyBenefits_Blog = lazy(() => import("./Pages/blog/SciaticaHomeopathyBenefits_Blog.jsx").then(m => ({ default: m.SciaticaHomeopathyBenefits_Blog })));
 const RespiratoryDiseases_Blog = lazy(() => import("./Pages/blog/RespiratoryDiseases_Blog.jsx").then(m => ({ default: m.RespiratoryDiseases_Blog })));
 const WomensHealth_Blog = lazy(() => import("./Pages/blog/WomensHealth_Blog.jsx").then(m => ({ default: m.WomensHealth_Blog })));
