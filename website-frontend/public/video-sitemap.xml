@@ -18,22 +18,4 @@
       <video:content_loc>https://www.youtube-nocookie.com/embed/osBHMWCMc4g</video:content_loc>
     </video:video>
   </url>
-  <url>
-    <loc>https://kanishkhomeopathy.com/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://kanishkhomeopathy.com/src/assets/videos/aboutsection.mp4</video:thumbnail_loc>
-      <video:title>About Section Video</video:title>
-      <video:description>Native homepage about section video.</video:description>
-      <video:content_loc>https://kanishkhomeopathy.com/src/assets/videos/aboutsection.mp4</video:content_loc>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://kanishkhomeopathy.com/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://kanishkhomeopathy.com/src/assets/videos/skin.mp4</video:thumbnail_loc>
-      <video:title>Skin Care Video</video:title>
-      <video:description>Native treatment video for skin-related content.</video:description>
-      <video:content_loc>https://kanishkhomeopathy.com/src/assets/videos/skin.mp4</video:content_loc>
-    </video:video>
-  </url>
 </urlset>

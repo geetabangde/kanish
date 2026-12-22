@@ -19,6 +19,7 @@ const Blog = lazy(() => import("./Pages/Blog").then(m => ({ default: m.Blog })))
 const GalleryPage = lazy(() => import("./Pages/Gallery").then(m => ({ default: m.GalleryPage })));
 const YoutubePage = lazy(() => import("./Pages/YoutubePage").then(m => ({ default: m.YoutubePage })));
 const NotFound = lazy(() => import("./Pages/NotFound"));
+const Treatments = lazy(() => import("./Pages/Treatments"));
 const PaymentSuccess = lazy(() => import("./Pages/PatmentSuccefull"));
 const TermsAndConditions = lazy(() => import("./Pages/TermsandCondition"));
 const PrivacyPolicy = lazy(() => import("./Pages/PrivactandPolicy"));
@@ -210,6 +211,7 @@ function App() {
               <Route path="/news/thyroid-disorders-homeopathy" element={<Thyroid_Blog />} />
 
               {/* Treatment Pages */}
+              <Route path="/treatment" element={<Treatments />} />
               <Route path="/treatment/gluten-intolerance" element={<GlutenIntolerancePage />} />
               <Route path="/treatment/allergic-rhinitis-dust-allergy/" element={<AllergicRhinitisPage />} />
               <Route path="/treatment/allergic-rhinitis-dust-allergy" element={<AllergicRhinitisPage />} />

@@ -175,54 +175,11 @@ const Testimonials = () => {
   return (
     <>
       <SEO
-        title="Best Homeopathic Doctor in Greater Noida West | Kanishk Homeopathy"
+        title="Kanishk Homeopathy | Best Homeopathic Doctor in Greater Noida West"
         description="Trusted homeopathy clinic in Greater Noida West. Dr. Kapil Singh offers safe, personalized care for chronic pain, skin, and allergies. Book your consultation."
-        keywords="Kanishk Homeopathy, government homeo hospital near me,homeopathic medicine near me,homeo doctor,allergic rhinitis and fever,sinus problems,allergic rhinitis,sinusitis treatment,Sciatica treatment,sinusitis,Sciatica pain,homeopathy,vertigo,Sciatica,homeopathic medicine,homeo medicine"
+        keywords="Kanishk Homeopathy, homeopathic medicine near me,homeo doctor,allergic rhinitis and fever,sinus problems,allergic rhinitis,sinusitis treatment,Sciatica treatment,sinusitis,Sciatica pain,homeopathy,vertigo,Sciatica,homeopathic medicine,homeo medicine"
         canonical="https://kanishkhomeopathy.com/"
         jsonLd={[
-          {
-            "@context": "https://schema.org",
-            "@type": "LocalBusiness",
-            "name": "Kanishk Homeopathy",
-            "url": "https://kanishkhomeopathy.com/",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "FF-20, City Galleria Market, Gaur City 2",
-              "addressLocality": "Greater Noida West",
-              "addressRegion": "Uttar Pradesh",
-              "postalCode": "201009",
-              "addressCountry": "IN"
-            },
-            "aggregateRating": {
-              "@type": "AggregateRating",
-              "ratingValue": "4.8",
-              "reviewCount": "52"
-            },
-            "openingHoursSpecification": [
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-                "opens": "09:00",
-                "closes": "20:00"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Sunday",
-                "opens": "10:00",
-                "closes": "14:00"
-              }
-            ]
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "VideoObject",
-            "name": "Kanishk Homeopathy Introduction",
-            "description": "Welcome to Kanishk Homeopathy clinic.",
-            "thumbnailUrl": "https://kanishkhomeopathy.com/video-thumbnail.jpg",
-            "uploadDate": "2023-08-01T08:00:00+08:00",
-            "duration": "PT2M",
-            "contentUrl": "https://kanishkhomeopathy.com/intro-video.mp4"
-          },
           {
             "@context": "https://schema.org",
             "@type": "Physician",
@@ -236,7 +193,7 @@ const Testimonials = () => {
             "url": "https://kanishkhomeopathy.com/",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "FF-20, City Galleria Market, Gaur City 2",
+              "streetAddress": "Shop no. FF-20, Galleria Market, Gaur City 2",
               "addressLocality": "Greater Noida West",
               "addressRegion": "Uttar Pradesh",
               "postalCode": "201009",

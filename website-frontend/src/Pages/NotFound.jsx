@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { FaSearch, FaHistory, FaHospitalUser, FaStethoscope } from 'react-icons/fa';
 import { toast } from 'react-toastify';
+import SEO from '../Component/SEO.jsx';
 
 const NotFound = () => {
     const navigate = useNavigate();
@@ -77,6 +78,11 @@ const NotFound = () => {
 
     return (
         <div className="container py-5 mt-5">
+            <SEO
+                title="Page Not Found | Kanishk Homeopathy"
+                description="The page you are looking for could not be found. Browse our homeopathy treatments or contact Kanishk Homeopathy."
+                noindex={true}
+            />
             <div className="row justify-content-center text-center">
                 <div className="col-lg-8">
                     <div className="error-content">

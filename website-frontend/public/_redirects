@@ -5,6 +5,7 @@
 # Core & Legacy Page Redirects
 /blog                                        /news                                                301
 /blog/                                       /news                                                301
+/treatment                                   /treatment/                                          301
 
 # Treatment Short & Legacy Aliases -> Canonical Destination (Direct 1-Hop 301)
 /treatment/sciatica                          /treatment/sciatica-pain-relief-greater-noida        301
