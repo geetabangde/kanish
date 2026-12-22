@@ -1,0 +1,33 @@
+name: Website CI
+
+# Runs lint and a production build for website-frontend on Linux, so problems such as
+# letter-case differences in import paths show up before a release.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "website-frontend/**"
+      - ".github/workflows/website-ci.yml"
+  pull_request:
+    paths:
+      - "website-frontend/**"
+      - ".github/workflows/website-ci.yml"
+
+jobs:
+  lint-and-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: website-frontend
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: website-frontend/package-lock.json
+
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
