@@ -10,6 +10,7 @@
 
   # Direct 301 Redirects to Canonical URLs (Task 336 Redirect Chain Cleanup)
   RewriteRule ^blog/?$ /news [R=301,L]
+  RewriteRule ^treatment$ /treatment/ [R=301,L]
 
   # Treatment Short to Canonical
   RewriteRule ^treatment/sciatica/?$ /treatment/sciatica-pain-relief-greater-noida [R=301,L]
