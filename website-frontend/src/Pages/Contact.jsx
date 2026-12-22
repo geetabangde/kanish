@@ -2,7 +2,7 @@ import React from "react";
 import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaWhatsapp, FaDirections } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
 import SEO from "../Component/SEO.jsx";
-import { trackClickToCall, trackClickToWhatsApp } from "../utils/analytics.js";
+import { trackClickToCall, trackClickToWhatsApp, trackFormSubmit } from "../utils/analytics.js";
 import "./Contact.css";
 
 // Clinic locations shown as map cards. To add another clinic, add one more entry here.
@@ -52,6 +52,7 @@ export const Contact = () => {
     if (field("subject")) lines.push(`Subject: ${field("subject")}`);
     lines.push(`Message: ${field("message")}`);
 
+    trackFormSubmit("contact_page_form");
     trackClickToWhatsApp("contact_page_form", "+919548489614");
     window.open(
       `https://wa.me/9548489614?text=${encodeURIComponent(lines.join("\n"))}`,

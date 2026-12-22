@@ -83,3 +83,16 @@ export const trackBlogWhatsAppCTA = (topic = "General") => {
   });
 };
 
+/**
+ * Track a form submission as a lead (GA4 recommended event "generate_lead").
+ * Mark it as a key event in GA4 to count it as a conversion.
+ * @param {string} formName - Which form was submitted
+ */
+export const trackFormSubmit = (formName = "contact_form") => {
+  trackGA4Event("generate_lead", {
+    event_category: "Contact",
+    event_label: `Form - ${formName}`,
+    form_name: formName,
+    page_path: typeof window !== "undefined" ? window.location.pathname : "",
+  });
+};

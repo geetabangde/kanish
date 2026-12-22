@@ -8,7 +8,7 @@ import {
   CCol,
   CButton,
 } from '@coreui/react'
-import { trackClickToWhatsApp } from '../utils/analytics'
+import { trackClickToWhatsApp, trackFormSubmit } from '../utils/analytics'
 // Global form styles (.form-label / .form-control) shared with the old appointment form
 import '../scss/Admin/operator/addoperator.scss'
 
@@ -58,6 +58,7 @@ const AppointmentRequestForm = () => {
 
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`
 
+    trackFormSubmit('appointment_form')
     trackClickToWhatsApp('appointment_form', `+91${WHATSAPP_NUMBER}`)
     window.open(url, '_blank', 'noopener,noreferrer')
 
