@@ -74,7 +74,11 @@ const SEO = ({
         "https://kanishkhomeopathy.com"
       );
       const cleanedSchemas = JSON.parse(jsonString);
-      const schemas = Array.isArray(cleanedSchemas) ? cleanedSchemas : [cleanedSchemas];
+      // FAQPage markup comes from FAQWithSearch, built from the questions shown on the page.
+      // Skipping it here avoids two FAQPage blocks on one page.
+      const schemas = (Array.isArray(cleanedSchemas) ? cleanedSchemas : [cleanedSchemas]).filter(
+        (schema) => schema["@type"] !== "FAQPage"
+      );
       schemas.forEach((schema) => {
         const script = document.createElement("script");
         script.type = "application/ld+json";
