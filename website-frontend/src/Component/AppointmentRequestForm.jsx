@@ -8,6 +8,7 @@ import {
   CCol,
   CButton,
 } from '@coreui/react'
+import { trackClickToWhatsApp } from '../utils/analytics'
 // Global form styles (.form-label / .form-control) shared with the old appointment form
 import '../scss/Admin/operator/addoperator.scss'
 
@@ -21,11 +22,12 @@ const initialForm = { name: '', age: '', message: '' }
 const AppointmentRequestForm = () => {
   const [formData, setFormData] = useState(initialForm)
   const [error, setError] = useState('')
-  const [sent, setSent] = useState(false)
+  // Set after submit so the user can re-open WhatsApp if the new tab was blocked or closed
+  const [waUrl, setWaUrl] = useState('')
 
   const handleChange = (e) => {
     const { name, value } = e.target
-    setSent(false)
+    setWaUrl('')
     setError('')
     setFormData((prev) => ({ ...prev, [name]: value }))
   }
@@ -54,14 +56,13 @@ const AppointmentRequestForm = () => {
       `Message: ${message}`,
     ].join('\n')
 
-    window.open(
-      `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`,
-      '_blank',
-      'noopener,noreferrer',
-    )
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`
+
+    trackClickToWhatsApp('appointment_form', `+91${WHATSAPP_NUMBER}`)
+    window.open(url, '_blank', 'noopener,noreferrer')
 
     setFormData(initialForm)
-    setSent(true)
+    setWaUrl(url)
   }
 
   return (
@@ -116,9 +117,12 @@ const AppointmentRequestForm = () => {
             {error}
           </div>
         )}
-        {sent && (
+        {waUrl && (
           <div className="alert alert-success py-2" role="status">
-            WhatsApp has opened with your details. Please tap Send there so we receive your message.
+            WhatsApp has opened with your details. Please tap Send there so we receive your message.{' '}
+            <a href={waUrl} target="_blank" rel="noopener noreferrer" className="alert-link">
+              Didn't open? Tap here.
+            </a>
           </div>
         )}
 

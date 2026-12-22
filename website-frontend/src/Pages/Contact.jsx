@@ -36,8 +36,28 @@ const mapSearchUrl = (query) =>
 export const Contact = () => {
   const navigate = useNavigate();
 
+  // "Get in touch" form: opens WhatsApp with the visitor's details pre-filled,
+  // the same way the "WhatsApp Us" button does, then goes to the thank-you page.
   const handleSubmit = (e) => {
     e.preventDefault();
+    const data = new FormData(e.currentTarget);
+    const field = (key) => String(data.get(key) || "").trim();
+
+    const lines = [
+      "Hello Dr. Kapil, I would like to get in touch with Kanishk Homeopathy.",
+      "",
+      `Name: ${field("name")}`,
+      `Email: ${field("email")}`,
+    ];
+    if (field("subject")) lines.push(`Subject: ${field("subject")}`);
+    lines.push(`Message: ${field("message")}`);
+
+    trackClickToWhatsApp("contact_page_form", "+919548489614");
+    window.open(
+      `https://wa.me/9548489614?text=${encodeURIComponent(lines.join("\n"))}`,
+      "_blank",
+      "noopener,noreferrer"
+    );
     navigate("/thank-you");
   };
 
@@ -231,10 +251,10 @@ export const Contact = () => {
                 <div className="contact__form">
                   <h2 className="h3 fw-bold mb-3">Get in touch</h2>
                   <form onSubmit={handleSubmit}>
-                    <input type="text" placeholder="Name" required />
-                    <input type="email" placeholder="Email" required />
-                    <input type="text" placeholder="Subject" />
-                    <textarea placeholder="Message" required></textarea>
+                    <input type="text" name="name" placeholder="Name" required />
+                    <input type="email" name="email" placeholder="Email" required />
+                    <input type="text" name="subject" placeholder="Subject" />
+                    <textarea name="message" placeholder="Message" required></textarea>
                     <button type="submit" className="site-btn">
                       Send Message
                     </button>
