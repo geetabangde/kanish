@@ -56,15 +56,6 @@ import services13 from "../../assets/images/Skin_Complaints.webp";
 import services14 from "../../assets/images/Asthama.webp";
 import services15 from "../../assets/images/ibs.webp";
 
-const images = [
-  gallery1,
-  gallery2,
-  gallery3,
-  gallery4,
-  gallery5,
-  gallery6,
-  gallery7,
-];
 
 const testimonials = [
   {
@@ -118,12 +109,6 @@ const Testimonials = () => {
     rafId = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(rafId);
   }, []);
-  const scrollToForm = () => {
-    const formSection = document.getElementById("appointment-form");
-    if (formSection) {
-      formSection.scrollIntoView({ behavior: "smooth" });
-    }
-  };
   const settings = {
     dots: true,
     infinite: true,
@@ -154,23 +139,6 @@ const Testimonials = () => {
       },
     ],
   };
-  const servicesData = [
-    { image: services1, title: "Diabetes Care" },
-    { image: services2, title: "Cardiac Care" },
-    { image: services3, title: "Stomach Care" },
-    { image: services4, title: "Pain Relief" },
-    { image: services5, title: "Liver Care" },
-    { image: services6, title: "Oral Care" },
-    { image: services7, title: "Respiratory" },
-    { image: services8, title: "Sexual Health" },
-    { image: services9, title: "Elderly Care" },
-    { image: services10, title: "Cold & Immunity" },
-    { image: services11, title: "Skin Care" },
-    { image: services12, title: "Joint Care" },
-    { image: services13, title: "Neurology" },
-    { image: services14, title: "Digestive Health" },
-    { image: services15, title: "Asthma Care" },
-  ];
 
   return (
     <>

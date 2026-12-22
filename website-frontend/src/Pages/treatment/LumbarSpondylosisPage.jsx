@@ -20,18 +20,6 @@ export function LumbarSpondylosisPage() {
     ]
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "What is lumbar spondylosis?", "acceptedAnswer": { "@type": "Answer", "text": "Lumbar spondylosis is a degenerative condition of the lower spine caused by wear and tear in the vertebrae and discs. It can lead to pain, stiffness, and reduced flexibility." } },
-      { "@type": "Question", "name": "What are the main causes of lumbar spondylosis?", "acceptedAnswer": { "@type": "Answer", "text": "Common causes include age-related degeneration, poor posture, obesity, lack of exercise, previous injury, and repetitive strain from daily work or lifting." } },
-      { "@type": "Question", "name": "Can homeopathy help with chronic back pain?", "acceptedAnswer": { "@type": "Answer", "text": "Homeopathic treatment is often used to support pain relief, stiffness, and overall well-being by matching the remedy to the person's symptom pattern and constitution." } },
-      { "@type": "Question", "name": "When should back pain be checked urgently?", "acceptedAnswer": { "@type": "Answer", "text": "Urgent evaluation is needed if back pain comes with numbness, weakness, bladder or bowel problems, fever, or severe pain after an injury." } },
-      { "@type": "Question", "name": "Does exercise help lumbar spondylosis?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Gentle stretching, posture correction, and strengthening exercises often help reduce stiffness and support spinal movement when done correctly." } }
-    ]
-  };
-
   const patientFaqs = [
     {
       q: "Why does lumbar spondylosis pain become worse with sitting?",

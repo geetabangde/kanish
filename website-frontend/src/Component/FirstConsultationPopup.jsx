@@ -1,13 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate, useLocation } from 'react-router-dom';
 import { FaTimes, FaGift, FaArrowRight, FaCheckCircle, FaWhatsapp } from 'react-icons/fa';
 import './FirstConsultationPopup.css';
 
 const FirstConsultationPopup = () => {
   const [isVisible, setIsVisible] = useState(false);
   const [isClosing, setIsClosing] = useState(false);
-  const navigate = useNavigate();
-  const location = useLocation();
 
   useEffect(() => {
     // Check if the user already dismissed or claimed this offer in current session
@@ -31,19 +28,6 @@ const FirstConsultationPopup = () => {
       setIsVisible(false);
       setIsClosing(false);
     }, 400);
-  };
-
-  const handleClaimOffer = () => {
-    handleClose();
-
-    if (location.pathname === '/') {
-      const formElement = document.getElementById('appointment-form');
-      if (formElement) {
-        formElement.scrollIntoView({ behavior: 'smooth' });
-      }
-    } else {
-      navigate('/', { state: { scrollTo: 'appointment-form' } });
-    }
   };
 
   if (!isVisible) return null;

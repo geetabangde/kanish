@@ -1,8 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import SEO from '../../Component/SEO'
-import bd1 from '../../assets/img/blog/details/yonglady.webp'
-import bd2 from '../../assets/img/blog/IrritableBowelSyndrome.webp'
 import bloghero from '../../assets/img/blog/details/bolghero1.webp'
 import BlogMidArticleCTA from '../../Component/BlogMidArticleCTA';
 

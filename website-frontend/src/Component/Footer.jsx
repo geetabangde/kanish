@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
 import logo from "../assets/brand/kanishkhlogofinal-removebg-preview.webp";
 import {
@@ -13,53 +13,10 @@ import {
   FaEnvelope,
   FaStar,
 } from "react-icons/fa";
-import qrCodeImg from "../assets/images/WhatsApp Image 2026-09-21 at 1.29.09 PM.jpeg";
-import { useNavigate } from "react-router-dom";
+import qrCodeImg from "../assets/images/whatsapp-qr.jpeg";
 import { FiClock } from "react-icons/fi";
 
 const Footer = () => {
-  const navigate = useNavigate();
-
-  const [pushToBottom, setPushToBottom] = useState(false);
-
-  const checkContentHeight = () => {
-    const bodyHeight = document.body.scrollHeight;
-    const viewportHeight = window.innerHeight;
-    setPushToBottom(bodyHeight <= viewportHeight);
-  };
-
-  useEffect(() => {
-    checkContentHeight(); // Initial check
-
-    // Listen to DOM changes
-    const observer = new MutationObserver(() => {
-      checkContentHeight();
-    });
-
-    observer.observe(document.body, {
-      childList: true,
-      subtree: true,
-      attributes: true,
-      characterData: true,
-    });
-
-    // Also listen for window resizes
-
-    window.addEventListener("resize", checkContentHeight);
-
-    return () => {
-      observer.disconnect();
-      window.removeEventListener("resize", checkContentHeight);
-    };
-  }, []);
-
-  const scrollToForm = () => {
-    const formSection = document.getElementById("appointment-form");
-    if (formSection) {
-      formSection.scrollIntoView({ behavior: "smooth" });
-    }
-  };
-
   return (
     <footer class="footer">
       <div class="footer__top">

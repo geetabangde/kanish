@@ -20,18 +20,6 @@ export function IBSPage() {
     ]
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "What is IBS?", "acceptedAnswer": { "@type": "Answer", "text": "IBS, or Irritable Bowel Syndrome, is a long-term functional digestive disorder that affects the large intestine and causes abdominal discomfort, bloating, and irregular bowel habits." } },
-      { "@type": "Question", "name": "What causes IBS to flare up?", "acceptedAnswer": { "@type": "Answer", "text": "Common triggers include stress, food intolerances, irregular meals, hormonal changes, gut sensitivity, and imbalance in gut bacteria." } },
-      { "@type": "Question", "name": "Can homeopathy help IBS symptoms?", "acceptedAnswer": { "@type": "Answer", "text": "Homeopathy may help by supporting digestion, calming sensitivity, and reducing recurrence when treatment is matched to the person's symptom pattern and overall constitution." } },
-      { "@type": "Question", "name": "Does IBS ever become dangerous?", "acceptedAnswer": { "@type": "Answer", "text": "IBS is usually not dangerous, but persistent pain, bleeding, weight loss, fever, or worsening symptoms should be checked by a doctor because they may point to another condition." } },
-      { "@type": "Question", "name": "Can diet really help IBS?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Regular meals, trigger avoidance, good hydration, and simpler foods often reduce gas, bloating, and bowel irregularity in many patients." } }
-    ]
-  };
-
   const patientFaqs = [
     {
       q: "Why do IBS symptoms often get worse during stress?",

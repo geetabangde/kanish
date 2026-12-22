@@ -1,116 +1,13 @@
 import React, { useState, useRef } from "react";
 import { Link } from "react-router-dom";
-import { motion, AnimatePresence } from "framer-motion";
+import { AnimatePresence } from "framer-motion";
+import { treatmentCategories } from "./treatmentMenuData";
 import {
-  FaBone,
-  FaSpa,
-  FaLungs,
-  FaHeartbeat,
   FaUserMd,
   FaCalendarCheck,
   FaChevronRight,
 } from "react-icons/fa";
 
-export const treatmentCategories = [
-  {
-    title: "Spine, Joint & Nerve",
-    icon: FaBone,
-    items: [
-      { name: "Sciatica Pain Relief", path: "/treatment/sciatica-pain-relief-greater-noida" },
-      { name: "Slip Disc Recovery", path: "/treatment/slip-disc-recovery-without-surgery/" },
-      { name: "Cervical Spondylosis", path: "/treatment/cervical-spondylosis-neck-pain/" },
-      { name: "Lumbar Spondylosis", path: "/treatment/lumbar-spondylosis" },
-      { name: "Joint Pain & Arthritis", path: "/treatment/joint-pain-arthritis-homeopathy/" },
-      { name: "Trigeminal Neuralgia", path: "/treatment/trigeminal-neuralgia-nerve-pain/" },
-      { name: "Migraine & Headache", path: "/treatment/migraine-headache-homeopathy/" },
-      { name: "Vertigo & Dizziness", path: "/treatment/vertigo" },
-    ],
-  },
-  {
-    title: "Skin & Hair Health",
-    icon: FaSpa,
-    items: [
-      { name: "Vitiligo & Leucoderma", path: "/treatment/vitiligo-leucoderma-homeopathy/" },
-      { name: "Eczema & Dermatitis", path: "/treatment/eczema-atopic-dermatitis/" },
-      { name: "Psoriasis & Skin Diseases", path: "/treatment/skin-diseases-psoriasis-eczema/" },
-      { name: "Hair Fall & Alopecia", path: "/treatment/hair-fall-treatment-homeopathy/" },
-      { name: "Acne Rosacea", path: "/treatment/acne-rosacea" },
-      { name: "Chronic Urticaria", path: "/treatment/chronic-urticaria" },
-      { name: "Chalazion & Eyelid Cyst", path: "/treatment/tarsal-tumour" },
-    ],
-  },
-  {
-    title: "Respiratory & Child",
-    icon: FaLungs,
-    items: [
-      { name: "Allergic Rhinitis (Dust)", path: "/treatment/allergic-rhinitis-dust-allergy/" },
-      { name: "Asthma Management", path: "/treatment/asthma-management-homeopathy/" },
-      { name: "Chronic Sinusitis", path: "/treatment/chronic-sinusitis-relief-homeopathy/" },
-      { name: "Adenoid Hypertrophy", path: "/treatment/adenoid-hypertrophy-children-homeopathy/" },
-      { name: "Allergic Bronchitis", path: "/treatment/allergic-bronchitis" },
-      { name: "Child Healthcare", path: "/treatment/pediatric-homeopathy-child-healthcare/" },
-      { name: "Autism & ADHD Care", path: "/treatment/autism-adhd-children-homeopathy/" },
-    ],
-  },
-  {
-    title: "Internal, Mind & Lifestyle",
-    icon: FaHeartbeat,
-    items: [
-      { name: "Anxiety & Depression", path: "/treatment/anxiety-depression-homeopathy/" },
-      { name: "Insomnia & Sleep Care", path: "/treatment/insomnia-sleep-disorders-homeopathy/" },
-      { name: "IBS (Irritable Bowel)", path: "/treatment/ibs-irritable-bowel-syndrome-cure/" },
-      { name: "Kidney Stone Treatment", path: "/treatment/homeopathy-kidney-stone-removal/" },
-      { name: "Gallbladder Stones", path: "/treatment/gallbladder-stone-homeopathy/" },
-      { name: "Piles & Fistula Care", path: "/treatment/piles-fistula-homeopathy/" },
-      { name: "Thyroid Disorders", path: "/treatment/thyroid-disorder-homeopathy/" },
-      { name: "PCOS/PCOD Care", path: "/treatment/pcos-treatment-homeopathy/" },
-      { name: "Obesity Management", path: "/treatment/obesity-weight-management/" },
-      { name: "Men's Health (ED & PE)", path: "/treatment/erectile-dysfunction-treatment-homeopathy/" },
-      { name: "Gluten Intolerance", path: "/treatment/gluten-intolerance" },
-      { name: "Leucorrhoea Treatment", path: "/treatment/leucorrhoea-homeopathy/" },
-    ],
-  },
-];
-
-// Flat list for mobile drawer and search backwards-compatibility
-export const diseases = [
-  { name: "Sciatica", path: "/treatment/sciatica-pain-relief-greater-noida" },
-  { name: "Allergic Rhinitis", path: "/treatment/allergic-rhinitis-dust-allergy/" },
-  { name: "Pediatric & Child Healthcare", path: "/treatment/pediatric-homeopathy-child-healthcare/" },
-  { name: "Lumbar Spondylosis", path: "/treatment/lumbar-spondylosis" },
-  { name: "Lifestyle Disorders", path: "/treatment/lifestyle-disorders-diabetes-hypertension/" },
-  { name: "Trigeminal Neuralgia", path: "/treatment/trigeminal-neuralgia-nerve-pain/" },
-  { name: "Joint Pain & Arthritis", path: "/treatment/joint-pain-arthritis-homeopathy/" },
-  { name: "Chronic Sinusitis", path: "/treatment/chronic-sinusitis-relief-homeopathy/" },
-  { name: "Adenoid Hypertrophy", path: "/treatment/adenoid-hypertrophy-children-homeopathy/" },
-  { name: "Cervical Spondylosis", path: "/treatment/cervical-spondylosis-neck-pain/" },
-  { name: "Slip Disc", path: "/treatment/slip-disc-recovery-without-surgery/" },
-  { name: "Kidney Stone", path: "/treatment/homeopathy-kidney-stone-removal/" },
-  { name: "Gallbladder Stones", path: "/treatment/gallbladder-stone-homeopathy/" },
-  { name: "IBS (Irritable Bowel Syndrome)", path: "/treatment/ibs-irritable-bowel-syndrome-cure/" },
-  { name: "Asthma", path: "/treatment/asthma-management-homeopathy/" },
-  { name: "Psoriasis & Skin Diseases", path: "/treatment/skin-diseases-psoriasis-eczema/" },
-  { name: "PCOS/PCOD", path: "/treatment/pcos-treatment-homeopathy/" },
-  { name: "Hair Fall & Alopecia", path: "/treatment/hair-fall-treatment-homeopathy/" },
-  { name: "Thyroid Disorders", path: "/treatment/thyroid-disorder-homeopathy/" },
-  { name: "Migraine & Headache", path: "/treatment/migraine-headache-homeopathy/" },
-  { name: "Leucorrhoea Treatment", path: "/treatment/leucorrhoea-homeopathy/" },
-  { name: "Eczema & Atopic Dermatitis", path: "/treatment/eczema-atopic-dermatitis/" },
-  { name: "Anxiety & Depression", path: "/treatment/anxiety-depression-homeopathy/" },
-  { name: "Piles & Fistula", path: "/treatment/piles-fistula-homeopathy/" },
-  { name: "Obesity & Weight Management", path: "/treatment/obesity-weight-management/" },
-  { name: "Autism & ADHD in Children", path: "/treatment/autism-adhd-children-homeopathy/" },
-  { name: "Erectile Dysfunction", path: "/treatment/erectile-dysfunction-treatment-homeopathy/" },
-  { name: "Premature Ejaculation", path: "/treatment/premature-ejaculation-treatment-homeopathy/" },
-  { name: "Vitiligo & Leucoderma", path: "/treatment/vitiligo-leucoderma-homeopathy/" },
-  { name: "Insomnia & Sleep Disorders", path: "/treatment/insomnia-sleep-disorders-homeopathy/" },
-  { name: "Gluten Intolerance", path: "/treatment/gluten-intolerance" },
-  { name: "Vertigo & Dizziness", path: "/treatment/vertigo" },
-  { name: "Chalazion (Tarsal Tumour)", path: "/treatment/tarsal-tumour" },
-  { name: "Acne Rosacea", path: "/treatment/acne-rosacea" },
-  { name: "Chronic Urticaria", path: "/treatment/chronic-urticaria" },
-  { name: "Allergic Bronchitis", path: "/treatment/allergic-bronchitis" },
-];
 
 export const HeaderTreatmentDropdown = () => {
   const [isOpen, setIsOpen] = useState(false);

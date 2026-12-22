@@ -9,9 +9,10 @@ import aboutImage from '../assets/img/aboutpic.webp';
 import AboutSection from "../Component/aboutvideo.jsx"
 import SEO from "../Component/SEO.jsx"
 
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 
 export const About = () => {
+    const navigate = useNavigate();
 
 
     // const testimonials = [

@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "bootstrap/dist/css/bootstrap.min.css";
 import SEO from "../Component/SEO.jsx";
-import { treatmentCategories } from "../Component/HeaderTreatmentDropdown.jsx";
+import { treatmentCategories } from "../Component/treatmentMenuData.js";
 
 const SITE_URL = "https://kanishkhomeopathy.com";
 

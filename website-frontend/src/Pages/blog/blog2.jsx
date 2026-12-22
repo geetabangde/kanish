@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 
 import bd1 from "../../assets/img/blog/details/naturalblog.webp";
 import bd2 from "../../assets/img/blog/details/naturalblog2.webp";
-import author from "../../assets/img/blog/blog-author.webp";
 import bloghero from "../../assets/img/blog/details/heroblog2.webp";
 import SEO from "../../Component/SEO";
 import BlogMidArticleCTA from "../../Component/BlogMidArticleCTA";

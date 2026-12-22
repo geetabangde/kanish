@@ -1,7 +1,8 @@
 import React, { useState } from "react";
 import logo from "../assets/brand/kanishkhlogofinal.webp";
-import { HeaderTreatmentDropdown, diseases } from "./HeaderTreatmentDropdown";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { HeaderTreatmentDropdown } from "./HeaderTreatmentDropdown";
+import { diseases } from "./treatmentMenuData";
+import { Link, useLocation } from "react-router-dom";
 import { FaBars, FaTimes } from "react-icons/fa";
 import {
   FaFacebook,
@@ -14,20 +15,9 @@ import { FiMapPin } from "react-icons/fi";
 const Header = () => {
   const location = useLocation();
   const { pathname } = location;
-  const navigate = useNavigate();
 
   const isActive = (path) => pathname === path;
 
-  const scrollToForm = () => {
-    const formSection = document.getElementById("appointment-form");
-    if (formSection) {
-      formSection.scrollIntoView({ behavior: "smooth" });
-    }
-  };
-
-  const handleClick = () => {
-    navigate("/", { state: { scrollTo: "appointment-form" } });
-  };
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isMobileTreatmentsOpen, setMobileTreatmentsOpen] = useState(false);
 

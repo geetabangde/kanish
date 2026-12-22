@@ -1,6 +1,5 @@
 import React, { useState, useRef } from "react";
 import { Container, Row, Col, Form, Button, Card, Badge, Spinner } from "react-bootstrap";
-import { motion } from "framer-motion";
 import { FaSearch, FaAmazon, FaCheckCircle, FaRobot, FaImage, FaTimes } from "react-icons/fa";
 import "../assets/css/style.css"; // Using existing styles
 
