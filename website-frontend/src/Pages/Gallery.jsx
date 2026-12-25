@@ -132,7 +132,7 @@ export const GalleryPage = () => {
         title="Gallery | Kanishk Homeopathy - Success Stories & Clinic Glimpses"
         description="Browse our gallery to see clinical transformations and success stories of patients treated at Kanishk Homeopathy."
         keywords="Kanishk Homeopathy Gallery, Clinic Photos, Patients Success Stories"
-        canonical="https://www.kanishkhomeopathy.com/gallery"
+        canonical="https://kanishkhomeopathy.com/gallery"
       />
       <div className="section-title text-center mb-4">
         <h1 className="fw-bold">Our Clinic Gallery</h1>

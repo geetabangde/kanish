@@ -14,7 +14,7 @@ export const Sciatica_Blog = () => {
         title="Sciatica: Symptoms, Causes & Homeopathic Management | Kanishk Homeopathy Blog"
         description="Learn about sciatica, its causes, symptoms, and effective homeopathic treatment options. Discover holistic approaches to relieve nerve pain, improve mobility, and enhance quality of life."
         keywords="Sciatica, Sciatic Nerve Pain, Lower Back Pain, Homeopathic Treatment Sciatica, Nerve Pain Relief, Leg Pain, Holistic Health, Mobility Improvement"
-        canonical="https://www.kanishkhomeopathy.com/blog/sciatica"
+        canonical="https://kanishkhomeopathy.com/blog/sciatica"
       />
 
       <section class="blog-details spad">

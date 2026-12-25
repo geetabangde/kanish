@@ -11,7 +11,7 @@ export const Eczema_Blog_New = () => {
         title="Eczema Causes, Symptoms & Homeopathic Treatment"
         description="Understand Eczema, its causes, symptoms, and natural homeopathic management. Expert guidance by Dr. Kapil Singh at Kanishk Homeopathy for long-term skin relief."
         keywords="Eczema Treatment, Eczema Homeopathy, Skin Allergy, Natural Eczema Care"
-        canonical="https://www.kanishkhomeopathy.com/news/eczema-treatment"
+        canonical="https://kanishkhomeopathy.com/news/eczema-treatment"
       />
 
       <section className="blog-details spad">

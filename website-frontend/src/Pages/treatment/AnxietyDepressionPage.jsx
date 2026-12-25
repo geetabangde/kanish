@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -15,9 +14,9 @@ export function AnxietyDepressionPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
-      { "@type": "ListItem", "position": 3, "name": "Anxiety & Depression Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/anxiety-depression-homeopathy/" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Anxiety & Depression Treatment", "item": "https://kanishkhomeopathy.com/treatment/anxiety-depression-homeopathy/" }
     ]
   };
 
@@ -93,7 +92,7 @@ export function AnxietyDepressionPage() {
         title="Natural Anxiety & Depression Relief No Side Effects | Kanishk Homeopathy"
         description="Overcome anxiety, panic attacks, and stress naturally with safe, non-habit-forming homeopathy in Greater Noida West. Consult Dr. Kapil Singh today."
         keywords="Anxiety and depression homeopathy, natural anxiety relief no side effects, panic attack treatment homeopathy, depression relief greater noida, stress management homeopathy"
-        canonical="https://www.kanishkhomeopathy.com/treatment/anxiety-depression-homeopathy/"
+        canonical="https://kanishkhomeopathy.com/treatment/anxiety-depression-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
       <TreatmentStickyBar treatmentName="Anxiety & Depression Relief" />

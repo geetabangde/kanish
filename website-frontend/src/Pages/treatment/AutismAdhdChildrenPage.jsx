@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -18,19 +17,19 @@ export function AutismAdhdChildrenPage() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kanishkhomeopathy.com/"
+        "item": "https://kanishkhomeopathy.com/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Treatments",
-        "item": "https://www.kanishkhomeopathy.com/treatment/"
+        "item": "https://kanishkhomeopathy.com/treatment/"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Autism & ADHD in Children",
-        "item": "https://www.kanishkhomeopathy.com/treatment/autism-adhd-children-homeopathy/"
+        "item": "https://kanishkhomeopathy.com/treatment/autism-adhd-children-homeopathy/"
       }
     ]
   };
@@ -123,7 +122,7 @@ export function AutismAdhdChildrenPage() {
         title="Homeopathic Support for Children with Autism & ADHD | Greater Noida"
         description="Gentle, non-sedative homeopathic care for children with Autism & ADHD in Greater Noida West. Ease sensory overload and calm hyperactivity with Dr. Kapil Singh."
         keywords="Autism and ADHD in Children, Homeopathic Support for Autism, Homeopathy for ADHD Children, Pediatric Homeopathy Greater Noida, Child Neurodevelopmental Support, Sensory Overload Homeopathy"
-        canonical="https://www.kanishkhomeopathy.com/treatment/autism-adhd-children-homeopathy/"
+        canonical="https://kanishkhomeopathy.com/treatment/autism-adhd-children-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

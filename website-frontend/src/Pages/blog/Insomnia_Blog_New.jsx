@@ -10,7 +10,7 @@ export const Insomnia_Blog_New = () => {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Insomnia & Sleep Disorders: Restoring Healthy Sleep Naturally with Homeopathy",
-      "image": [`https://www.kanishkhomeopathy.com${bloghero}`],
+      "image": [`https://kanishkhomeopathy.com${bloghero}`],
       "datePublished": "2026-10-08T08:00:00+05:30",
       "dateModified": "2026-10-08T08:00:00+05:30",
       "author": {
@@ -23,7 +23,7 @@ export const Insomnia_Blog_New = () => {
         "name": "Kanishk Homeopathy",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.kanishkhomeopathy.com/favicon.png"
+          "url": "https://kanishkhomeopathy.com/favicon.png"
         }
       },
       "description": "Struggling with sleepless nights, racing thoughts, or midnight waking? Discover how constitutional homeopathy restores your circadian rhythm and deep restorative sleep naturally without habit-forming sedatives."

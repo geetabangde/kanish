@@ -20,7 +20,7 @@ const TermsAndConditions = () => {
         title="Terms & Conditions | Kanishk Homeopathy"
         description="View the terms and conditions of Kanishk Homeopathy related to website usage, appointments, consultations, payments and medical services."
         keywords="Kanishk Homeopathy Terms and Conditions, Terms of Use Homeopathy Clinic, Website Terms and Conditions, Medical Clinic Terms of Service, Appointment Terms Homeopathy, Healthcare Website Terms, Clinic Service Conditions"
-        canonical="https://www.kanishkhomeopathy.com/kanishqterms-codition"
+        canonical="https://kanishkhomeopathy.com/kanishqterms-codition"
       />
 
 

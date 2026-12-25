@@ -12,7 +12,7 @@ export const PCOD_Blog = () => {
         title="PCOD Treatment & Natural Management | Homeopathy Guide"
         description="Learn about PCOD (Polycystic Ovarian Disease), its causes, symptoms, and natural homeopathic management. Expert insights by Dr. Kapil Singh at Kanishk Homeopathy."
         keywords="PCOD Treatment, PCOD Homeopathy, Polycystic Ovarian Disease Natural Treatment, PCOD Symptoms Causes, Hormonal Imbalance Treatment, Women Health Homeopathy"
-        canonical="https://www.kanishkhomeopathy.com/news/pcod"
+        canonical="https://kanishkhomeopathy.com/news/pcod"
       />
 
       <section className="blog-details spad">

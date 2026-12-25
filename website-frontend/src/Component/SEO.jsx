@@ -41,11 +41,7 @@ const SEO = ({
     }
 
     if (canonical) {
-      // Normalize to non-www canonical domain
-      const normalizedCanonical = canonical.replace(
-        "https://www.kanishkhomeopathy.com",
-        "https://kanishkhomeopathy.com"
-      );
+      const normalizedCanonical = canonical;
 
       let link = document.querySelector('link[rel="canonical"]');
       if (!link) {
@@ -68,12 +64,7 @@ const SEO = ({
     oldScripts.forEach((s) => s.remove());
 
     if (jsonLd) {
-      // Deep sanitize any www. references in JSON-LD
-      const jsonString = JSON.stringify(jsonLd).replace(
-        /https:\/\/www\.kanishkhomeopathy\.com/g,
-        "https://kanishkhomeopathy.com"
-      );
-      const cleanedSchemas = JSON.parse(jsonString);
+      const cleanedSchemas = jsonLd;
       // FAQPage markup comes from FAQWithSearch, built from the questions shown on the page.
       // Skipping it here avoids two FAQPage blocks on one page.
       const schemas = (Array.isArray(cleanedSchemas) ? cleanedSchemas : [cleanedSchemas]).filter(

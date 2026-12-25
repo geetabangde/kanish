@@ -11,7 +11,7 @@ export const HairFall_Blog_New = () => {
         title="Hair Fall Causes & Homeopathic Treatment"
         description="Learn about the causes of hair fall and how homeopathy provides natural, safe, and effective solutions. Expert care by Dr. Kapil Singh."
         keywords="Hair Fall Treatment, Hair Loss Homeopathy, Natural Hair Regrowth"
-        canonical="https://www.kanishkhomeopathy.com/news/hair-fall-treatment"
+        canonical="https://kanishkhomeopathy.com/news/hair-fall-treatment"
       />
 
       <section className="blog-details spad">

@@ -10,7 +10,7 @@ export const SciaticaFlareUps_Blog = () => {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Sciatica Flare-Ups: Prevention, Sleeping Postures & Homeopathic Care",
-      "image": [`https://www.kanishkhomeopathy.com${bloghero}`],
+      "image": [`https://kanishkhomeopathy.com${bloghero}`],
       "datePublished": "2026-09-15T08:00:00+05:30",
       "dateModified": "2026-09-15T08:00:00+05:30",
       "author": {
@@ -23,7 +23,7 @@ export const SciaticaFlareUps_Blog = () => {
         "name": "Kanishk Homeopathy",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.kanishkhomeopathy.com/favicon.png"
+          "url": "https://kanishkhomeopathy.com/favicon.png"
         }
       },
       "description": "Discover why sciatica flare-ups occur, the best sleeping positions for nerve decompression, ergonomic tips, and homeopathic solutions for lasting relief."
@@ -36,7 +36,7 @@ export const SciaticaFlareUps_Blog = () => {
         title="Sciatica Flare-Ups: Prevention, Sleeping Postures & Homeopathy | Kanishk Homeopathy"
         description="Experiencing sudden, agonizing sciatica flare-ups? Learn ergonomic corrections, the best sleeping positions to decompress the sciatic nerve, and natural homeopathic remedies."
         keywords="sciatica flare up, sciatica sleeping positions, sciatica prevention, homeopathic remedy sciatica, lower back nerve pain"
-        canonical="https://www.kanishkhomeopathy.com/news/sciatica-flare-ups-prevention"
+        canonical="https://kanishkhomeopathy.com/news/sciatica-flare-ups-prevention"
         jsonLd={articleSchema}
       />
 

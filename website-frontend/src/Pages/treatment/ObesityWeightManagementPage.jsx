@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -18,19 +17,19 @@ export function ObesityWeightManagementPage() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kanishkhomeopathy.com/"
+        "item": "https://kanishkhomeopathy.com/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Treatments",
-        "item": "https://www.kanishkhomeopathy.com/treatment/"
+        "item": "https://kanishkhomeopathy.com/treatment/"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Obesity & Weight Management",
-        "item": "https://www.kanishkhomeopathy.com/treatment/obesity-weight-management/"
+        "item": "https://kanishkhomeopathy.com/treatment/obesity-weight-management/"
       }
     ]
   };
@@ -123,7 +122,7 @@ export function ObesityWeightManagementPage() {
         title="Homeopathy for Weight Loss | Obesity & Weight Management Greater Noida"
         description="Holistic weight loss with personalized homeopathy in Greater Noida West. Correct sluggish metabolism, thyroid, and PCOS naturally with Dr. Kapil Singh."
         keywords="Obesity and Weight Management, Homeopathy for Weight Loss, Natural Weight Loss Greater Noida, Treat Root Cause of Obesity, BMI Weight Loss Clinic, Homeopathic Medicine for Obesity"
-        canonical="https://www.kanishkhomeopathy.com/treatment/obesity-weight-management/"
+        canonical="https://kanishkhomeopathy.com/treatment/obesity-weight-management/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

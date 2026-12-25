@@ -11,7 +11,7 @@ export const CommonDiseasesHomeopathy_Blog = () => {
         title="Understanding Common Diseases Treated in Homeopathy"
         description="Learn about common acute and chronic diseases treated with homeopathy and how natural, individualized care helps in long-term healing."
         keywords="Homeopathy Diseases, Homeopathic Treatment, Chronic Disease Homeopathy, Natural Healing, Homeopathy for Lifestyle Disorders"
-        canonical="https://www.kanishkhomeopathy.com/news/common-diseases-homeopathy"
+        canonical="https://kanishkhomeopathy.com/news/common-diseases-homeopathy"
       />
 
       <section className="blog-details spad">

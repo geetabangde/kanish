@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -14,9 +13,9 @@ export function PcosPcodTreatmentPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
-      { "@type": "ListItem", "position": 3, "name": "PCOS & PCOD Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/pcos-treatment-homeopathy/" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "PCOS & PCOD Treatment", "item": "https://kanishkhomeopathy.com/treatment/pcos-treatment-homeopathy/" }
     ]
   };
 
@@ -61,7 +60,7 @@ export function PcosPcodTreatmentPage() {
         title="PCOS & PCOD Treatment in Greater Noida | Natural Homeopathy"
         description="Get effective PCOS & PCOD treatment without hormonal pills in Greater Noida. Natural homeopathic care for irregular periods, cysts, and hormonal balance."
         keywords="PCOS treatment Greater Noida, PCOD treatment without pills, Homeopathy for PCOS, Hormonal imbalance treatment, Irregular periods cure"
-        canonical="https://www.kanishkhomeopathy.com/treatment/pcos-treatment-homeopathy/"
+        canonical="https://kanishkhomeopathy.com/treatment/pcos-treatment-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

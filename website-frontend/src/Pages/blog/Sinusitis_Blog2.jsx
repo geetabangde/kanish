@@ -12,7 +12,7 @@ export const Sinusitis_Blog2 = () => {
         title="Sinusitis: Causes, Symptoms & Homeopathic Treatment | Kanishk Homeopathy Blog"
         description="Sinusitis explained in detail – causes, symptoms, triggers, and effective homeopathic treatment for long-term sinus relief."
         keywords="Sinusitis, Sinus Infection, Chronic Sinusitis, Sinus Headache, Homeopathic Treatment for Sinusitis"
-        canonical="https://www.kanishkhomeopathy.com/blog/sinusitis"
+        canonical="https://kanishkhomeopathy.com/blog/sinusitis"
       />
 
       <section className="blog-details spad">

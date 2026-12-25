@@ -11,7 +11,7 @@ export const SciaticaDailyHabitsBlog = () => {
         title="Daily Habits That Worsen Sciatica Pain & How to Fix Them"
         description="Learn how daily habits increase sciatica pain and symptoms. Discover effective sciatica pain treatment, lifestyle corrections, and natural sciatica treatment options."
         keywords="Sciatica, Sciatica pain, Sciatica treatment, sciatica pain treatment, Sciatica symptoms"
-        canonical="https://www.kanishkhomeopathy.com/news/sciatica-daily-habits"
+        canonical="https://kanishkhomeopathy.com/news/sciatica-daily-habits"
       />
 
       <section className="blog-details spad">

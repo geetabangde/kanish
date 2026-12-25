@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -18,19 +17,19 @@ export function PrematureEjaculationPage() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kanishkhomeopathy.com/"
+        "item": "https://kanishkhomeopathy.com/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Treatments",
-        "item": "https://www.kanishkhomeopathy.com/treatment/"
+        "item": "https://kanishkhomeopathy.com/treatment/"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Premature Ejaculation Treatment",
-        "item": "https://www.kanishkhomeopathy.com/treatment/premature-ejaculation-treatment-homeopathy/"
+        "item": "https://kanishkhomeopathy.com/treatment/premature-ejaculation-treatment-homeopathy/"
       }
     ]
   };
@@ -123,7 +122,7 @@ export function PrematureEjaculationPage() {
         title="Premature Ejaculation Treatment in Greater Noida | Homeopathy Doctor"
         description="Confidential homeopathic care for premature ejaculation in Greater Noida West. Overcome early climax and performance anxiety naturally with Dr. Kapil Singh."
         keywords="Premature Ejaculation Treatment, PE Homeopathy Greater Noida, Early Ejaculation Cure, Stop Early Climax Naturally, Male Sexual Health Doctor Greater Noida"
-        canonical="https://www.kanishkhomeopathy.com/treatment/premature-ejaculation-treatment-homeopathy/"
+        canonical="https://kanishkhomeopathy.com/treatment/premature-ejaculation-treatment-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

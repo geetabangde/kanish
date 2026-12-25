@@ -11,7 +11,7 @@ export const Asthma_Blog = () => {
         title="Asthma Causes, Symptoms & Homeopathic Treatment"
         description="Learn about asthma, its triggers, symptoms, and long-term homeopathic management. Expert respiratory care by Dr. Kapil Singh at Kanishk Homeopathy."
         keywords="Asthma Treatment, Asthma Homeopathy, Chronic Asthma Care, Breathing Problems, Allergic Asthma, Natural Asthma Treatment"
-        canonical="https://www.kanishkhomeopathy.com/news/asthma"
+        canonical="https://kanishkhomeopathy.com/news/asthma"
       />
 
       <section class="blog-details spad">

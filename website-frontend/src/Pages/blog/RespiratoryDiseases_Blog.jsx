@@ -11,7 +11,7 @@ export const RespiratoryDiseases_Blog = () => {
         title="Homeopathy for Respiratory Diseases: Asthma, Sinusitis, Rhinitis & Adenoids"
         description="Comprehensive guide on managing respiratory diseases like Asthma, Sinusitis, Allergic Rhinitis, and Adenoids with natural homeopathic treatment."
         keywords="Respiratory Diseases Treatment, Asthma Homeopathy, Sinusitis Relief, Allergic Rhinitis Cure, Adenoids Homeopathy"
-        canonical="https://www.kanishkhomeopathy.com/blog/respiratory-diseases-homeopathy/"
+        canonical="https://kanishkhomeopathy.com/blog/respiratory-diseases-homeopathy/"
       />
 
       <section className="blog-details spad">

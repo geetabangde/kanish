@@ -11,7 +11,7 @@ export const SkinDisease_Blog = () => {
         title="Role of Homeopathy in Managing Skin Diseases"
         description="Understand common skin diseases, their causes, symptoms, and how homeopathy helps in long-term skin management. Expert skin care by Dr. Kapil Singh at Kanishk Homeopathy."
         keywords="Skin Disease Homeopathy, Skin Problems Treatment, Eczema Homeopathy, Psoriasis Homeopathy, Acne Treatment, Natural Skin Care"
-        canonical="https://www.kanishkhomeopathy.com/news/skin-diseases"
+        canonical="https://kanishkhomeopathy.com/news/skin-diseases"
       />
 
       <section class="blog-details spad">

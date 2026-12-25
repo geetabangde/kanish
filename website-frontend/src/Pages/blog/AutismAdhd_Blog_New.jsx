@@ -10,7 +10,7 @@ export const AutismAdhd_Blog_New = () => {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Autism & ADHD in Children: Gentle, Supportive & Natural Homeopathic Care",
-      "image": [`https://www.kanishkhomeopathy.com${bloghero}`],
+      "image": [`https://kanishkhomeopathy.com${bloghero}`],
       "datePublished": "2026-10-15T08:00:00+05:30",
       "dateModified": "2026-10-15T08:00:00+05:30",
       "author": {
@@ -23,7 +23,7 @@ export const AutismAdhd_Blog_New = () => {
         "name": "Kanishk Homeopathy",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.kanishkhomeopathy.com/favicon.png"
+          "url": "https://kanishkhomeopathy.com/favicon.png"
         }
       },
       "description": "Discover how constitutional homeopathy provides gentle, non-stimulant support for children with Autism Spectrum Disorder (ASD) and ADHD—improving focus, sensory processing, communication, and emotional calm."

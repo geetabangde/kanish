@@ -10,7 +10,7 @@ export const SciaticaPiriformis_Blog = () => {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Sciatica vs Piriformis Syndrome: Key Differences & Natural Homeopathic Relief",
-      "image": [`https://www.kanishkhomeopathy.com${bloghero}`],
+      "image": [`https://kanishkhomeopathy.com${bloghero}`],
       "datePublished": "2026-09-08T08:00:00+05:30",
       "dateModified": "2026-09-08T08:00:00+05:30",
       "author": {
@@ -23,7 +23,7 @@ export const SciaticaPiriformis_Blog = () => {
         "name": "Kanishk Homeopathy",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.kanishkhomeopathy.com/favicon.png"
+          "url": "https://kanishkhomeopathy.com/favicon.png"
         }
       },
       "description": "Understand the crucial differences between Sciatica and Piriformis Syndrome, their symptoms, causes, and gentle, non-surgical homeopathic relief."
@@ -36,7 +36,7 @@ export const SciaticaPiriformis_Blog = () => {
         title="Sciatica vs Piriformis Syndrome: Key Differences & Homeopathic Relief | Kanishk Homeopathy"
         description="Confused between Sciatica and Piriformis Syndrome? Discover the difference in nerve compression vs muscle spasms, diagnosis, and long-term homeopathic pain relief."
         keywords="sciatica vs piriformis syndrome, piriformis syndrome homeopathy, sciatica pain relief, sciatic nerve inflammation, natural sciatica treatment"
-        canonical="https://www.kanishkhomeopathy.com/news/sciatica-vs-piriformis-syndrome"
+        canonical="https://kanishkhomeopathy.com/news/sciatica-vs-piriformis-syndrome"
         jsonLd={articleSchema}
       />
 

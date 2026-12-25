@@ -17,7 +17,7 @@ export const Intestinal_Obstruction_Blog = () => {
         title="Intestinal Obstruction: Symptoms & Natural Management | Kanishk Homeopathy Blog"
         description="Learn about intestinal obstruction, its symptoms, causes, and effective natural homeopathic management options including diet and lifestyle adjustments for better digestive health."
         keywords="Intestinal Obstruction, Digestive Health, Abdominal Pain, Bloating, Constipation, Homeopathic Treatment, Natural Gut Health, Holistic Health Tips"
-        canonical="https://www.kanishkhomeopathy.com/blog/intestinal-obstruction"
+        canonical="https://kanishkhomeopathy.com/blog/intestinal-obstruction"
       />
 
       <section class="blog-details spad">

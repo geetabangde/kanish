@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -14,9 +13,9 @@ export function ThyroidDisorderPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
-      { "@type": "ListItem", "position": 3, "name": "Thyroid Disorders Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/thyroid-disorder-homeopathy/" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Thyroid Disorders Treatment", "item": "https://kanishkhomeopathy.com/treatment/thyroid-disorder-homeopathy/" }
     ]
   };
 
@@ -61,7 +60,7 @@ export function ThyroidDisorderPage() {
         title="Thyroid Treatment Naturally Without Surgery Greater Noida"
         description="Get effective homeopathic treatment for Hypothyroidism and Hyperthyroidism in Greater Noida. Natural thyroid treatment without surgery or lifelong pills."
         keywords="Thyroid treatment naturally without surgery Greater Noida, Hypothyroidism homeopathy, Hyperthyroidism cure, Natural thyroid medicine, Thyroid doctor near me"
-        canonical="https://www.kanishkhomeopathy.com/treatment/thyroid-disorder-homeopathy/"
+        canonical="https://kanishkhomeopathy.com/treatment/thyroid-disorder-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

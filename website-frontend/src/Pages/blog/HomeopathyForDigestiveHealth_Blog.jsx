@@ -13,19 +13,19 @@ export const HomeopathyForDigestiveHealth_Blog = () => {
                 "@type": "ListItem",
                 "position": 1,
                 "name": "Home",
-                "item": "https://www.kanishkhomeopathy.com/"
+                "item": "https://kanishkhomeopathy.com/"
             },
             {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "Health Blog",
-                "item": "https://www.kanishkhomeopathy.com/news"
+                "item": "https://kanishkhomeopathy.com/news"
             },
             {
                 "@type": "ListItem",
                 "position": 3,
                 "name": "Homeopathy for Digestive Health",
-                "item": "https://www.kanishkhomeopathy.com/blog/homeopathy-for-digestive-health/"
+                "item": "https://kanishkhomeopathy.com/blog/homeopathy-for-digestive-health/"
             }
         ]
     }
@@ -36,7 +36,7 @@ export const HomeopathyForDigestiveHealth_Blog = () => {
                 title="Homeopathy for Digestive Health | IBS, Constipation, Acidity, Piles & Liver Care"
                 description="Explore homeopathy for digestive health with expert guidance on IBS, constipation, acidity, piles, and liver disorders. Learn natural digestive support and holistic gut care."
                 keywords="Homeopathy digestive health, IBS, constipation, acidity, piles, liver disorders, natural digestion, digestive wellness"
-                canonical="https://www.kanishkhomeopathy.com/blog/homeopathy-for-digestive-health/"
+                canonical="https://kanishkhomeopathy.com/blog/homeopathy-for-digestive-health/"
                 jsonLd={breadcrumb}
             />
 

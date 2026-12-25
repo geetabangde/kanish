@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -14,9 +13,9 @@ export function MigraineHeadachePage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
-      { "@type": "ListItem", "position": 3, "name": "Migraine & Chronic Headache", "item": "https://www.kanishkhomeopathy.com/treatment/migraine-headache-homeopathy/" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Migraine & Chronic Headache", "item": "https://kanishkhomeopathy.com/treatment/migraine-headache-homeopathy/" }
     ]
   };
 
@@ -61,7 +60,7 @@ export function MigraineHeadachePage() {
         title="Permanent Migraine Relief with Homeopathy | Specialist Greater Noida"
         description="Looking for a migraine specialist in Greater Noida? Get permanent migraine and chronic headache relief with natural, side-effect-free homeopathic treatment."
         keywords="Migraine specialist Greater Noida, Permanent migraine relief with homeopathy, Chronic headache treatment, Natural cure for migraine, Gastric headache homeopathy"
-        canonical="https://www.kanishkhomeopathy.com/treatment/migraine-headache-homeopathy/"
+        canonical="https://kanishkhomeopathy.com/treatment/migraine-headache-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

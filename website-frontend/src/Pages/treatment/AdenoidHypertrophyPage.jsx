@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -15,9 +14,9 @@ export function AdenoidHypertrophyPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
-      { "@type": "ListItem", "position": 3, "name": "Adenoid Hypertrophy Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/adenoid-hypertrophy-children-homeopathy/" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Adenoid Hypertrophy Treatment", "item": "https://kanishkhomeopathy.com/treatment/adenoid-hypertrophy-children-homeopathy/" }
     ]
   };
 

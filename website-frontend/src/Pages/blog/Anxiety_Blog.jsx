@@ -50,7 +50,7 @@ export const Anxiety_Blog = () => {
         title="Homeopathy for Anxiety: Managing Stress Naturally"
         description="Learn how homeopathy can help manage anxiety, stress, and mental fatigue naturally. Discover gentle remedies for emotional well-being and mental clarity."
         keywords="Homeopathy for Anxiety, Natural Stress Relief, Mental Fatigue Treatment, Emotional Wellness, Panic Attack Relief, Holistic Mental Health"
-        canonical="https://www.kanishkhomeopathy.com/news/homeopathy-for-anxiety-stress-relief"
+        canonical="https://kanishkhomeopathy.com/news/homeopathy-for-anxiety-stress-relief"
         jsonLd={anxietyHowTo}
       />
 

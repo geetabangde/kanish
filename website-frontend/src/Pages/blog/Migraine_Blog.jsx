@@ -11,7 +11,7 @@ export const Migraine_Blog = () => {
                 title="Migraine: Causes, Symptoms & Homeopathic Treatment | Kanishk Homeopathy"
                 description="Learn about migraine headaches, their causes, triggers, and how homeopathy provides natural long-term relief without side effects. Expert care by Dr. Kapil Singh."
                 keywords="Migraine Treatment, Homeopathy for Migraine, Migraine Headache Relief, Natural Migraine Cure, Chronic Headache Homeopathy, Migraine Causes Symptoms"
-                canonical="https://www.kanishkhomeopathy.com/news/migraine-homeopathic-treatment"
+                canonical="https://kanishkhomeopathy.com/news/migraine-homeopathic-treatment"
             />
 
             <section className="blog-details spad">

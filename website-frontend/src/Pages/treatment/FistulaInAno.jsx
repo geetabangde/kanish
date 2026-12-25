@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from 'react-router-dom';
 import SEO from '../../Component/SEO.jsx'
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -31,9 +30,9 @@ export function FistulaInAno() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
-      { "@type": "ListItem", "position": 3, "name": "Fistula in Ano Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/fistula-in-ano" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Fistula in Ano Treatment", "item": "https://kanishkhomeopathy.com/treatment/fistula-in-ano" }
     ]
   };
 
@@ -43,7 +42,7 @@ export function FistulaInAno() {
         title="Fistula in Ano Causes, Symptoms & Natural Treatment | Kanishk Homeopathy"
         description="Non-surgical homeopathic treatment for Fistula in Ano in Greater Noida West. Gentle, long-term healing and recurrence prevention with Dr. Kapil Singh."
         keywords="Fistula in Ano Treatment, Anal Fistula Homeopathy, Fistula Symptoms Causes, Chronic Anal Fistula Treatment, Natural Fistula Care, Non-Surgical Fistula Treatment"
-        canonical="https://www.kanishkhomeopathy.com/treatment/fistula-in-ano"
+        canonical="https://kanishkhomeopathy.com/treatment/fistula-in-ano"
         jsonLd={breadcrumb}
       />
 

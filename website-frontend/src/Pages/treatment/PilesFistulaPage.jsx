@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -15,9 +14,9 @@ export function PilesFistulaPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
-      { "@type": "ListItem", "position": 3, "name": "Piles & Fistula Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/piles-fistula-homeopathy/" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Piles & Fistula Treatment", "item": "https://kanishkhomeopathy.com/treatment/piles-fistula-homeopathy/" }
     ]
   };
 
@@ -93,7 +92,7 @@ export function PilesFistulaPage() {
         title="Non-Surgical Piles & Fistula Treatment | Greater Noida West"
         description="Permanent non-surgical cure for Piles, Hemorrhoids, Anal Fissures, and Fistula-in-Ano with advanced homeopathy. Safe, painless recovery by Dr. Kapil Singh."
         keywords="piles and fistula homeopathy, non surgical fistula treatment, piles treatment greater noida, fistula in ano cure, bleeding hemorrhoids homeopathy"
-        canonical="https://www.kanishkhomeopathy.com/treatment/piles-fistula-homeopathy/"
+        canonical="https://kanishkhomeopathy.com/treatment/piles-fistula-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
       <TreatmentStickyBar treatmentName="Piles & Fistula Treatment" />

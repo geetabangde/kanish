@@ -12,7 +12,7 @@ export const FistulaInAno_Blog = () => {
         title="Homeopathy for Fistula-in-Ano: Symptoms & Natural Treatment | Kanishk Homeopathy Blog"
         description="Understand fistula-in-ano, its causes, symptoms, and how homeopathy offers safe, natural, and long-term relief without surgery."
         keywords="Fistula-in-Ano Homeopathy, Anal Fistula Treatment, Homeopathic Treatment for Fistula, Natural Fistula Care, Chronic Anal Infection"
-        canonical="https://www.kanishkhomeopathy.com/blog/fistula-in-ano"
+        canonical="https://kanishkhomeopathy.com/blog/fistula-in-ano"
       />
 
       <section className="blog-details spad">

@@ -50,7 +50,7 @@ export const KidneyStones_Blog = () => {
         title="Natural Ways to Dissolve Kidney Stones without Surgery"
         description="Discover effective natural ways to dissolve kidney stones without surgery. Learn about hydration, diet, and homeopathic management for long-term relief."
         keywords="Kidney Stones Treatment, Dissolve Kidney Stones Naturally, Kidney Stone Symptoms, Homeopathy for Kidney Stones, Renal Calculi, Non-Surgical Kidney Stone Removal"
-        canonical="https://www.kanishkhomeopathy.com/news/natural-ways-to-dissolve-kidney-stones"
+        canonical="https://kanishkhomeopathy.com/news/natural-ways-to-dissolve-kidney-stones"
         jsonLd={kidneyHowTo}
       />
 

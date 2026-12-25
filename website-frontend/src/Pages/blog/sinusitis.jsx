@@ -12,7 +12,7 @@ export const Sinusitis_Blog = () => {
         title="Sinusitis: Symptoms, Causes & Natural Homeopathic Management | Kanishk Homeopathy Blog"
         description="Learn about sinusitis, its symptoms, causes, and effective homeopathic management options. Discover natural ways to relieve sinus congestion, facial pain, and prevent recurrent infections."
         keywords="Sinusitis, Nasal Congestion, Homeopathic Treatment Sinusitis, Allergic Rhinitis, Allergic Bronchitis, Sinus Pain Relief, Holistic Health, Natural Remedies"
-        canonical="https://www.kanishkhomeopathy.com/blog/sinusitis"
+        canonical="https://kanishkhomeopathy.com/blog/sinusitis"
       />
 
       <section className="blog-details spad">

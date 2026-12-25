@@ -11,7 +11,7 @@ export const Leucorrhoea_Blog_New = () => {
         title="Leucorrhoea Causes, Symptoms & Homeopathic Treatment"
         description="Understand Leucorrhoea, its causes, symptoms, and natural homeopathic management. Expert guidance by Dr. Kapil Singh at Kanishk Homeopathy for women's health."
         keywords="Leucorrhoea Treatment, Leucorrhoea Homeopathy, White Discharge Treatment, Natural Women's Health Care"
-        canonical="https://www.kanishkhomeopathy.com/news/leucorrhoea-treatment"
+        canonical="https://kanishkhomeopathy.com/news/leucorrhoea-treatment"
       />
 
       <section className="blog-details spad">

@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -18,19 +17,19 @@ export function ErectileDysfunctionPage() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kanishkhomeopathy.com/"
+        "item": "https://kanishkhomeopathy.com/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Treatments",
-        "item": "https://www.kanishkhomeopathy.com/treatment/"
+        "item": "https://kanishkhomeopathy.com/treatment/"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Erectile Dysfunction Treatment",
-        "item": "https://www.kanishkhomeopathy.com/treatment/erectile-dysfunction-treatment-homeopathy/"
+        "item": "https://kanishkhomeopathy.com/treatment/erectile-dysfunction-treatment-homeopathy/"
       }
     ]
   };
@@ -123,7 +122,7 @@ export function ErectileDysfunctionPage() {
         title="Erectile Dysfunction Treatment in Greater Noida | Homeopathy Doctor"
         description="Confidential and natural homeopathic treatment for Erectile Dysfunction in Greater Noida West. Safe, non-invasive recovery with Dr. Kapil Singh. Book today."
         keywords="Erectile Dysfunction Treatment, ED Homeopathy Greater Noida, Impotence Cure, Natural Treatment for ED, Performance Anxiety Homeopathy, Men Health Doctor Greater Noida"
-        canonical="https://www.kanishkhomeopathy.com/treatment/erectile-dysfunction-treatment-homeopathy/"
+        canonical="https://kanishkhomeopathy.com/treatment/erectile-dysfunction-treatment-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

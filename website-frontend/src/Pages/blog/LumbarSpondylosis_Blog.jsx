@@ -12,7 +12,7 @@ export const LumbarSpondylosis_Blog = () => {
         title="Lumbar Spondylosis: Causes, Symptoms & Homeopathic Treatment | Kanishk Homeopathy Blog"
         description="Lumbar Spondylosis explained in detail – causes, symptoms, risk factors, and effective homeopathic treatment for long-term relief."
         keywords="Lumbar Spondylosis, Lower Back Pain, Degenerative Spine Disease, Lumbar Spine Problems, Homeopathic Treatment for Lumbar Spondylosis"
-        canonical="https://www.kanishkhomeopathy.com/blog/lumbar-spondylosis"
+        canonical="https://kanishkhomeopathy.com/blog/lumbar-spondylosis"
       />
 
       <section className="blog-details spad">

@@ -11,7 +11,7 @@ export const SciaticaHomeopathyBenefits_Blog = () => {
         title="5 Benefits of Homeopathy for Sciatica Pain | Kanishk Homeopathy"
         description="Discover the top 5 benefits of homeopathy for sciatica pain. Learn how natural, individualized treatments can provide long-lasting relief from nerve pain."
         keywords="Sciatica Homeopathy Benefits, Sciatica Pain Relief, Homeopathic Treatment for Sciatica, Nerve Pain Homeopathy, Sciatica Cure"
-        canonical="https://www.kanishkhomeopathy.com/news/sciatica-homeopathy-benefits"
+        canonical="https://kanishkhomeopathy.com/news/sciatica-homeopathy-benefits"
       />
 
       <section className="blog-details spad">

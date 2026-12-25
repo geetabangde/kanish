@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -14,9 +13,9 @@ export function HairFallTreatmentPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kanishkhomeopathy.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://www.kanishkhomeopathy.com/treatment/" },
-      { "@type": "ListItem", "position": 3, "name": "Hair Fall & Alopecia Treatment", "item": "https://www.kanishkhomeopathy.com/treatment/hair-fall-treatment-homeopathy/" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kanishkhomeopathy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatments", "item": "https://kanishkhomeopathy.com/treatment/" },
+      { "@type": "ListItem", "position": 3, "name": "Hair Fall & Alopecia Treatment", "item": "https://kanishkhomeopathy.com/treatment/hair-fall-treatment-homeopathy/" }
     ]
   };
 
@@ -61,7 +60,7 @@ export function HairFallTreatmentPage() {
         title="Hair Fall Homeopathic Treatment Greater Noida | Alopecia Cure"
         description="Stop hair loss and promote natural regrowth with expert hair fall homeopathic treatment in Greater Noida. Best care for Alopecia, thinning hair, and dandruff."
         keywords="Hair fall homeopathic treatment Greater Noida, Alopecia treatment, Homeopathy for hair loss, Natural hair regrowth, Baldness treatment"
-        canonical="https://www.kanishkhomeopathy.com/treatment/hair-fall-treatment-homeopathy/"
+        canonical="https://kanishkhomeopathy.com/treatment/hair-fall-treatment-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
 

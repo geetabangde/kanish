@@ -1,6 +1,5 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -19,19 +18,19 @@ export function VitiligoTreatmentPage() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.kanishkhomeopathy.com/"
+        "item": "https://kanishkhomeopathy.com/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Treatments",
-        "item": "https://www.kanishkhomeopathy.com/treatment/"
+        "item": "https://kanishkhomeopathy.com/treatment/"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Vitiligo & Leucoderma Treatment",
-        "item": "https://www.kanishkhomeopathy.com/treatment/vitiligo-leucoderma-homeopathy/"
+        "item": "https://kanishkhomeopathy.com/treatment/vitiligo-leucoderma-homeopathy/"
       }
     ]
   };
@@ -124,7 +123,7 @@ export function VitiligoTreatmentPage() {
         title="Vitiligo & Leucoderma Treatment in Greater Noida West | Kanishk Homeopathy"
         description="Safe, natural vitiligo & leucoderma treatment in Greater Noida West. Halt patch spread and stimulate natural repigmentation with Dr. Kapil Singh. Consult today."
         keywords="Vitiligo treatment homeopathy, Leucoderma treatment Greater Noida West, safed daag homeopathy doctor, white patches natural cure, best homeopathy clinic for vitiligo"
-        canonical="https://www.kanishkhomeopathy.com/treatment/vitiligo-leucoderma-homeopathy/"
+        canonical="https://kanishkhomeopathy.com/treatment/vitiligo-leucoderma-homeopathy/"
         jsonLd={[faqSchema, breadcrumb]}
       />
       <TreatmentStickyBar treatmentName="Vitiligo & Leucoderma Treatment" />

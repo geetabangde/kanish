@@ -11,7 +11,7 @@ export const Gastritis_Blog_New = () => {
         title="Gastritis Causes, Symptoms & Homeopathic Relief"
         description="Discover effective homeopathic treatments for gastritis, acidity, and stomach inflammation. Natural healing with Dr. Kapil Singh."
         keywords="Gastritis Treatment, Acidity Homeopathy, Stomach Pain Relief, Natural Digestion Care"
-        canonical="https://www.kanishkhomeopathy.com/news/gastritis-treatment"
+        canonical="https://kanishkhomeopathy.com/news/gastritis-treatment"
       />
 
       <section className="blog-details spad">

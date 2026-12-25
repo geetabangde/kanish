@@ -89,7 +89,7 @@ export const About = () => {
     title="About Kanishk Homeopathy | Trusted Homeopathy Clinic Since 2005"
     description="Kanishk Homeopathy has been providing gentle, effective and holistic homeopathic care since 2005. Learn about our mission, doctors and healing approach."
     keywords="Kanishk Homeopathy, Homeopathic Doctor Noida, Best Homeopathy Clinic, Natural Treatment , Homeopathy"
-    canonical="https://www.kanishkhomeopathy.com/about"
+    canonical="https://kanishkhomeopathy.com/about"
     jsonLd={[
       {
         "@context": "https://schema.org",

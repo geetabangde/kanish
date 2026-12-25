@@ -10,7 +10,7 @@ export const Vitiligo_Blog_New = () => {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Vitiligo & Leucoderma: Causes, Repigmentation & Natural Homeopathic Care",
-      "image": [`https://www.kanishkhomeopathy.com${bloghero}`],
+      "image": [`https://kanishkhomeopathy.com${bloghero}`],
       "datePublished": "2026-10-02T08:00:00+05:30",
       "dateModified": "2026-10-02T08:00:00+05:30",
       "author": {
@@ -23,7 +23,7 @@ export const Vitiligo_Blog_New = () => {
         "name": "Kanishk Homeopathy",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.kanishkhomeopathy.com/favicon.png"
+          "url": "https://kanishkhomeopathy.com/favicon.png"
         }
       },
       "description": "Understand vitiligo (leucoderma), its autoimmune triggers, why melanocytes stop producing pigment, and how constitutional homeopathy safely stimulates natural repigmentation."

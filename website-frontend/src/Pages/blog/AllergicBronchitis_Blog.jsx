@@ -10,7 +10,7 @@ export const AllergicBronchitis_Blog = () => {
         title="Allergic Bronchitis Causes, Symptoms & Homeopathic Treatment"
         description="Understand allergic bronchitis, its causes, symptoms, and natural homeopathic management. Expert guidance by Dr. Kapil Singh at Kanishk Homeopathy for long-term respiratory relief."
         keywords="Allergic Bronchitis Treatment, Allergic Bronchitis Homeopathy, Chronic Cough Allergy, Bronchial Inflammation, Respiratory Allergy Treatment, Natural Bronchitis Care"
-        canonical="https://www.kanishkhomeopathy.com/news/allergic-bronchitis"
+        canonical="https://kanishkhomeopathy.com/news/allergic-bronchitis"
       />
 
       <section class="blog-details spad">

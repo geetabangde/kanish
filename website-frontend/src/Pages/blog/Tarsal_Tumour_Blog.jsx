@@ -11,7 +11,7 @@ export const Tarsal_Tumour_Blog = () => {
         title="Tarsal Tumour: Causes, Symptoms & Homeopathic Treatment"
         description="Learn about Tarsal Tumours, their causes, symptoms, and natural homeopathic management. Expert guidance by Dr. Kapil Singh at Kanishk Homeopathy for long-term eye and eyelid health."
         keywords="Tarsal Tumour, Eyelid Growth, Eye Tumour Homeopathy, Eyelid Lumps, Homeopathic Eye Care, Natural Eyelid Treatment, Holistic Eye Health"
-        canonical="https://www.kanishkhomeopathy.com/news/tarsal-tumour"
+        canonical="https://kanishkhomeopathy.com/news/tarsal-tumour"
       />
 
       <section className="blog-details spad">

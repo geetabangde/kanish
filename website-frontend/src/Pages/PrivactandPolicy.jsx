@@ -14,7 +14,7 @@ const PrivacyPolicy = () => {
         title="Privacy Policy | Kanishk Homeopathy"
         description="Read the privacy policy of Kanishk Homeopathy to understand how we collect, use, store and protect your personal and medical information."
         keywords="Kanishk Homeopathy Privacy Policy, Privacy Policy Homeopathy Clinic, Medical Website Privacy Policy, Patient Data Protection, Healthcare Privacy Policy, Personal Information Protection, Clinic Website Privacy"
-        canonical="https://www.kanishkhomeopathy.com/privacy-policy"
+        canonical="https://kanishkhomeopathy.com/privacy-policy"
       />
 
       <div style={{ backgroundColor: '#fff' }} className='privacy-policy'>

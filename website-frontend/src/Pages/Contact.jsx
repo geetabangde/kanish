@@ -74,7 +74,7 @@ export const Contact = () => {
         title="Contact Kanishk Homeopathy | Homeopathy Clinic in Greater Noida West"
         description="Contact Kanishk Homeopathy in Gaur City 2, Greater Noida West. Call, email, or WhatsApp us to get expert homeopathic consultation today."
         keywords="Kanishk Homeopathy, Contact Kanishk Homeopathy, Homeopathy Clinic Greater Noida West, Homeopathic Doctor in Noida Extension, Best Homeopathy Clinic Gaur City 2, Natural Homeopathy Treatment, Homeopathic Consultation Noida, Homeopathy"
-        canonical="https://www.kanishkhomeopathy.com/contact"
+        canonical="https://kanishkhomeopathy.com/contact"
       />
 
       {/* Contact Section Begin */}

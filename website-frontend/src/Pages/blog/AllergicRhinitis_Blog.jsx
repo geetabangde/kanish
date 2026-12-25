@@ -51,7 +51,7 @@ export const AllergicRhinitis_Blog = () => {
         title="Allergic Rhinitis: Causes, Symptoms & Natural Relief | Kanishk Homeopathy Blog"
         description="Allergic Rhinitis explained in detail – causes, symptoms, triggers, and effective natural homeopathic relief. Expert insights by Dr. Kapil Singh."
         keywords="Allergic Rhinitis, Hay Fever, Nasal Allergy Symptoms, Allergic Rhinitis Causes, Homeopathic Treatment for Allergic Rhinitis, Natural Allergy Relief"
-        canonical="https://www.kanishkhomeopathy.com/blog/allergic-rhinitis"
+        canonical="https://kanishkhomeopathy.com/blog/allergic-rhinitis"
         jsonLd={rhinitisHowTo}
       />
 

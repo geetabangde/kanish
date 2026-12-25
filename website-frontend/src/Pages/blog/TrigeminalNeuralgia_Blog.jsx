@@ -12,7 +12,7 @@ export const TrigeminalNeuralgia_Blog = () => {
         title="Trigeminal Neuralgia: Causes, Symptoms & Homeopathic Treatment | Kanishk Homeopathy Blog"
         description="Trigeminal Neuralgia explained in detail – causes, symptoms, triggers, and effective homeopathic treatment for nerve pain relief."
         keywords="Trigeminal Neuralgia, Facial Nerve Pain, Trigeminal Nerve Disorder, Electric Shock Facial Pain, Homeopathic Treatment for Trigeminal Neuralgia"
-        canonical="https://www.kanishkhomeopathy.com/blog/trigeminal-neuralgia"
+        canonical="https://kanishkhomeopathy.com/blog/trigeminal-neuralgia"
       />
 
       <section className="blog-details spad">

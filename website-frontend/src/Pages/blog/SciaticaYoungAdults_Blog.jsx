@@ -11,7 +11,7 @@ export const SciaticaYoungAdults_Blog = () => {
         title="Sciatica in Young Adults: Causes, Symptoms & Prevention"
         description="Learn why sciatica is increasing in young adults, common causes, early symptoms, and how to prevent chronic nerve pain with natural and homeopathic care."
         keywords="sciatica , Sciatica in Young Adults,Sciatica, Sciatica pain, Sciatica treatment, sciatica pain treatment, Sciatica symptoms, Sciatic Nerve Pain, Lower Back Pain Youth, Sciatica Prevention, Homeopathy for Sciatica, Natural Sciatica Treatment"
-        canonical="https://www.kanishkhomeopathy.com/news/sciatica-young-adults"
+        canonical="https://kanishkhomeopathy.com/news/sciatica-young-adults"
       />
 
       <section className="blog-details spad">

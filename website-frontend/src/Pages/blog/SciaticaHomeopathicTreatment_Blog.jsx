@@ -10,7 +10,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Sciatica: Causes, Symptoms & Homeopathic Treatment",
-      "image": [`https://www.kanishkhomeopathy.com${bloghero}`],
+      "image": [`https://kanishkhomeopathy.com${bloghero}`],
       "datePublished": "2026-07-22T08:00:00+05:30",
       "dateModified": "2026-07-22T08:00:00+05:30",
       "author": {
@@ -23,7 +23,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
         "name": "Kanishk Homeopathy",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.kanishkhomeopathy.com/favicon.png"
+          "url": "https://kanishkhomeopathy.com/favicon.png"
         }
       },
       "description": "A detailed guide to sciatica, its causes, symptoms, homeopathic treatment options, and practical recovery tips."
@@ -36,7 +36,7 @@ export const SciaticaHomeopathicTreatment_Blog = () => {
         title="Sciatica: Causes, Symptoms & Homeopathic Treatment | Kanishk Homeopathy"
         description="Learn what causes sciatica, the most common symptoms, and how homeopathy may help with lasting nerve pain relief and mobility support."
         keywords="sciatica blog, sciatica causes, sciatica symptoms, homeopathy for sciatica, sciatic nerve pain"
-        canonical="https://www.kanishkhomeopathy.com/news/sciatica-homeopathic-treatment"
+        canonical="https://kanishkhomeopathy.com/news/sciatica-homeopathic-treatment"
         jsonLd={articleSchema}
       />
 
