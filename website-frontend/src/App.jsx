@@ -80,6 +80,7 @@ const SlipDisc_Blog = lazy(() => import("./Pages/blog/SlipDisc_Blog.jsx").then(m
 const WinterBlues_Blog = lazy(() => import("./Pages/blog/WinterBlues_Blog.jsx").then(m => ({ default: m.WinterBlues_Blog })));
 const WeightManagement_Blog = lazy(() => import("./Pages/blog/WeightManagement_Blog.jsx").then(m => ({ default: m.WeightManagement_Blog })));
 const Thyroid_Blog = lazy(() => import("./Pages/blog/Thyroid_Blog.jsx").then(m => ({ default: m.Thyroid_Blog })));
+const AdenoidEnlargementChildren_Blog = lazy(() => import("./Pages/blog/AdenoidEnlargementChildren_Blog.jsx").then(m => ({ default: m.AdenoidEnlargementChildren_Blog })));
 
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
@@ -209,6 +210,7 @@ function App() {
               <Route path="/news/winter-blues-depression-homeopathy" element={<WinterBlues_Blog />} />
               <Route path="/news/weight-management-homeopathy" element={<WeightManagement_Blog />} />
               <Route path="/news/thyroid-disorders-homeopathy" element={<Thyroid_Blog />} />
+              <Route path="/news/adenoid-enlargement-children-homeopathy" element={<AdenoidEnlargementChildren_Blog />} />
 
               {/* Treatment Pages */}
               <Route path="/treatment" element={<Treatments />} />

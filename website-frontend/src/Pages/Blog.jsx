@@ -46,6 +46,14 @@ import imgWeightManagement from "../assets/img/blog/diabetes_management.webp";
 
 const BLOGS = [
   {
+    id: 52,
+    title: "Enlarged Adenoids in Children: Symptoms, When to See an ENT Doctor and Homeopathic Support",
+    image: "/images/adenoid_hypertrophy.webp",
+    slug: "/news/adenoid-enlargement-children-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Dec 25, 2026",
+  },
+  {
     id: 51,
     title: "Thyroid Disorders: Hypothyroidism & Hyperthyroidism Symptoms, Tests and Homeopathic Support",
     image: imgHomeopathySep27,
