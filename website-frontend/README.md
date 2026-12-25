@@ -9,7 +9,8 @@ Stack: React 19, Vite 6, React Router 7, Bootstrap 5 (with some CoreUI and react
 ```
 npm install
 npm run dev        # dev server with hot reload
-npm run lint       # ESLint (it still reports some older problems)
+npm run lint       # ESLint
+npm run check:site # routes, sitemap, internal links and schema URLs (no browser needed)
 npm run build      # production build into dist/
 npm run preview    # serve the built dist/ locally
 ```
@@ -26,6 +27,7 @@ Environment: copy `.env.example` to `.env`. `VITE_API_URL` is the only key and n
 | `src/Pages/Blog.jsx` | The blog list page. The list of posts is written by hand in this file. |
 | `src/Pages/Treatments.jsx` | The `/treatment` page that lists every treatment (reads the header menu data). |
 | `src/Component/` | Shared pieces: Header, Footer, `SEO.jsx`, `FAQWithSearch.jsx`, the home page sections, forms. |
+| `src/config/site.js` | The phone number, the clinic addresses and the site URL. Import them from here instead of typing them again. |
 | `src/utils/analytics.js` | Google Analytics helper events (call and WhatsApp clicks). |
 | `src/assets/` | Images and videos that are bundled by Vite. |
 | `public/` | Files served as they are: `sitemap.xml`, `image-sitemap.xml`, `video-sitemap.xml`, `robots.txt`, `.htaccess`, `_redirects`, favicons, `images/`. |
@@ -34,7 +36,8 @@ Environment: copy `.env.example` to `.env`. `VITE_API_URL` is the only key and n
 ## SEO data: where it lives
 
 - Page title, description, canonical tag and page JSON-LD are set in the browser by `src/Component/SEO.jsx`. A crawler that does not run JavaScript sees only the default head from `index.html`.
-- Clinic addresses appear in `src/Pages/Contact.jsx` (`CLINIC_LOCATIONS`), `src/Component/Footer.jsx` and the schema in `index.html`. Keep them the same.
+- Clinic addresses and the phone number live in `src/config/site.js`. `index.html` has its own copy in the static schema because it cannot import the config; keep it the same by hand.
+- Write URLs as `https://kanishkhomeopathy.com/...` (no `www`). `npm run check:site` fails if a `www` URL or the raw phone number is written in `src`.
 - `public/sitemap.xml` is edited by hand. Add every new public page to it.
 
 ## Add a blog post
@@ -54,7 +57,8 @@ Environment: copy `.env.example` to `.env`. `VITE_API_URL` is the only key and n
 
 ## Before you merge
 
-- `npm run lint` shows no new errors.
+- `npm run lint` shows no errors.
+- `npm run check:site` shows no errors.
 - `npm run build` finishes without errors.
 - Every changed page looks right at phone width and at desktop width.
 - Title, meta description, canonical tag and structured data are right on every changed page.
@@ -72,8 +76,9 @@ The deploy steps are not written down anywhere yet. What the repo shows:
 
 Likely steps, to be checked with whoever deploys: run `npm run build`, upload the contents of `dist/` (including `.htaccess`) to the web root, then open the live site and check the pages that changed. Fill in the hosting provider, who has access and how to roll back once they are confirmed.
 
-## Helper scripts (project root)
+## Helper scripts (`scripts/`)
 
-- `compress_blog_images.mjs`: resizes the `.webp` files in `src/assets/img/blog` to 800 px wide at quality 75 and writes the copies to `src/assets/img/blog_compressed`. The originals are not changed. Run it with `node compress_blog_images.mjs`.
-- `find_all_missing_webp.mjs`: lists the `.jpg`, `.jpeg` and `.png` files under `public/` that have no `.webp` copy. Run it with `node find_all_missing_webp.mjs`.
+- `check-site.mjs` (`npm run check:site`): checks that every page in `App.jsx` is in `public/sitemap.xml` and the other way round, that internal links and schema URLs point at real routes, and that no `www` URL or raw phone number is written in `src`. It prints warnings (canonical differs from the route, page file not used, blog not listed) without failing.
+- `compress_blog_images.mjs` (`npm run images:compress-blog`): resizes the `.webp` files in `src/assets/img/blog` to 800 px wide at quality 75 and writes the copies to `src/assets/img/blog_compressed`. The originals are not changed.
+- `find_all_missing_webp.mjs` (`npm run images:missing-webp`): lists the `.jpg`, `.jpeg` and `.png` files under `public/` that have no `.webp` copy.
 - `convert_images.js`: a one-off script with file paths from another computer. It will not run as it is.
