@@ -15,7 +15,7 @@ export const Vocal_Polyp_Blog = () => {
         title="Vocal Polyps: Symptoms & Natural Homeopathic Management | Kanishk Homeopathy Blog"
         description="Learn about vocal polyps, their symptoms, causes, and effective homeopathic management. Discover natural ways to improve voice health, reduce irritation, and prevent recurrence."
         keywords="Vocal Polyps, Voice Disorders, Hoarseness, Homeopathic Treatment Vocal Polyps, Natural Voice Care, Throat Health, Holistic Remedies"
-        canonical="https://kanishkhomeopathy.com/blog/vocal-polyps"
+        canonical="https://kanishkhomeopathy.com/news/vocal-polyp"
       />
 
       <section className="blog-details spad">

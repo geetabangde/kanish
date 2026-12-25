@@ -22,7 +22,7 @@ export const Natural_IBS_Treatment = () => {
         title="Natural IBS Treatment: Homeopathic Management for Irritable Bowel Syndrome | Kanishk Homeopathy Blog"
         description="Discover effective natural homeopathic treatments for Irritable Bowel Syndrome (IBS). Learn about symptoms, causes, and holistic approaches to manage abdominal discomfort, bloating, and irregular bowel habits."
         keywords="IBS, Irritable Bowel Syndrome, Homeopathic Treatment IBS, Digestive Health, Natural Gut Health, Holistic IBS Management, Abdominal Pain Relief, Bloating, Constipation, Diarrhea"
-        canonical="https://kanishkhomeopathy.com/blog/natural-ibs-treatment"
+        canonical="https://kanishkhomeopathy.com/natural-ibs-treatment"
       />
 
       <section class="blog-details spad">

@@ -85,7 +85,7 @@ export const BlogDetails = () => {
         title="Natural Healing for Everyday Health | Kanishk Homeopathy Blog"
         description="Explore holistic and natural homeopathic treatments for everyday health issues including allergies, joint pain, skin problems, and digestive or respiratory concerns."
         keywords="Natural Healing, Homeopathy Blog, Allergic Rhinitis, Sinusitis, Sciatica, Gluten Intolerance, Joint Pain, Homeopathic Wellness, Holistic Health Tips"
-        canonical="https://kanishkhomeopathy.com/blog/natural-healing"
+        canonical="https://kanishkhomeopathy.com/news/natural-healing"
       />
 
 

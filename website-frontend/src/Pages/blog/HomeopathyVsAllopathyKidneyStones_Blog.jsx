@@ -11,7 +11,7 @@ export const HomeopathyVsAllopathyKidneyStones_Blog = () => {
                 title="Homeopathy vs Allopathy for Kidney Stones | Natural & Medical Treatment Comparison"
                 description="Homeopathy vs Allopathy for Kidney Stones – Compare causes, symptoms, treatment approach, side effects, and long-term relief options."
                 keywords="Kidney Stones Treatment, Homeopathy for Kidney Stones, Allopathy Kidney Stone Treatment, Natural Kidney Stone Relief"
-                canonical="https://kanishkhomeopathy.com/blog/homeopathy-vs-allopathy-kidney-stones"
+                canonical="https://kanishkhomeopathy.com/news/homeopathy-vs-allopathy-kidneystone"
             />
 
             <section className="blog-details spad">
