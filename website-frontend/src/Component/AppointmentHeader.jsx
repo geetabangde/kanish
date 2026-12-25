@@ -14,15 +14,7 @@ const AppointmentHeader = () => {
 <section
   className="appointment-hero"
   onClick={scrollToForm}
-  onKeyDown={(event) => {
-    if (event.key === 'Enter' || event.key === ' ') {
-      event.preventDefault();
-      scrollToForm();
-    }
-  }}
-  role="button"
-  tabIndex={0}
-  aria-label="Book an appointment"
+  role="presentation"
   style={{
     backgroundImage: `url(${AppointmentHeaderimg})`,
     aspectRatio: "16 / 9",

@@ -225,7 +225,16 @@ const Header = () => {
             <li>
               <div 
                 style={{ display: "flex", justifyContent: "space-between", alignItems: "center", cursor: "pointer", padding: "10px 20px 10px 0" }}
+                role="button"
+                tabIndex={0}
+                aria-expanded={isMobileTreatmentsOpen}
                 onClick={() => setMobileTreatmentsOpen(!isMobileTreatmentsOpen)}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    setMobileTreatmentsOpen(!isMobileTreatmentsOpen);
+                  }
+                }}
               >
                 <span>Treatments</span>
                 <span style={{ fontSize: "12px", color: "#00796b" }}>{isMobileTreatmentsOpen ? "▲" : "▼"}</span>

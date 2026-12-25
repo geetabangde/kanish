@@ -116,12 +116,17 @@ const NotFound = () => {
                                     {suggestions.map((item, index) => (
                                         <li 
                                             key={index} 
-                                            className="list-group-item list-group-item-action cursor-pointer"
-                                            onClick={() => handleSuggestionClick(item.path)}
-                                            style={{ cursor: 'pointer' }}
+                                            className="list-group-item list-group-item-action p-0"
                                         >
-                                            <FaSearch className="me-2 text-muted small" />
-                                            {item.name}
+                                            <button
+                                                type="button"
+                                                className="w-100 text-start border-0 bg-transparent px-3 py-2"
+                                                style={{ cursor: 'pointer', color: 'inherit' }}
+                                                onClick={() => handleSuggestionClick(item.path)}
+                                            >
+                                                <FaSearch className="me-2 text-muted small" />
+                                                {item.name}
+                                            </button>
                                         </li>
                                     ))}
                                 </ul>

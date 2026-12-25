@@ -92,7 +92,7 @@ export default function BlogReadingEnhancements() {
   if (!isBlogPage) return null;
 
   return (
-    <aside
+    <div
       className="blog-reading-progress-track"
       role="progressbar"
       aria-label="Article reading progress"
@@ -107,6 +107,6 @@ export default function BlogReadingEnhancements() {
       >
         <span className="blog-reading-progress-glow" />
       </div>
-    </aside>
+    </div>
   );
 }

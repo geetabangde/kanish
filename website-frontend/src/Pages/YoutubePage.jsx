@@ -148,6 +148,7 @@ function YouTubeShortCard({ id, title, active, onSelect }) {
 
   return (
     <div
+      role="presentation"
       onClick={() => onSelect(id)}
       style={{
         background: "#ffffff",
@@ -207,6 +208,7 @@ function YouTubeShortCard({ id, title, active, onSelect }) {
                   "linear-gradient(180deg, rgba(0,0,0,0.12) 0%, rgba(0,0,0,0.45) 100%)",
                 pointerEvents: "none",
               }}
+              aria-hidden="true"
             >
               <div
                 style={{
@@ -232,6 +234,21 @@ function YouTubeShortCard({ id, title, active, onSelect }) {
                 />
               </div>
             </div>
+            <button
+              type="button"
+              aria-label={`Play video: ${title}`}
+              onClick={() => onSelect(id)}
+              style={{
+                position: "absolute",
+                inset: 0,
+                width: "100%",
+                height: "100%",
+                border: 0,
+                padding: 0,
+                background: "transparent",
+                cursor: "pointer",
+              }}
+            />
           </>
         )}
       </div>

@@ -324,15 +324,9 @@ const Testimonials = () => {
             </div>
             <div class="col-lg-4 col-md-4 col-sm-6">
               <div class="services__btn">
-                <a
-                  href="#"
-                  class="primary-btn"
-                  onClick={() => {
-                    navigate("/contact");
-                  }}
-                >
+                <Link to="/contact" className="primary-btn">
                   Contact us
-                </a>
+                </Link>
               </div>
             </div>
           </div>
