@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "images:compress-blog": "node scripts/compress_blog_images.mjs",
+    "images:missing-webp": "node scripts/find_all_missing_webp.mjs"
   },
   "dependencies": {
     "@coreui/coreui": "^5.2.0",
