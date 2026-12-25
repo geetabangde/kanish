@@ -10,6 +10,7 @@ import AboutSection from "../Component/aboutvideo.jsx"
 import SEO from "../Component/SEO.jsx"
 
 import { Link, useNavigate } from 'react-router-dom';
+import { PHONE_SCHEMA } from "../config/site";
 
 export const About = () => {
     const navigate = useNavigate();
@@ -106,7 +107,7 @@ export const About = () => {
         "description": "BHMS, MD",
         "medicalSpecialty": "Homeopathic",
         "url": "https://kanishkhomeopathy.com",
-        "telephone": "+91-9548489614",
+        "telephone": PHONE_SCHEMA,
         "email": "Dr.kapilsingh@yahoo.in"
       },
       {

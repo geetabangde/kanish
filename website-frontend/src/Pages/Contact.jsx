@@ -4,27 +4,7 @@ import { useNavigate } from "react-router-dom";
 import SEO from "../Component/SEO.jsx";
 import { trackClickToCall, trackClickToWhatsApp, trackFormSubmit } from "../utils/analytics.js";
 import "./Contact.css";
-
-// Clinic locations shown as map cards. To add another clinic, add one more entry here.
-//  - mapQuery: address text or "lat,lng" used for the embedded map and the directions link
-//  - placeUrl (optional): link to the clinic's own Google Maps listing
-const CLINIC_LOCATIONS = [
-  {
-    id: "gaur-city-galleria",
-    name: "Galleria Market, Gaur City 2",
-    address: "Shop no. FF-20, Galleria Market, Gaur City 2, Greater Noida, Ghaziabad, Uttar Pradesh 201009",
-    // Coordinates of the clinic's Google Business listing (same listing the footer links to)
-    mapQuery: "28.6191355,77.4236895",
-    placeUrl:
-      "https://www.google.com/maps/place/KANISHK+HOMEOPATHY/@28.619122,77.4234468,21z/data=!4m9!1m2!2m1!1sShop+no.+FF-20,+Galleria+Market,+Gaur+City+2,+Greater+Noida,+Ghaziabad,+Uttar+Pradesh+201009!3m5!1s0x390cefd1d4fd849b:0x5fc787beb79b5299!8m2!3d28.6191355!4d77.4236895!16s%2Fg%2F11f8nr0hk1",
-  },
-  {
-    id: "palm-street",
-    name: "Palm Street Shopping Complex",
-    address: "Shop 37, 1st Floor, Palm Street Shopping Complex, Greater Noida West, U.P - 201009",
-    mapQuery: "Shop 37, 1st Floor, Palm Street Shopping Complex, Greater Noida West, Uttar Pradesh 201009",
-  },
-];
+import { PHONE_DIGITS, PHONE_E164, PHONE_DISPLAY, CLINIC_LOCATIONS } from "../config/site";
 
 const mapEmbedUrl = (query) =>
   `https://www.google.com/maps?q=${encodeURIComponent(query)}&z=16&output=embed`;
@@ -53,9 +33,9 @@ export const Contact = () => {
     lines.push(`Message: ${field("message")}`);
 
     trackFormSubmit("contact_page_form");
-    trackClickToWhatsApp("contact_page_form", "+919548489614");
+    trackClickToWhatsApp("contact_page_form", PHONE_E164);
     window.open(
-      `https://wa.me/9548489614?text=${encodeURIComponent(lines.join("\n"))}`,
+      `https://wa.me/${PHONE_DIGITS}?text=${encodeURIComponent(lines.join("\n"))}`,
       "_blank",
       "noopener,noreferrer"
     );
@@ -63,7 +43,7 @@ export const Contact = () => {
   };
 
   const WHATSAPP_CONSULTATION_URL =
-    "https://wa.me/9548489614?text=" +
+    `https://wa.me/${PHONE_DIGITS}?text=` +
     encodeURIComponent(
       "Hello Dr. Kapil, I would like to request a consultation at Kanishk Homeopathy. Could you please share the available slots?"
     );
@@ -94,12 +74,11 @@ export const Contact = () => {
                 <div className="contact__widget__text">
                   <h2 className="h5 fw-bold">Address</h2>
                   <p>
-                    Shop no. FF-20, Galleria Market, Gaur City 2, Greater Noida, Ghaziabad, Uttar Pradesh 201009
+                    {CLINIC_LOCATIONS[0].address}
                   </p>
                   <br />
                   <p>
-                    Shop 37, 1st Floor, Palm Street Shopping Complex, Greater
-                    Noida West, U.P - 201009
+                    {CLINIC_LOCATIONS[1].address}
                   </p>
                 </div>
               </div>
@@ -107,17 +86,17 @@ export const Contact = () => {
 
             <div className="col-lg-3 col-md-4 col-sm-6">
               <a
-                href="tel:+919548489614"
+                href={`tel:${PHONE_E164}`}
                 className="contact__widget contact__widget__clickable"
-                onClick={() => trackClickToCall("contact_top_hotline_card", "+919548489614")}
-                aria-label="Call Hotline +91 9548489614"
+                onClick={() => trackClickToCall("contact_top_hotline_card", PHONE_E164)}
+                aria-label={`Call Hotline ${PHONE_DISPLAY}`}
               >
                 <div className="contact__widget__icon">
                   <FaPhoneAlt />
                 </div>
                 <div className="contact__widget__text">
                   <h2 className="h5 fw-bold">Hotline</h2>
-                  <p>+91 9548489614</p>
+                  <p>{PHONE_DISPLAY}</p>
                   <span className="contact__widget__tap_hint">Tap to Call</span>
                 </div>
               </a>
@@ -155,18 +134,18 @@ export const Contact = () => {
             <div className="contact-cta-btn-group">
               {/* Click-to-Call Button */}
               <a
-                href="tel:+919548489614"
+                href={`tel:${PHONE_E164}`}
                 className="contact-tap-btn contact-tap-btn-call"
-                onClick={() => trackClickToCall("contact_page_cta_banner", "+919548489614")}
+                onClick={() => trackClickToCall("contact_page_cta_banner", PHONE_E164)}
                 id="contact-call-now-btn"
-                aria-label="Call Now at +91 9548489614"
+                aria-label={`Call Now at ${PHONE_DISPLAY}`}
               >
                 <div className="contact-tap-btn-icon-wrapper">
                   <FaPhoneAlt />
                 </div>
                 <div className="contact-tap-btn-text">
                   <span className="contact-tap-btn-title">Call Now</span>
-                  <span className="contact-tap-btn-subtitle">+91 9548489614 • Direct Helpline</span>
+                  <span className="contact-tap-btn-subtitle">{PHONE_DISPLAY} • Direct Helpline</span>
                 </div>
               </a>
 
@@ -176,9 +155,9 @@ export const Contact = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="contact-tap-btn contact-tap-btn-whatsapp"
-                onClick={() => trackClickToWhatsApp("contact_page_cta_banner", "+919548489614")}
+                onClick={() => trackClickToWhatsApp("contact_page_cta_banner", PHONE_E164)}
                 id="contact-whatsapp-btn"
-                aria-label="WhatsApp Us at +91 9548489614"
+                aria-label={`WhatsApp Us at ${PHONE_DISPLAY}`}
               >
                 <div className="contact-tap-btn-icon-wrapper">
                   <FaWhatsapp />

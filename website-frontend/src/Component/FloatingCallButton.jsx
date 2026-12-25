@@ -2,6 +2,7 @@ import React from 'react';
 import { useLocation } from 'react-router-dom';
 import { FaPhoneAlt } from 'react-icons/fa';
 import './FloatingCallButton.css';
+import { PHONE_E164 } from "../config/site";
 
 const FloatingCallButton = () => {
   const location = useLocation();
@@ -16,7 +17,7 @@ const FloatingCallButton = () => {
           </div>
         </a>
       )}
-      <a href="tel:+919548489614" className="floating-call-btn d-lg-none">
+      <a href={`tel:${PHONE_E164}`} className="floating-call-btn d-lg-none">
         <div className="pulse-container">
           <div className="pulse"></div>
           <div className="btn-content">

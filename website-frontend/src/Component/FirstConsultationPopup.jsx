@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { FaTimes, FaGift, FaArrowRight, FaCheckCircle, FaWhatsapp } from 'react-icons/fa';
 import './FirstConsultationPopup.css';
+import { PHONE_DIGITS } from "../config/site";
 
 const FirstConsultationPopup = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -102,7 +103,7 @@ const FirstConsultationPopup = () => {
           </button> */}
 
           <a
-            href="https://wa.me/9548489614?text=Hello,%20I%20would%20like%20to%20book%20my%20first%20consultation%20with%20the%2050%25%20OFF%20offer%20at%20Kanishk%20Homeopathy."
+            href={`https://wa.me/${PHONE_DIGITS}?text=Hello,%20I%20would%20like%20to%20book%20my%20first%20consultation%20with%20the%2050%25%20OFF%20offer%20at%20Kanishk%20Homeopathy.`}
             target="_blank"
             rel="noopener noreferrer"
             className="consult-popup-whatsapp-btn"

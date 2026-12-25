@@ -1,3 +1,4 @@
+import { PHONE_E164 } from "../config/site";
 /**
  * Google Analytics 4 (GA4) & GTM Event Tracking Utility
  */
@@ -32,7 +33,7 @@ export const trackGA4Event = (eventName, params = {}) => {
  * @param {string} location - UI location where the call button was tapped
  * @param {string} phoneNumber - Target phone number
  */
-export const trackClickToCall = (location = "contact_page", phoneNumber = "+919548489614") => {
+export const trackClickToCall = (location = "contact_page", phoneNumber = PHONE_E164) => {
   trackGA4Event("click_to_call", {
     event_category: "Contact",
     event_label: `Call Now - ${location}`,
@@ -47,7 +48,7 @@ export const trackClickToCall = (location = "contact_page", phoneNumber = "+9195
  * @param {string} location - UI location where the WhatsApp button was tapped
  * @param {string} phoneNumber - Target WhatsApp number
  */
-export const trackClickToWhatsApp = (location = "contact_page", phoneNumber = "+919548489614") => {
+export const trackClickToWhatsApp = (location = "contact_page", phoneNumber = PHONE_E164) => {
   trackGA4Event("click_to_whatsapp", {
     event_category: "Contact",
     event_label: `WhatsApp Us - ${location}`,

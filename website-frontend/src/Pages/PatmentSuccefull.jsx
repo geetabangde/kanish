@@ -3,6 +3,7 @@ import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
 import SEO from "../Component/SEO.jsx";
+import { PHONE_DISPLAY } from "../config/site";
 
 const PaymentSuccess = () => {
   const navigate = useNavigate();
@@ -40,7 +41,7 @@ const PaymentSuccess = () => {
                 We have received your payment.
               </p>
               <p style={{ fontSize: "16px", color: "#777", marginBottom: "30px" }}>
-                Your transaction has been processed securely. A confirmation will be sent to your registered email. For urgent queries, call us at <strong>+91 9548489614</strong>.
+                Your transaction has been processed securely. A confirmation will be sent to your registered email. For urgent queries, call us at <strong>{PHONE_DISPLAY}</strong>.
               </p>
 
               <Link to="/" className="primary-btn">

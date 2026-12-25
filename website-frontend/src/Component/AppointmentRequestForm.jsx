@@ -11,8 +11,9 @@ import {
 import { trackClickToWhatsApp, trackFormSubmit } from '../utils/analytics'
 // Global form styles (.form-label / .form-control) shared with the old appointment form
 import '../scss/Admin/operator/addoperator.scss'
+import { PHONE_DIGITS } from "../config/site";
 
-const WHATSAPP_NUMBER = '9548489614'
+const WHATSAPP_NUMBER = PHONE_DIGITS
 
 const initialForm = { name: '', age: '', message: '' }
 

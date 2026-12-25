@@ -15,6 +15,7 @@ import {
 } from "react-icons/fa";
 import qrCodeImg from "../assets/images/whatsapp-qr.jpeg";
 import { FiClock } from "react-icons/fi";
+import { PHONE_DIGITS, PHONE_E164, PHONE_DISPLAY, CLINIC_LOCATIONS } from "../config/site";
 
 const Footer = () => {
   return (
@@ -75,7 +76,7 @@ const Footer = () => {
                   <FaInstagram />
                 </Link>
                 <Link
-                  to="https://wa.me/9548489614?text=Hello,%20I%20would%20like%20to%20request%20a%20consultation%20at%20Kanishk%20Homeopathy.%20Could%20you%20please%20share%20the%20available%20slots?"
+                  to={`https://wa.me/${PHONE_DIGITS}?text=Hello,%20I%20would%20like%20to%20request%20a%20consultation%20at%20Kanishk%20Homeopathy.%20Could%20you%20please%20share%20the%20available%20slots?`}
                   target="_blank"
                   aria-label="Chat with Kanishk Homeopathy on WhatsApp"
                 >
@@ -143,7 +144,7 @@ const Footer = () => {
                     />
                     <div>
                       <div style={{ color: "#c4c4c4", fontSize: "14px", lineHeight: "1.6" }}>
-                        Shop no. FF-20, Galleria Market, Gaur City 2, Greater Noida, Ghaziabad, Uttar Pradesh 201009
+                        {CLINIC_LOCATIONS[0].address}
                       </div>
                       <a
                         href="https://www.google.com/maps/place/KANISHK+HOMEOPATHY/@28.619122,77.4234468,21z/data=!4m9!1m2!2m1!1sShop+no.+FF-20,+Galleria+Market,+Gaur+City+2,+Greater+Noida,+Ghaziabad,+Uttar+Pradesh+201009!3m5!1s0x390cefd1d4fd849b:0x5fc787beb79b5299!8m2!3d28.6191355!4d77.4236895!16s%2Fg%2F11f8nr0hk1?entry=ttu&g_ep=EgoyMDI2MDkxNi4wIKXMDSoASAFQAw%3D%3D"
@@ -175,7 +176,7 @@ const Footer = () => {
                     />
                     <div>
                       <div style={{ color: "#c4c4c4", fontSize: "14px", lineHeight: "1.6" }}>
-                        Shop 37, 1st Floor, Palm Street Shopping Complex, Greater Noida West, U.P - 201009
+                        {CLINIC_LOCATIONS[1].address}
                       </div>
                       <a
                         href="https://www.google.com/maps/search/?api=1&query=Shop+37,+1st+Floor,+Palm+Street+Shopping+Complex,+Greater+Noida+West,+Uttar+Pradesh+201009"
@@ -209,12 +210,12 @@ const Footer = () => {
               <ul className="list-unstyled">
                 <li style={{ marginBottom: "22px" }}>
                   <a
-                    href="tel:+919548489614"
+                    href={`tel:${PHONE_E164}`}
                     className="text-decoration-none d-inline-flex align-items-center"
                     style={{ color: "#c4c4c4" }}
                   >
                     <FaPhone className="me-2" style={{ color: "#258D78", fontSize: "16px" }} />
-                    +91 9548489614
+                    {PHONE_DISPLAY}
                   </a>
                 </li>
                 <li style={{ marginBottom: "0" }}>

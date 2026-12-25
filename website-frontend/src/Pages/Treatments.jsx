@@ -2,8 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import SEO from "../Component/SEO.jsx";
 import { treatmentCategories } from "../Component/treatmentMenuData.js";
-
-const SITE_URL = "https://kanishkhomeopathy.com";
+import { SITE_URL } from "../config/site";
 
 // Same list the header menu uses, with repeated links removed
 const seen = new Set();
