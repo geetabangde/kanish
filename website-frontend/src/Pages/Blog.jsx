@@ -46,6 +46,14 @@ import imgWeightManagement from "../assets/img/blog/diabetes_management.webp";
 
 const BLOGS = [
   {
+    id: 53,
+    title: "Daily Habits That Worsen Sciatica Pain & How to Fix Them",
+    image: imgSciatica,
+    slug: "/news/sciatica-daily-habits",
+    author: "Dr. Kapil Singh",
+    date: "Dec 25, 2026",
+  },
+  {
     id: 52,
     title: "Enlarged Adenoids in Children: Symptoms, When to See an ENT Doctor and Homeopathic Support",
     image: "/images/adenoid_hypertrophy.webp",
