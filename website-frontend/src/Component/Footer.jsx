@@ -33,6 +33,7 @@ const Footer = () => {
                     height="120"
                     style={{
                       height: "17vh",
+                      objectFit: "contain",
                       filter: "brightness(1.5) contrast(0.85) saturate(1.5)",
                     }}
                     loading="lazy"
