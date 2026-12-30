@@ -1,4 +1,4 @@
-import React, { useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/navigation";
@@ -53,6 +53,35 @@ const VideoCarousel = () => {
     Array(videoData.length).fill(true)
   );
   const [hoverIndex, setHoverIndex] = useState(null);
+
+  // The reels sit right under the hero. Wait until the page has loaded (plus a moment) before any video
+  // downloads or plays, so they do not slow down the first render.
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    let timer;
+    const start = () => {
+      timer = setTimeout(() => setReady(true), 1500);
+    };
+    if (document.readyState === "complete") {
+      start();
+    } else {
+      window.addEventListener("load", start, { once: true });
+    }
+    return () => {
+      window.removeEventListener("load", start);
+      clearTimeout(timer);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!ready) return;
+    videoRefs.current.forEach((video, i) => {
+      if (!video) return;
+      if (i < 4) {
+        video.play().catch(() => { });
+      }
+    });
+  }, [ready]);
 
   const handleMuteToggle = (index) => {
     videoRefs.current.forEach((video, i) => {
@@ -207,9 +236,8 @@ const VideoCarousel = () => {
                   src={item.src}
                   muted
                   loop
-                  autoPlay={index < 4}
                   playsInline
-                  preload="metadata"
+                  preload={ready ? "metadata" : "none"}
                   aria-label={item.title}
                   onLoadedData={(event) => {
                     if (index < 4) {

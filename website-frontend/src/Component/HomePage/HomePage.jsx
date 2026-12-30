@@ -14,7 +14,6 @@ import { MdFaceRetouchingNatural } from "react-icons/md";
 import { GiHumanPyramid } from "react-icons/gi";
 import "../../App.css";
 import aboutImage from "../../assets/img/aboutpic.webp";
-import InstaReelSection from "../InstaReelSection";
 import servicesbg from "../../assets/img/services-bg.webp";
 import { Link } from "react-router-dom";
 import {
