@@ -158,7 +158,9 @@ function App() {
         <BlogSocialShareBar />
         <Header />
 
-        <main>
+        {/* flow-root stops the loading skeleton's top margin from moving <main>, and min-height keeps the
+            footer below the fold while a page loads. Both prevent a large layout shift on every lazy page. */}
+        <main style={{ display: "flow-root", minHeight: "100vh" }}>
           <Suspense fallback={<GenericPageLoader />}>
             <Routes>
               {/* Core */}
