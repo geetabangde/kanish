@@ -2,16 +2,49 @@
 <html lang="en">
 
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MLPGLVVT3L"></script>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js). The library is added after the page has loaded so that its 180 KB download does
+       not compete with the first render. Events sent before it arrives are queued in dataLayer. -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
 
     gtag('config', 'G-MLPGLVVT3L');
+
+    window.addEventListener('load', function () {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-MLPGLVVT3L';
+      document.head.appendChild(s);
+    });
   </script>
-  <meta charset="utf-8">
+  <!-- The Home page hero image is the largest element on that page. Preload it there only, with high priority,
+       and pick the phone-sized file on small screens (the same files the hero CSS uses). -->
+  <script>
+    if (location.pathname === '/') {
+      var heroPreload = document.createElement('link');
+      heroPreload.rel = 'preload';
+      heroPreload.as = 'image';
+      heroPreload.href = window.matchMedia('(max-width: 768px)').matches ? '/images/hero-banner-mobile.webp' : '/images/hero-banner.webp';
+      heroPreload.setAttribute('fetchpriority', 'high');
+      document.head.appendChild(heroPreload);
+
+      // The Home page code is a separate file. The build fills this list in (see vite.config.js).
+      var homePreloads = [];
+      for (var i = 0; i < homePreloads.length; i++) {
+        var file = document.createElement('link');
+        if (/\.css$/.test(homePreloads[i])) {
+          file.rel = 'preload';
+          file.as = 'style';
+        } else {
+          file.rel = 'modulepreload';
+        }
+        file.href = homePreloads[i];
+        document.head.appendChild(file);
+      }
+    }
+  </script>
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="google-site-verification" content="ekAePZGPDBPWVPViBcjOJyGvdGLGCwwj6YnTkCVaDBk" />
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -41,7 +74,6 @@
   <link rel="preconnect" href="https://www.google-analytics.com">
   <link rel="preconnect" href="https://www.youtube.com">
   <link rel="shortcut icon" href="/favicon.png">
-  <link rel="preload" as="image" href="/src/assets/img/bannerlast.webp">
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript>

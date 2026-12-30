@@ -8,10 +8,10 @@ import ScrollToTop from "./Component/ScrolllTop";
 import FloatingCallButton from "./Component/FloatingCallButton";
 import BlogReadingEnhancements from "./Component/BlogReadingEnhancements";
 import BlogSocialShareBar from "./Component/BlogSocialShareBar";
-import Home from "./Pages/Home";
 import { SkeletonTreatmentPage, SkeletonBlogList, SkeletonPage } from "./Component/SkeletonLoader";
 
 // ─── Core Pages ───────────────────────────────────────────────────────────────
+const Home = lazy(() => import("./Pages/Home"));
 const About = lazy(() => import("./Pages/About").then(m => ({ default: m.About })));
 const Contact = lazy(() => import("./Pages/Contact").then(m => ({ default: m.Contact })));
 const Blog = lazy(() => import("./Pages/Blog").then(m => ({ default: m.Blog })));

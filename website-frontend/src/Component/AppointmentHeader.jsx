@@ -1,6 +1,5 @@
 import React from 'react';
 import '../../src/index.css';
-import AppointmentHeaderimg from '../assets/img/bannerlast.webp';
 
 const AppointmentHeader = () => {
   const scrollToForm = () => {
@@ -16,7 +15,6 @@ const AppointmentHeader = () => {
   onClick={scrollToForm}
   role="presentation"
   style={{
-    backgroundImage: `url(${AppointmentHeaderimg})`,
     aspectRatio: "16 / 9",
     minHeight: "280px",
   }}

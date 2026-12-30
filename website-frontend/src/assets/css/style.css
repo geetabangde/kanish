@@ -3636,6 +3636,17 @@ margin-left: 44%;
 	}
 }
 
+/* Home hero image. The files live in public/images so index.html can preload them. */
+.appointment-hero {
+	background-image: url("/images/hero-banner.webp");
+}
+
+@media (max-width: 768px) {
+	.appointment-hero {
+		background-image: url("/images/hero-banner-mobile.webp");
+	}
+}
+
 .services {
 	background-repeat: no-repeat;
 	background-position: center;

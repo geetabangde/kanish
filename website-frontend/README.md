@@ -40,6 +40,14 @@ Environment: copy `.env.example` to `.env`. `VITE_API_URL` is the only key and n
 - Write URLs as `https://kanishkhomeopathy.com/...` (no `www`). `npm run check:site` fails if a `www` URL or the raw phone number is written in `src`.
 - `public/sitemap.xml` is edited by hand. Add every new public page to it.
 
+## Page speed notes
+
+- Every page, including Home, is a lazy chunk, so the first download is only React, the router and the shared layout. Keep new heavy libraries out of `App.jsx`.
+- The Home hero banner is two files, `public/images/hero-banner.webp` (desktop) and `hero-banner-mobile.webp` (phones). The CSS rule for `.appointment-hero` and the inline script in `index.html` both point at them, so to change the banner replace those two files and keep the names.
+- `index.html` loads Google Analytics after the page has loaded, and preloads the hero image and the Home chunk on the Home page only. `vite.config.js` writes the Home chunk file names into that script at build time.
+- The reels on the Home page do not download or play any video until the page has loaded.
+- `<main>` in `App.jsx` has `display: flow-root` and `min-height: 100vh`. Removing them brings back a large layout shift on every lazy page.
+
 ## Add a blog post
 
 1. Create `src/Pages/blog/<Name>_Blog.jsx`. Use the `SEO` component with title, description, canonical and `jsonLd`, as the other posts do.

@@ -24,11 +24,34 @@ function htmlMinifyPlugin() {
   }
 }
 
+// The Home page is a lazy chunk. This writes the file names of that chunk (and its CSS) into the inline
+// script in index.html, which preloads them on the Home page only, so the lazy import does not add a
+// round trip before the first render.
+function preloadHomeChunk() {
+  return {
+    name: 'preload-home-chunk',
+    apply: 'build',
+    transformIndexHtml: {
+      order: 'post',
+      handler(html, ctx) {
+        const home = Object.values(ctx.bundle || {}).find(
+          (c) => c.type === 'chunk' && c.facadeModuleId && c.facadeModuleId.replace(/\\/g, '/').endsWith('/src/Pages/Home.jsx'),
+        )
+        if (!home) return html
+        const urls = [home.fileName, ...(home.imports || []), ...(home.viteMetadata?.importedCss || [])]
+        const list = JSON.stringify([...new Set(urls)].map((f) => `/${f}`))
+        return html.replace('var homePreloads = [];', `var homePreloads = ${list};`)
+      },
+    },
+  }
+}
+
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [
     react(),
     htmlMinifyPlugin(),
+    preloadHomeChunk(),
 
     // Gzip compression
     compression({
