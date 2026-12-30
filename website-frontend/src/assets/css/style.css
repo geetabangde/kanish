@@ -3748,3 +3748,18 @@ img, iframe, table, video {
 		height: 40px !important;
 	}
 }
+
+/* The footer used to get these properties from the CoreUI stylesheet (its .footer rule), which was removed
+   to cut unused CSS. They are kept here so the footer looks exactly as before. */
+.footer {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	min-height: 49px;
+	padding-right: 1rem;
+	padding-bottom: 0.5rem;
+	padding-left: 1rem;
+	border-top: 1px solid #dbdfe6;
+	color: rgba(37, 43, 54, 0.95);
+}

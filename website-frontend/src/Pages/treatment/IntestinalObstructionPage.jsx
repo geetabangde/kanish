@@ -1,5 +1,5 @@
 import React from "react";
-import { FaCheckCircle } from "react-icons/fa";
+import { FaCheckCircle, FaExclamationTriangle } from "react-icons/fa";
 import { Link } from 'react-router-dom';
 import SEO from '../../Component/SEO.jsx';
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -168,7 +168,7 @@ export function IntestinalObstructionPage() {
           <div className="container">
             <div className="alert alert-secondary border-start border-4 border-warning p-4 mb-0">
               <h5 className="fw-bold text-dark mb-2">
-                <i className="fa fa-exclamation-triangle text-warning me-2"></i>
+                <FaExclamationTriangle className="text-warning me-2" />
                 Critical Medical Notice: Emergency vs. Functional Motility Care
               </h5>
               <p className="mb-0 text-muted small">

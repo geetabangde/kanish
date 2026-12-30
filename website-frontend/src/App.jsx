@@ -137,8 +137,6 @@ const VitiligoTreatmentPage = lazy(() => import("./Pages/treatment/VitiligoTreat
 const InsomniaSleepDisordersPage = lazy(() => import("./Pages/treatment/InsomniaSleepDisordersPage.jsx").then(m => ({ default: m.InsomniaSleepDisordersPage })));
 
 // ─── CSS ──────────────────────────────────────────────────────────────────────
-import "./assets/css/flaticon.css";
-import "./assets/css/font-awesome.min.css";
 import "./assets/css/style.css";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";

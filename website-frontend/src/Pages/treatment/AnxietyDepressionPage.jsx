@@ -1,5 +1,5 @@
 import React from "react";
-import { FaCheckCircle } from "react-icons/fa";
+import { FaCheckCircle, FaInfoCircle } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import SEO from "../../Component/SEO.jsx";
 import { FAQWithSearch } from "../../Component/FAQWithSearch";
@@ -348,7 +348,7 @@ export function AnxietyDepressionPage() {
               <div className="col-lg-9">
                 <div className="alert alert-secondary border-start border-4 border-warning p-4">
                   <p className="fw-bold text-dark">
-                    <i className="fa fa-info-circle me-2 text-warning"></i>
+                    <FaInfoCircle className="me-2 text-warning" />
                     Important Mental Health & Emergency Psychiatric Disclaimer (YMYL Compliance)
                   </p>
                   <p className="mb-2 text-muted small">
