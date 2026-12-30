@@ -48,6 +48,7 @@ import imgNaturalblog2Hero from "../assets/img/blog/details/naturalblog2.webp";
 import imgYongladyHero from "../assets/img/blog/details/yonglady.webp";
 import imgHeroblog2Hero from "../assets/img/blog/details/heroblog2.webp";
 import imgNaturalblogHero from "../assets/img/blog/details/naturalblog.webp";
+import imgBolghero1Hero from "../assets/img/blog/details/bolghero1.webp";
 
 const BLOGS = [
   {
@@ -67,6 +68,14 @@ const BLOGS = [
     date: "Dec 25, 2026",
   },
   {
+    id: 65,
+    title: "Enlarged Prostate (BPH): Urinary Symptoms in Men, Tests and Treatment Options",
+    image: "/images/fistula_in_ano.webp",
+    slug: "/news/enlarged-prostate-bph-urinary-symptoms",
+    author: "Dr. Kapil Singh",
+    date: "Dec 22, 2026",
+  },
+  {
     id: 51,
     title: "Thyroid Disorders: Hypothyroidism & Hyperthyroidism Symptoms, Tests and Homeopathic Support",
     image: imgHomeopathySep27,
@@ -75,12 +84,28 @@ const BLOGS = [
     date: "Dec 18, 2026",
   },
   {
+    id: 64,
+    title: "Dry Skin and Itching in Winter: Causes, Care and When It Is Eczema",
+    image: imgNaturalblog2Hero,
+    slug: "/news/winter-dry-skin-itching-care",
+    author: "Dr. Kapil Singh",
+    date: "Dec 14, 2026",
+  },
+  {
     id: 50,
     title: "Winter & Festive Weight Gain: A Sustainable Approach to Weight Management with Homeopathic Support",
     image: imgWeightManagement,
     slug: "/news/weight-management-homeopathy",
     author: "Dr. Kapil Singh",
     date: "Dec 10, 2026",
+  },
+  {
+    id: 63,
+    title: "High Uric Acid and Gout: Symptoms, Triggers, Diet and Treatment",
+    image: imgBolghero1Hero,
+    slug: "/news/high-uric-acid-gout-care",
+    author: "Dr. Kapil Singh",
+    date: "Dec 06, 2026",
   },
   {
     id: 49,

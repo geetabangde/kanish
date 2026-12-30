@@ -91,6 +91,9 @@ const FattyLiver_Blog = lazy(() => import("./Pages/blog/FattyLiver_Blog.jsx").th
 const VitaminDDeficiency_Blog = lazy(() => import("./Pages/blog/VitaminDDeficiency_Blog.jsx").then(m => ({ default: m.VitaminDDeficiency_Blog })));
 const RecurrentUti_Blog = lazy(() => import("./Pages/blog/RecurrentUti_Blog.jsx").then(m => ({ default: m.RecurrentUti_Blog })));
 const ErectileDysfunction_Blog = lazy(() => import("./Pages/blog/ErectileDysfunction_Blog.jsx").then(m => ({ default: m.ErectileDysfunction_Blog })));
+const UricAcidGout_Blog = lazy(() => import("./Pages/blog/UricAcidGout_Blog.jsx").then(m => ({ default: m.UricAcidGout_Blog })));
+const WinterDrySkin_Blog = lazy(() => import("./Pages/blog/WinterDrySkin_Blog.jsx").then(m => ({ default: m.WinterDrySkin_Blog })));
+const EnlargedProstateBph_Blog = lazy(() => import("./Pages/blog/EnlargedProstateBph_Blog.jsx").then(m => ({ default: m.EnlargedProstateBph_Blog })));
 
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
@@ -230,6 +233,9 @@ function App() {
               <Route path="/news/vitamin-d-deficiency-symptoms-sunlight" element={<VitaminDDeficiency_Blog />} />
               <Route path="/news/recurrent-uti-urinary-infection-care" element={<RecurrentUti_Blog />} />
               <Route path="/news/erectile-dysfunction-causes-treatment" element={<ErectileDysfunction_Blog />} />
+              <Route path="/news/high-uric-acid-gout-care" element={<UricAcidGout_Blog />} />
+              <Route path="/news/winter-dry-skin-itching-care" element={<WinterDrySkin_Blog />} />
+              <Route path="/news/enlarged-prostate-bph-urinary-symptoms" element={<EnlargedProstateBph_Blog />} />
               <Route path="/news/sciatica-daily-habits" element={<SciaticaDailyHabitsBlog />} />
 
               {/* Treatment Pages */}
