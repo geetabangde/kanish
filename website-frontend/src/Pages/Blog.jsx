@@ -46,6 +46,8 @@ import imgWeightManagement from "../assets/img/blog/diabetes_management.webp";
 import imgHomeopathycare27sepHero from "../assets/img/blog/homeopathy_care_27_sep.jpg";
 import imgNaturalblog2Hero from "../assets/img/blog/details/naturalblog2.webp";
 import imgYongladyHero from "../assets/img/blog/details/yonglady.webp";
+import imgHeroblog2Hero from "../assets/img/blog/details/heroblog2.webp";
+import imgNaturalblogHero from "../assets/img/blog/details/naturalblog.webp";
 
 const BLOGS = [
   {
@@ -121,6 +123,14 @@ const BLOGS = [
     date: "Nov 05, 2026",
   },
   {
+    id: 59,
+    title: "Fatty Liver (NAFLD): Silent Symptoms, Tests and the Lifestyle Steps That Matter",
+    image: imgYongladyHero,
+    slug: "/news/fatty-liver-nafld-lifestyle-care",
+    author: "Dr. Kapil Singh",
+    date: "Oct 29, 2026",
+  },
+  {
     id: 44,
     title: "Gallbladder Stones vs. Kidney Stones: Can Homeopathy Dissolve Gallstones?",
     image: imgGallbladderStones,
@@ -129,12 +139,28 @@ const BLOGS = [
     date: "Oct 22, 2026",
   },
   {
+    id: 58,
+    title: "High Blood Pressure (Hypertension): Silent Signs, Home Monitoring and Lifestyle Care",
+    image: imgNaturalblogHero,
+    slug: "/news/high-blood-pressure-hypertension-care",
+    author: "Dr. Kapil Singh",
+    date: "Oct 19, 2026",
+  },
+  {
     id: 43,
     title: "Autism & ADHD in Children: Gentle, Supportive & Natural Homeopathic Care",
     image: imgAutismAdhd,
     slug: "/news/autism-adhd-children-homeopathy",
     author: "Dr. Kapil Singh",
     date: "Oct 15, 2026",
+  },
+  {
+    id: 57,
+    title: "Delhi-NCR Pollution Season: How to Protect Your Lungs, Eyes and Skin",
+    image: imgHeroblog2Hero,
+    slug: "/news/delhi-ncr-air-pollution-lung-care",
+    author: "Dr. Kapil Singh",
+    date: "Oct 12, 2026",
   },
   {
     id: 42,

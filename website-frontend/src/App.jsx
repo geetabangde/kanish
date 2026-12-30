@@ -85,6 +85,9 @@ const SciaticaDailyHabitsBlog = lazy(() => import("./Pages/blog/SciaticaDailyHab
 const PostMonsoonFever_Blog = lazy(() => import("./Pages/blog/PostMonsoonFever_Blog.jsx").then(m => ({ default: m.PostMonsoonFever_Blog })));
 const AcneRosaceaCare_Blog = lazy(() => import("./Pages/blog/AcneRosaceaCare_Blog.jsx").then(m => ({ default: m.AcneRosaceaCare_Blog })));
 const PilesHaemorrhoids_Blog = lazy(() => import("./Pages/blog/PilesHaemorrhoids_Blog.jsx").then(m => ({ default: m.PilesHaemorrhoids_Blog })));
+const DelhiNcrPollution_Blog = lazy(() => import("./Pages/blog/DelhiNcrPollution_Blog.jsx").then(m => ({ default: m.DelhiNcrPollution_Blog })));
+const HighBloodPressure_Blog = lazy(() => import("./Pages/blog/HighBloodPressure_Blog.jsx").then(m => ({ default: m.HighBloodPressure_Blog })));
+const FattyLiver_Blog = lazy(() => import("./Pages/blog/FattyLiver_Blog.jsx").then(m => ({ default: m.FattyLiver_Blog })));
 
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
@@ -218,6 +221,9 @@ function App() {
               <Route path="/news/post-monsoon-fever-dengue-warning-signs" element={<PostMonsoonFever_Blog />} />
               <Route path="/news/acne-rosacea-homeopathy" element={<AcneRosaceaCare_Blog />} />
               <Route path="/news/piles-haemorrhoids-homeopathy" element={<PilesHaemorrhoids_Blog />} />
+              <Route path="/news/delhi-ncr-air-pollution-lung-care" element={<DelhiNcrPollution_Blog />} />
+              <Route path="/news/high-blood-pressure-hypertension-care" element={<HighBloodPressure_Blog />} />
+              <Route path="/news/fatty-liver-nafld-lifestyle-care" element={<FattyLiver_Blog />} />
               <Route path="/news/sciatica-daily-habits" element={<SciaticaDailyHabitsBlog />} />
 
               {/* Treatment Pages */}
