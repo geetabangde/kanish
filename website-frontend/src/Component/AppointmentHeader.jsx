@@ -10,6 +10,7 @@ const AppointmentHeader = () => {
   };
 
   return (
+    <>
 <section
   className="appointment-hero"
   onClick={scrollToForm}
@@ -20,7 +21,6 @@ const AppointmentHeader = () => {
   }}
 >
       <div className="visually-hidden">
-        <h1>Homeopathy Clinic in Greater Noida West, Near Noida - Dr. Kapil Singh</h1>
         <p>
           Led by Dr. Kapil Singh with 18+ years of clinical experience and over 4.5 lakh patients treated, Kanishk Homeopathy provides personalized, root-cause healing without side effects. Conveniently located at Gaur City 2, Greater Noida West, offering safe, non-surgical homeopathic care for chronic pain, sciatica, kidney stones, skin disorders, and allergies.
         </p>
@@ -30,8 +30,15 @@ const AppointmentHeader = () => {
       </div>
     </section>
 
-
-  
+    {/* The page's one H1, visible under the hero banner */}
+    <div className="hero-heading">
+      <h1>
+        Homeopathy Clinic in Greater Noida West, Near Noida -{" "}
+        <span className="hero-heading__doctor">Dr. Kapil Singh</span>
+      </h1>
+      <span className="hero-heading__bar" aria-hidden="true" />
+    </div>
+    </>
   );
 };
 
