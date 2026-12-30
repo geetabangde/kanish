@@ -88,6 +88,9 @@ const PilesHaemorrhoids_Blog = lazy(() => import("./Pages/blog/PilesHaemorrhoids
 const DelhiNcrPollution_Blog = lazy(() => import("./Pages/blog/DelhiNcrPollution_Blog.jsx").then(m => ({ default: m.DelhiNcrPollution_Blog })));
 const HighBloodPressure_Blog = lazy(() => import("./Pages/blog/HighBloodPressure_Blog.jsx").then(m => ({ default: m.HighBloodPressure_Blog })));
 const FattyLiver_Blog = lazy(() => import("./Pages/blog/FattyLiver_Blog.jsx").then(m => ({ default: m.FattyLiver_Blog })));
+const VitaminDDeficiency_Blog = lazy(() => import("./Pages/blog/VitaminDDeficiency_Blog.jsx").then(m => ({ default: m.VitaminDDeficiency_Blog })));
+const RecurrentUti_Blog = lazy(() => import("./Pages/blog/RecurrentUti_Blog.jsx").then(m => ({ default: m.RecurrentUti_Blog })));
+const ErectileDysfunction_Blog = lazy(() => import("./Pages/blog/ErectileDysfunction_Blog.jsx").then(m => ({ default: m.ErectileDysfunction_Blog })));
 
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
@@ -224,6 +227,9 @@ function App() {
               <Route path="/news/delhi-ncr-air-pollution-lung-care" element={<DelhiNcrPollution_Blog />} />
               <Route path="/news/high-blood-pressure-hypertension-care" element={<HighBloodPressure_Blog />} />
               <Route path="/news/fatty-liver-nafld-lifestyle-care" element={<FattyLiver_Blog />} />
+              <Route path="/news/vitamin-d-deficiency-symptoms-sunlight" element={<VitaminDDeficiency_Blog />} />
+              <Route path="/news/recurrent-uti-urinary-infection-care" element={<RecurrentUti_Blog />} />
+              <Route path="/news/erectile-dysfunction-causes-treatment" element={<ErectileDysfunction_Blog />} />
               <Route path="/news/sciatica-daily-habits" element={<SciaticaDailyHabitsBlog />} />
 
               {/* Treatment Pages */}

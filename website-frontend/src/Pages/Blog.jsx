@@ -99,6 +99,14 @@ const BLOGS = [
     date: "Nov 26, 2026",
   },
   {
+    id: 62,
+    title: "Erectile Dysfunction: Causes, When It Signals Heart or Diabetes Problems, and Treatment Options",
+    image: imgNaturalblogHero,
+    slug: "/news/erectile-dysfunction-causes-treatment",
+    author: "Dr. Kapil Singh",
+    date: "Nov 22, 2026",
+  },
+  {
     id: 47,
     title: "Chronic Hives (Urticaria): Why Itchy Welts Flare Up and How Homeopathy Can Help",
     image: imgUrticaria,
@@ -107,12 +115,28 @@ const BLOGS = [
     date: "Nov 19, 2026",
   },
   {
+    id: 61,
+    title: "Recurrent Urinary Tract Infection (UTI): Causes, Warning Signs and Prevention",
+    image: imgNaturalblog2Hero,
+    slug: "/news/recurrent-uti-urinary-infection-care",
+    author: "Dr. Kapil Singh",
+    date: "Nov 15, 2026",
+  },
+  {
     id: 46,
     title: "Recurrent Cold, Cough & Tonsillitis in Children: Winter Care with Homeopathy",
     image: "/images/child_healthcare.webp",
     slug: "/news/childrens-winter-cold-cough-homeopathy",
     author: "Dr. Kapil Singh",
     date: "Nov 12, 2026",
+  },
+  {
+    id: 60,
+    title: "Vitamin D Deficiency: Symptoms, Sunlight, Testing and Safe Supplements",
+    image: imgHeroblog2Hero,
+    slug: "/news/vitamin-d-deficiency-symptoms-sunlight",
+    author: "Dr. Kapil Singh",
+    date: "Nov 08, 2026",
   },
   {
     id: 45,
