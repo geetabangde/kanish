@@ -43,6 +43,9 @@ import imgWinterJointPain from "../assets/img/blog/Lumbar-Spondylosis.webp";
 import imgUrticaria from "../assets/img/blog/Skin-diseases.webp";
 import imgSlipDisc from "../assets/img/slip_disc_recovery.webp";
 import imgWeightManagement from "../assets/img/blog/diabetes_management.webp";
+import imgHomeopathycare27sepHero from "../assets/img/blog/homeopathy_care_27_sep.jpg";
+import imgNaturalblog2Hero from "../assets/img/blog/details/naturalblog2.webp";
+import imgYongladyHero from "../assets/img/blog/details/yonglady.webp";
 
 const BLOGS = [
   {
@@ -158,12 +161,36 @@ const BLOGS = [
     date: "Sep 27, 2026",
   },
   {
+    id: 56,
+    title: "Piles (Haemorrhoids): Symptoms, Causes, Diet and When Surgery Is Needed",
+    image: imgYongladyHero,
+    slug: "/news/piles-haemorrhoids-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Sep 23, 2026",
+  },
+  {
+    id: 55,
+    title: "Acne and Rosacea: Common Triggers, Skin Care Basics and Homeopathic Support",
+    image: imgNaturalblog2Hero,
+    slug: "/news/acne-rosacea-homeopathy",
+    author: "Dr. Kapil Singh",
+    date: "Sep 19, 2026",
+  },
+  {
     id: 39,
     title: "Sciatica Flare-Ups: Prevention, Sleeping Postures & Homeopathic Care",
     image: imgSciaticaFlareUps,
     slug: "/news/sciatica-flare-ups-prevention",
     author: "Dr. Kapil Singh",
     date: "Sep 15, 2026",
+  },
+  {
+    id: 54,
+    title: "Post-Monsoon Fever: Dengue, Typhoid and Viral Fever Warning Signs and Supportive Care",
+    image: imgHomeopathycare27sepHero,
+    slug: "/news/post-monsoon-fever-dengue-warning-signs",
+    author: "Dr. Kapil Singh",
+    date: "Sep 11, 2026",
   },
   {
     id: 38,

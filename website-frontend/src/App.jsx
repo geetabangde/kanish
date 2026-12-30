@@ -82,6 +82,9 @@ const WeightManagement_Blog = lazy(() => import("./Pages/blog/WeightManagement_B
 const Thyroid_Blog = lazy(() => import("./Pages/blog/Thyroid_Blog.jsx").then(m => ({ default: m.Thyroid_Blog })));
 const AdenoidEnlargementChildren_Blog = lazy(() => import("./Pages/blog/AdenoidEnlargementChildren_Blog.jsx").then(m => ({ default: m.AdenoidEnlargementChildren_Blog })));
 const SciaticaDailyHabitsBlog = lazy(() => import("./Pages/blog/SciaticaDailyHabitsBlog.jsx").then(m => ({ default: m.SciaticaDailyHabitsBlog })));
+const PostMonsoonFever_Blog = lazy(() => import("./Pages/blog/PostMonsoonFever_Blog.jsx").then(m => ({ default: m.PostMonsoonFever_Blog })));
+const AcneRosaceaCare_Blog = lazy(() => import("./Pages/blog/AcneRosaceaCare_Blog.jsx").then(m => ({ default: m.AcneRosaceaCare_Blog })));
+const PilesHaemorrhoids_Blog = lazy(() => import("./Pages/blog/PilesHaemorrhoids_Blog.jsx").then(m => ({ default: m.PilesHaemorrhoids_Blog })));
 
 
 // ─── Treatment Pages ──────────────────────────────────────────────────────────
@@ -212,6 +215,9 @@ function App() {
               <Route path="/news/weight-management-homeopathy" element={<WeightManagement_Blog />} />
               <Route path="/news/thyroid-disorders-homeopathy" element={<Thyroid_Blog />} />
               <Route path="/news/adenoid-enlargement-children-homeopathy" element={<AdenoidEnlargementChildren_Blog />} />
+              <Route path="/news/post-monsoon-fever-dengue-warning-signs" element={<PostMonsoonFever_Blog />} />
+              <Route path="/news/acne-rosacea-homeopathy" element={<AcneRosaceaCare_Blog />} />
+              <Route path="/news/piles-haemorrhoids-homeopathy" element={<PilesHaemorrhoids_Blog />} />
               <Route path="/news/sciatica-daily-habits" element={<SciaticaDailyHabitsBlog />} />
 
               {/* Treatment Pages */}
