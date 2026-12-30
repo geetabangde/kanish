@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from "react";
-import "bootstrap-icons/font/bootstrap-icons.css";
 import { AiOutlineArrowRight } from "react-icons/ai";
 import { HomeopathyFAQ } from "../HomeopathyFAQ.jsx";
 import {
